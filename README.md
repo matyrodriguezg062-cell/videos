@@ -37,6 +37,28 @@ npx remotion render
 npx remotion upgrade
 ```
 
+## AI agent skills
+
+This project has [Remotion's Agent Skills](https://www.remotion.dev/docs/ai/skills) installed
+(`.agents/skills`, symlinked into `.claude/skills`), so Claude Code has built-in
+guidance for creating compositions, captions, and renders (`/remotion-docs`,
+`/remotion-create`, `/remotion-render`, etc.). Reinstall or update them with:
+
+```console
+npx remotion skills add
+```
+
+Remotion's old hosted MCP server is deprecated in favor of these skills.
+
+### Note for sandboxed/offline environments
+
+Remotion normally downloads its own Chrome Headless Shell on first render. If
+outbound access to `remotion.media` is blocked (e.g. by a network egress
+policy), `remotion.config.ts` automatically falls back to the Chromium
+installed for Playwright at `/opt/pw-browsers/...` when present, so rendering
+still works without extra flags. This has no effect on environments where
+that path doesn't exist — Remotion downloads its browser as usual there.
+
 ## Docs
 
 Get started with Remotion by reading the [fundamentals page](https://www.remotion.dev/docs/the-fundamentals).
