@@ -52,3 +52,14 @@ Found an issue with Remotion? [File an issue here](https://github.com/remotion-d
 ## License
 
 Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
+
+## Video: GTA VI — top 5 de Sudamérica (60 s, estilo Vox)
+
+- Composición: `GtaSudamerica` (`src/Video.tsx`), tiempos en `src/timeline.json`.
+- Imágenes generadas con Higgsfield (GPT Image 2.6) → `public/img/` (prompts en `assets/prompts.json`).
+- Voz: Higgsfield Seed Audio, una toma por escena → `public/audio/vo_*.wav` (originales sin recortar en `assets/raw_vo/`). Guion en `assets/script.json`.
+- Música y efectos: sintetizados (originales) con `assets/make_music.py` y `assets/make_sfx.py`.
+- Reconstruir tiempos: `python3 assets/build_timeline.py && python3 assets/make_music.py public/audio/music.wav 60.5`
+- Render: `npx remotion render src/index.ts GtaSudamerica out/gta6-sudamerica.mp4 --browser-executable=<chrome-headless-shell>`
+- Final comprimido y normalizado (−14 LUFS): `entregables/gta6-sudamerica-60s.mp4`.
+- Cifras: estimaciones de PS Store DB (19–22 nov 2026), no datos oficiales de Rockstar/Take-Two.

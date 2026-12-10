@@ -1,0 +1,496 @@
+{
+ "fps": 30,
+ "total": 60.0,
+ "scenes": [
+  {
+   "id": "01_intro",
+   "from": 0.0,
+   "dur": 5.62,
+   "voFrom": 0.25,
+   "voDur": 4.757,
+   "firstPauseEnd": 1.966,
+   "captions": [
+    {
+     "text": "Sale GTA seis...",
+     "from": 0.25,
+     "to": 1.145
+    },
+    {
+     "text": "y Sudamérica entera se pone en modo avión.",
+     "from": 1.145,
+     "to": 3.496
+    },
+    {
+     "text": "¿Quién lo compró más?",
+     "from": 3.496,
+     "to": 4.671
+    },
+    {
+     "text": "Vamos.",
+     "from": 4.671,
+     "to": 5.007
+    }
+   ],
+   "speech": [
+    [
+     0.25,
+     0.813
+    ],
+    [
+     1.966,
+     3.545
+    ],
+    [
+     3.972,
+     4.348
+    ],
+    [
+     4.918,
+     5.007
+    ]
+   ]
+  },
+  {
+   "id": "02_disclaimer",
+   "from": 5.62,
+   "dur": 8.68,
+   "voFrom": 5.87,
+   "voDur": 7.817,
+   "firstPauseEnd": 6.548,
+   "captions": [
+    {
+     "text": "Ojo,",
+     "from": 5.87,
+     "to": 6.131
+    },
+    {
+     "text": "che:",
+     "from": 6.131,
+     "to": 6.391
+    },
+    {
+     "text": "Rockstar no publica ventas por país.",
+     "from": 6.391,
+     "to": 8.737
+    },
+    {
+     "text": "Esto son estimaciones de PS Store DB,",
+     "from": 8.737,
+     "to": 11.147
+    },
+    {
+     "text": "de los primeros cuatro días.",
+     "from": 11.147,
+     "to": 12.971
+    },
+    {
+     "text": "Con pinzas.",
+     "from": 12.971,
+     "to": 13.687
+    }
+   ],
+   "speech": [
+    [
+     5.87,
+     6.161
+    ],
+    [
+     6.548,
+     6.741
+    ],
+    [
+     7.291,
+     9.055
+    ],
+    [
+     9.352,
+     12.797
+    ],
+    [
+     13.046,
+     13.687
+    ]
+   ]
+  },
+  {
+   "id": "03_misterio",
+   "from": 14.301,
+   "dur": 8.561,
+   "voFrom": 14.551,
+   "voDur": 7.697,
+   "firstPauseEnd": 15.993,
+   "captions": [
+    {
+     "text": "Puesto cinco...",
+     "from": 14.551,
+     "to": 15.572
+    },
+    {
+     "text": "nadie sabe.",
+     "from": 15.572,
+     "to": 16.322
+    },
+    {
+     "text": "El dato está más",
+     "from": 16.322,
+     "to": 17.412
+    },
+    {
+     "text": "escondido que un easter egg.",
+     "from": 17.412,
+     "to": 19.319
+    },
+    {
+     "text": "Perú,",
+     "from": 19.319,
+     "to": 19.659
+    },
+    {
+     "text": "Ecuador,",
+     "from": 19.659,
+     "to": 20.204
+    },
+    {
+     "text": "Uruguay:",
+     "from": 20.204,
+     "to": 20.749
+    },
+    {
+     "text": "los tenemos vigilados.",
+     "from": 20.749,
+     "to": 22.248
+    }
+   ],
+   "speech": [
+    [
+     14.551,
+     15.281
+    ],
+    [
+     15.993,
+     16.56
+    ],
+    [
+     17.152,
+     18.872
+    ],
+    [
+     19.808,
+     22.248
+    ]
+   ]
+  },
+  {
+   "id": "04_colombia",
+   "from": 22.861,
+   "dur": 7.417,
+   "voFrom": 23.111,
+   "voDur": 6.554,
+   "firstPauseEnd": 24.073,
+   "captions": [
+    {
+     "text": "Puesto cuatro:",
+     "from": 23.111,
+     "to": 23.909
+    },
+    {
+     "text": "Colombia,",
+     "from": 23.909,
+     "to": 24.422
+    },
+    {
+     "text": "trescientas diez mil copias.",
+     "from": 24.422,
+     "to": 26.018
+    },
+    {
+     "text": "Gente que dijo:",
+     "from": 26.018,
+     "to": 26.873
+    },
+    {
+     "text": "una misión más y me acuesto...",
+     "from": 26.873,
+     "to": 28.582
+    },
+    {
+     "text": "y vio salir el sol.",
+     "from": 28.582,
+     "to": 29.665
+    }
+   ],
+   "speech": [
+    [
+     23.111,
+     23.654
+    ],
+    [
+     24.073,
+     24.449
+    ],
+    [
+     24.815,
+     26.008
+    ],
+    [
+     26.517,
+     27.079
+    ],
+    [
+     27.292,
+     28.238
+    ],
+    [
+     28.783,
+     29.665
+    ]
+   ]
+  },
+  {
+   "id": "05_chile",
+   "from": 30.279,
+   "dur": 6.555,
+   "voFrom": 30.529,
+   "voDur": 5.692,
+   "firstPauseEnd": 31.629,
+   "captions": [
+    {
+     "text": "Puesto tres:",
+     "from": 30.529,
+     "to": 31.24
+    },
+    {
+     "text": "Chile,",
+     "from": 31.24,
+     "to": 31.596
+    },
+    {
+     "text": "trescientas ochenta mil.",
+     "from": 31.596,
+     "to": 33.019
+    },
+    {
+     "text": "Y en su PlayStation",
+     "from": 33.019,
+     "to": 34.145
+    },
+    {
+     "text": "Store se paga en dólares.",
+     "from": 34.145,
+     "to": 35.628
+    },
+    {
+     "text": "Valientes.",
+     "from": 35.628,
+     "to": 36.22
+    }
+   ],
+   "speech": [
+    [
+     30.529,
+     31.124
+    ],
+    [
+     31.629,
+     31.93
+    ],
+    [
+     32.147,
+     33.056
+    ],
+    [
+     33.527,
+     35.449
+    ],
+    [
+     35.63,
+     36.22
+    ]
+   ]
+  },
+  {
+   "id": "06_argentina",
+   "from": 36.834,
+   "dur": 7.175,
+   "voFrom": 37.084,
+   "voDur": 6.312,
+   "firstPauseEnd": 41.984,
+   "captions": [
+    {
+     "text": "Puesto dos:",
+     "from": 37.084,
+     "to": 37.583
+    },
+    {
+     "text": "Argentina,",
+     "from": 37.583,
+     "to": 38.037
+    },
+    {
+     "text": "seiscientas noventa mil,",
+     "from": 38.037,
+     "to": 39.127
+    },
+    {
+     "text": "en uno de los",
+     "from": 39.127,
+     "to": 39.718
+    },
+    {
+     "text": "países donde más caro sale.",
+     "from": 39.718,
+     "to": 40.944
+    },
+    {
+     "text": "No hay para el alquiler...",
+     "from": 40.944,
+     "to": 42.124
+    },
+    {
+     "text": "pero para Vice City,",
+     "from": 42.124,
+     "to": 43.033
+    },
+    {
+     "text": "siempre.",
+     "from": 43.033,
+     "to": 43.396
+    }
+   ],
+   "speech": [
+    [
+     37.084,
+     41.755
+    ],
+    [
+     41.984,
+     43.396
+    ]
+   ]
+  },
+  {
+   "id": "07_brasil",
+   "from": 44.009,
+   "dur": 10.162,
+   "voFrom": 44.259,
+   "voDur": 9.298,
+   "firstPauseEnd": 45.508,
+   "captions": [
+    {
+     "text": "Y el campeón...",
+     "from": 44.259,
+     "to": 45.115
+    },
+    {
+     "text": "¡Brasil!",
+     "from": 45.115,
+     "to": 45.571
+    },
+    {
+     "text": "Dos millones seiscientas mil copias,",
+     "from": 45.571,
+     "to": 47.625
+    },
+    {
+     "text": "cuarto en el mundo.",
+     "from": 47.625,
+     "to": 48.709
+    },
+    {
+     "text": "Es llenar el Maracaná treinta y tres veces...",
+     "from": 48.709,
+     "to": 51.276
+    },
+    {
+     "text": "con gente que no",
+     "from": 51.276,
+     "to": 52.189
+    },
+    {
+     "text": "piensa salir de su casa.",
+     "from": 52.189,
+     "to": 53.558
+    }
+   ],
+   "speech": [
+    [
+     44.259,
+     44.94
+    ],
+    [
+     45.508,
+     45.951
+    ],
+    [
+     46.582,
+     48.817
+    ],
+    [
+     49.479,
+     51.252
+    ],
+    [
+     51.929,
+     53.558
+    ]
+   ]
+  },
+  {
+   "id": "08_outro",
+   "from": 54.171,
+   "dur": 5.829,
+   "voFrom": 54.421,
+   "voDur": 4.966,
+   "firstPauseEnd": 56.206,
+   "captions": [
+    {
+     "text": "Moraleja:",
+     "from": 54.421,
+     "to": 54.96
+    },
+    {
+     "text": "la economía falla,",
+     "from": 54.96,
+     "to": 56.036
+    },
+    {
+     "text": "pero el gamer sudamericano...",
+     "from": 56.036,
+     "to": 57.771
+    },
+    {
+     "text": "nunca.",
+     "from": 57.771,
+     "to": 58.13
+    },
+    {
+     "text": "Nos vemos en Leonida.",
+     "from": 58.13,
+     "to": 59.387
+    }
+   ],
+   "speech": [
+    [
+     54.421,
+     54.886
+    ],
+    [
+     55.072,
+     55.93
+    ],
+    [
+     56.206,
+     57.357
+    ],
+    [
+     57.61,
+     58.037
+    ],
+    [
+     58.339,
+     59.387
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "style": "Vox explainer editorial collage style: cut-out paper layers, halftone print texture, subtle film grain, torn paper edges, muted off-white and deep navy palette with bold yellow and neon pink/teal accents, flat lighting, no text, no letters, no logos, no watermarks, 16:9",
+  "scenes": [
+    {"id": "01_intro", "prompt": "A neon tropical coastal city at sunset with palm trees, art-deco hotels and a sports car, overlaid on a vintage paper map of South America; a giant retro game controller floats above the continent like a planet"},
+    {"id": "02_disclaimer", "prompt": "A detective desk seen from above with a magnifying glass over printed bar charts, spreadsheets, coffee stains, push pins and red string connecting sticky notes"},
+    {"id": "03_misterio", "prompt": "A mysterious silhouette in a trench coat and hat standing on top of a vintage paper map of the west coast of South America, a giant yellow question mark cut-out behind them, spotlight beam, dramatic"},
+    {"id": "04_colombia", "prompt": "A young person slumped on a couch at 4 AM holding a game controller, face lit by a glowing TV, empty coffee cups and an arepa on a plate, colorful Andean city with mountains visible through the window at night"},
+    {"id": "05_chile", "prompt": "Santiago-style skyline with a tall glass skyscraper and snowy Andes mountains behind, green US dollar bills raining from the sky, a person happily catching a video game box"},
+    {"id": "06_argentina", "prompt": "Buenos Aires street with the white obelisk monument, a person holding a completely empty open wallet with a moth flying out, but hugging a shiny new video game box with a huge smile, a mate gourd on the sidewalk"},
+    {"id": "07_brasil", "prompt": "A gigantic packed football stadium in Rio de Janeiro seen from above, crowd made of tiny gamers holding controllers, yellow and green confetti, Sugarloaf mountain in the background"},
+    {"id": "08_outro", "prompt": "A glowing neon map of South America at night, cities lit up like a video game minimap, tiny TV screens glowing in every house, retro synthwave sun on the horizon"}
+  ]
+}

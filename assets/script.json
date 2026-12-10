@@ -1,0 +1,14 @@
+{
+  "source": "Estimaciones de PS Store DB (PS5 + Xbox Series), primeros 4 días: 19-22 nov 2026. Rockstar/Take-Two no publican ventas por país.",
+  "voice": {"model": "seed_audio", "speech_rate": 25, "format": "wav", "sample_rate": 44100},
+  "scenes": [
+    {"id": "01_intro", "line": "Sale GTA seis... y Sudamérica entera se pone en modo avión. ¿Quién lo compró más? Vamos."},
+    {"id": "02_disclaimer", "line": "Ojo, che: Rockstar no publica ventas por país. Esto son estimaciones de PS Store DB, de los primeros cuatro días. Con pinzas."},
+    {"id": "03_misterio", "line": "Puesto cinco... nadie sabe. El dato está más escondido que un easter egg. Perú, Ecuador, Uruguay: los tenemos vigilados."},
+    {"id": "04_colombia", "line": "Puesto cuatro: Colombia, trescientas diez mil copias. Gente que dijo: una misión más y me acuesto... y vio salir el sol."},
+    {"id": "05_chile", "line": "Puesto tres: Chile, trescientas ochenta mil. Y en su PlayStation Store se paga en dólares. Valientes."},
+    {"id": "06_argentina", "line": "Puesto dos: Argentina, seiscientas noventa mil, en uno de los países donde más caro sale. No hay para el alquiler... pero para Vice City, siempre."},
+    {"id": "07_brasil", "line": "Y el campeón... ¡Brasil! Dos millones seiscientas mil copias, cuarto en el mundo. Es llenar el Maracaná treinta y tres veces... con gente que no piensa salir de su casa."},
+    {"id": "08_outro", "line": "Moraleja: la economía falla, pero el gamer sudamericano... nunca. Nos vemos en Leonida."}
+  ]
+}
