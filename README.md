@@ -61,5 +61,6 @@ Note that for some entities a company license is needed. [Read the terms here](h
 - Música y efectos: sintetizados (originales) con `assets/make_music.py` y `assets/make_sfx.py`.
 - Reconstruir tiempos: `python3 assets/build_timeline.py && python3 assets/make_music.py public/audio/music.wav 60.5`
 - Render: `npx remotion render src/index.ts GtaSudamerica out/gta6-sudamerica.mp4 --browser-executable=<chrome-headless-shell>`
-- Final comprimido y normalizado (−14 LUFS): `entregables/gta6-sudamerica-60s.mp4`.
+- Versión vertical 9:16: composición `GtaSudamericaVertical` (1080×1920), imágenes propias en `public/img9x16/`.
+- Finales comprimidos y normalizados (−14 LUFS): `entregables/gta6-sudamerica-60s.mp4` (16:9) y `entregables/gta6-sudamerica-60s-vertical.mp4` (9:16).
 - Cifras: estimaciones de PS Store DB (19–22 nov 2026), no datos oficiales de Rockstar/Take-Two.
