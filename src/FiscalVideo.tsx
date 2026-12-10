@@ -31,12 +31,12 @@ export const T = {
   end: 59.7,
 };
 export const TOTAL_SECONDS = 60;
-const f = (s: number) => Math.round(s * FPS);
+export const f = (s: number) => Math.round(s * FPS);
 
 /* ------------------------------------------------------------------ */
 /*  Paleta y tipografía                                                */
 /* ------------------------------------------------------------------ */
-const C = {
+export const C = {
   paper: "#F2E9D8",
   ink: "#1B1B1B",
   red: "#E2412E",
@@ -45,13 +45,13 @@ const C = {
   yellow: "#FFD23F",
   grey: "#8A8174",
 };
-const FONT = "Inter, 'Inter Display', 'DejaVu Sans', sans-serif";
-const MONO = "'JetBrains Mono', 'DejaVu Sans Mono', monospace";
+export const FONT = "Inter, 'Inter Display', 'DejaVu Sans', sans-serif";
+export const MONO = "'JetBrains Mono', 'DejaVu Sans Mono', monospace";
 
 /* ------------------------------------------------------------------ */
 /*  Piezas reutilizables                                               */
 /* ------------------------------------------------------------------ */
-const Paper: React.FC = () => (
+export const Paper: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: C.paper }}>
     <svg width="100%" height="100%" style={{ position: "absolute", opacity: 0.35 }}>
       <filter id="grain">
@@ -69,7 +69,7 @@ const Paper: React.FC = () => (
   </AbsoluteFill>
 );
 
-const KenBurns: React.FC<{ src: string; dur: number; from?: number; to?: number; x?: number }> = ({
+export const KenBurns: React.FC<{ src: string; dur: number; from?: number; to?: number; x?: number }> = ({
   src,
   dur,
   from = 1.02,
@@ -95,7 +95,7 @@ const KenBurns: React.FC<{ src: string; dur: number; from?: number; to?: number;
 };
 
 /** Texto con el "resaltador amarillo" típico de Vox */
-const Highlight: React.FC<{
+export const Highlight: React.FC<{
   children: React.ReactNode;
   delay?: number;
   color?: string;
@@ -187,12 +187,12 @@ const ChartTitle: React.FC<{ kicker: string; title: React.ReactNode }> = ({ kick
   );
 };
 
-const fmt = (v: number) => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(1).replace(".", ",") + "%";
+export const fmt = (v: number) => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(1).replace(".", ",") + "%";
 
 type Bar = { label: string; value: number; delay: number; note?: string };
 
 /** Gráfico de barras vertical con línea de cero, positivo verde / negativo rojo */
-const BarChart: React.FC<{
+export const BarChart: React.FC<{
   bars: Bar[];
   min: number;
   max: number;
@@ -306,7 +306,7 @@ const BarChart: React.FC<{
 };
 
 /** Sello tipo "stamp" para remates */
-const Stamp: React.FC<{ text: string; delay: number; color?: string; x: number; y: number; rot?: number; size?: number }> = ({
+export const Stamp: React.FC<{ text: string; delay: number; color?: string; x: number; y: number; rot?: number; size?: number }> = ({
   text,
   delay,
   color = C.red,
@@ -648,7 +648,7 @@ const Sfx: React.FC<{ at: number; src: string; volume?: number; dur?: number }> 
   </Sequence>
 );
 
-const Sound: React.FC = () => {
+export const Sound: React.FC = () => {
   const { durationInFrames } = useVideoConfig();
   return (
     <>
