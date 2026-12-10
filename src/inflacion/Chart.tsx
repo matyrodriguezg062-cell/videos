@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
-import { BODY, C, HEAD } from "./ui";
+import { BODY, C, HEAD, useVertical } from "./ui";
 
 // Inflación anual (IPC INDEC, diciembre contra diciembre).
 export const INFLACION: { year: number; v: number; label: string }[] = [
@@ -15,9 +15,6 @@ export const INFLACION: { year: number; v: number; label: string }[] = [
   { year: 2025, v: 31.5, label: "31,5%" },
 ];
 
-const MAX_H = 560;
-const BAR_W = 120;
-const GAP = 52;
 
 export const Chart: React.FC<{
   reveal: Record<number, number>; // año -> frame en que aparece (relativo)
@@ -25,32 +22,40 @@ export const Chart: React.FC<{
   dimBefore?: number; // atenúa barras anteriores a este año
 }> = ({ reveal, title, dimBefore }) => {
   const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
+  const { fps, width: W } = useVideoConfig();
+  const vertical = useVertical();
+  const MAX_H = vertical ? 760 : 560;
+  const BAR_W = vertical ? 84 : 120;
+  const GAP = vertical ? 28 : 52;
   const totalW = INFLACION.length * BAR_W + (INFLACION.length - 1) * GAP;
-  const baseY = 850;
+  const baseY = vertical ? 1300 : 850;
+  const LBL = vertical ? 28 : 36;
+  const YEAR = vertical ? 26 : 30;
 
   return (
     <AbsoluteFill style={{ backgroundColor: C.paper }}>
       <div
         style={{
           position: "absolute",
-          left: 90,
-          top: 70,
+          left: vertical ? 60 : 90,
+          top: vertical ? 170 : 70,
+          width: vertical ? 960 : undefined,
           fontFamily: HEAD,
-          fontSize: 58,
+          fontSize: vertical ? 64 : 58,
+          lineHeight: 1.1,
           color: C.ink,
         }}
       >
         {title}
       </div>
-      <div style={{ position: "absolute", left: 92, top: 150, fontFamily: BODY, fontWeight: 500, fontSize: 28, color: C.mute }}>
+      <div style={{ position: "absolute", left: vertical ? 62 : 92, top: vertical ? 330 : 150, fontFamily: BODY, fontWeight: 500, fontSize: 28, color: C.mute }}>
         Inflación anual · Fuente: INDEC (dic. a dic.)
       </div>
       {/* línea base */}
       <div
         style={{
           position: "absolute",
-          left: (1920 - totalW) / 2 - 30,
+          left: (W - totalW) / 2 - 30,
           width: totalW + 60,
           top: baseY,
           height: 4,
@@ -62,7 +67,7 @@ export const Chart: React.FC<{
         if (at === undefined) return null;
         const s = spring({ frame: frame - at, fps, config: { damping: d.year === 2023 ? 9 : 15, mass: 0.7 } });
         const h = (d.v / 211.4) * MAX_H * s;
-        const x = (1920 - totalW) / 2 + i * (BAR_W + GAP);
+        const x = (W - totalW) / 2 + i * (BAR_W + GAP);
         const isNew = d.year >= 2024;
         const isPeak = d.year === 2023;
         const shake = isPeak && frame - at > 8 && frame - at < 30 ? Math.sin((frame - at) * 2.2) * 6 : 0;
@@ -71,7 +76,7 @@ export const Chart: React.FC<{
           return (
             <div
               key={d.year}
-              style={{ position: "absolute", left: x, top: baseY + 14, width: BAR_W, textAlign: "center", fontFamily: BODY, fontWeight: 700, fontSize: 30, color: C.mute }}
+              style={{ position: "absolute", left: x, top: baseY + 14, width: BAR_W, textAlign: "center", fontFamily: BODY, fontWeight: 700, fontSize: YEAR, color: C.mute }}
             >
               {d.year}
             </div>
@@ -96,10 +101,10 @@ export const Chart: React.FC<{
                 position: "absolute",
                 left: x - 40 + shake,
                 width: BAR_W + 80,
-                top: baseY - h - (isPeak ? 84 : 52),
+                top: baseY - h - (isPeak ? 84 : LBL + 16),
                 textAlign: "center",
                 fontFamily: HEAD,
-                fontSize: isPeak ? 64 : 36,
+                fontSize: isPeak ? 64 : LBL,
                 color: C.ink,
                 opacity: interpolate(frame - at, [4, 10], [0, dim], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
               }}
@@ -115,7 +120,7 @@ export const Chart: React.FC<{
                 textAlign: "center",
                 fontFamily: BODY,
                 fontWeight: 700,
-                fontSize: 30,
+                fontSize: YEAR,
                 color: C.ink,
                 opacity: dim,
               }}

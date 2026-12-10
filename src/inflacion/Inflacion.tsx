@@ -11,7 +11,7 @@ import {
 } from "remotion";
 import { Chart } from "./Chart";
 import { FPS, LEAD, SEGMENTS, segFrames, segStart, totalFrames, cueAt } from "./segments";
-import { BODY, C, Fonts, HEAD, Highlight, KenBurns, PaperGrain, PopIn, Source, Subtitles } from "./ui";
+import { BODY, C, Fonts, HEAD, Highlight, KenBurns, PaperGrain, PopIn, Source, Subtitles, useVertical } from "./ui";
 
 const sfx = (name: string) => staticFile(`audio/${name}.mp3`);
 
@@ -37,12 +37,26 @@ const Scene: React.FC<{ i: number; span?: number; children: React.ReactNode; who
   );
 };
 
-// Panel de texto a la derecha (sobre el espacio libre que dejan las ilustraciones).
-const RightText: React.FC<{ children: React.ReactNode; top?: number }> = ({ children, top = 260 }) => (
-  <div style={{ position: "absolute", left: 1010, top, width: 880, display: "flex", flexDirection: "column", gap: 18 }}>
-    {children}
-  </div>
-);
+// Panel de texto: a la derecha en 16:9 (espacio libre de las ilustraciones),
+// debajo de la imagen en 9:16.
+const RightText: React.FC<{ children: React.ReactNode; top?: number }> = ({ children, top = 260 }) => {
+  const vertical = useVertical();
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: vertical ? 50 : 1010,
+        top: vertical ? 1120 : top,
+        width: vertical ? 980 : 880,
+        display: "flex",
+        flexDirection: "column",
+        gap: vertical ? 14 : 18,
+      }}
+    >
+      {children}
+    </div>
+  );
+};
 
 // Barra de "poder de compra".
 const Meter: React.FC<{ from: number; to: number; start: number; color: string; label?: string }> = ({
@@ -61,7 +75,7 @@ const Meter: React.FC<{ from: number; to: number; start: number; color: string; 
       <div style={{ width: 720, height: 70, border: `5px solid ${C.ink}`, background: "#fff", position: "relative" }}>
         <div style={{ position: "absolute", left: 0, top: 0, bottom: 0, width: `${v}%`, background: color }} />
       </div>
-      <div style={{ fontFamily: HEAD, fontSize: 72, color: C.ink, marginTop: 12 }}>
+      <div style={{ fontFamily: HEAD, fontSize: 64, color: C.ink, marginTop: 6 }}>
         {Math.round(v)}% <span style={{ fontFamily: BODY, fontWeight: 700, fontSize: 34 }}>{label}</span>
       </div>
     </div>
@@ -107,7 +121,7 @@ const S2Chart: React.FC = () => {
 
 const S4Maquinita: React.FC = () => (
   <AbsoluteFill>
-    <KenBurns src="img/02_maquinita.png" dur={segFrames(3)} from={1.06} to={1.2} panX={-40} />
+    <KenBurns src="img/02_maquinita.png" dur={segFrames(3)} from={1.06} to={1.2} panX={-40} focusX={20} />
     <RightText top={380}>
       <PopIn delay={4}>
         <Highlight size={110} color={C.coral} textColor="#fff">
@@ -124,6 +138,7 @@ const S4Maquinita: React.FC = () => (
 );
 
 const S5Sueldo: React.FC = () => {
+  const vertical = useVertical();
   const shrink = cueAt(4, "comprando");
   const ens = cueAt(4, "ensalada");
   return (
@@ -138,14 +153,19 @@ const S5Sueldo: React.FC = () => {
             Sueldo quieto durante 2023 (inflación 211%)
           </div>
         </PopIn>
-        <PopIn delay={14} style={{ paddingLeft: 14, marginTop: 10 }}>
+        <PopIn delay={14} style={{ paddingLeft: 14, marginTop: vertical ? 0 : 10 }}>
           <Meter from={100} to={32} start={shrink} color={C.coral} />
         </PopIn>
-        <PopIn delay={ens} style={{ paddingLeft: 14, marginTop: 20 }}>
+        <PopIn delay={ens} style={{ paddingLeft: 14, marginTop: vertical ? 0 : 20 }}>
           <div style={{ fontFamily: HEAD, fontSize: 54, color: C.ink }}>
             ASADO <span style={{ color: C.coral }}>→</span> ENSALADA
+            {vertical ? (
+              <span style={{ fontFamily: BODY, fontWeight: 700, fontSize: 32, color: C.mute }}> (sin aceite)</span>
+            ) : null}
           </div>
-          <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 32, color: C.mute }}>(sin aceite)</div>
+          {vertical ? null : (
+            <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 32, color: C.mute }}>(sin aceite)</div>
+          )}
         </PopIn>
       </RightText>
       <Sfx at={shrink + 4} name="slide" volume={0.25} />
@@ -155,13 +175,14 @@ const S5Sueldo: React.FC = () => {
 
 const S6Mes: React.FC = () => {
   const frame = useCurrentFrame();
+  const vertical = useVertical();
   const n = interpolate(frame, [4, 34], [0, 25.5], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const stamp = cueAt(5, "solomes");
   const st = spring({ frame: frame - stamp, fps: FPS, config: { damping: 9 } });
   return (
     <AbsoluteFill style={{ backgroundColor: C.paper, alignItems: "center", justifyContent: "center" }}>
-      <Source text="Inflación mensual · Diciembre 2023 · INDEC" />
-      <div style={{ fontFamily: HEAD, fontSize: 300, color: C.coral, lineHeight: 1 }}>
+      <Source text="Inflación mensual · Diciembre 2023 · INDEC" top={vertical ? 200 : 40} />
+      <div style={{ fontFamily: HEAD, fontSize: vertical ? 230 : 300, color: C.coral, lineHeight: 1, marginTop: vertical ? -200 : 0 }}>
         {n.toFixed(1).replace(".", ",")}%
       </div>
       <div
@@ -172,7 +193,7 @@ const S6Mes: React.FC = () => {
           border: `8px solid ${C.ink}`,
           padding: "10px 36px",
           fontFamily: HEAD,
-          fontSize: 80,
+          fontSize: vertical ? 70 : 80,
           color: C.ink,
         }}
       >
@@ -202,6 +223,7 @@ const S7Motosierra: React.FC = () => (
 
 const S8Resultado: React.FC = () => {
   const m = cueAt(7, "mensual");
+  const vertical = useVertical();
   return (
     <AbsoluteFill>
       <Chart
@@ -219,7 +241,7 @@ const S8Resultado: React.FC = () => {
           2025: cueAt(7, "y2025", 0.3),
         }}
       />
-      <PopIn delay={m} style={{ position: "absolute", right: 90, top: 230 }}>
+      <PopIn delay={m} style={{ position: "absolute", ...(vertical ? { left: 60, top: 400 } : { right: 90, top: 230 }) }}>
         <div style={{ background: "#fff", border: `5px solid ${C.ink}`, padding: "18px 28px", boxShadow: "8px 8px 0 rgba(0,0,0,0.2)" }}>
           <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 28, color: C.mute }}>INFLACIÓN MENSUAL</div>
           <div style={{ fontFamily: HEAD, fontSize: 56, color: C.ink }}>
@@ -242,30 +264,50 @@ const Panel: React.FC<{
   food: string;
 }> = ({ side, color, tag, infl, keep, delay, food }) => {
   const frame = useCurrentFrame();
+  const vertical = useVertical();
   const s = spring({ frame: frame - delay, fps: FPS, config: { damping: 16 } });
+  const first = side === "left";
+  const box: React.CSSProperties = vertical
+    ? {
+        left: 0,
+        right: 0,
+        height: 960,
+        top: first ? 0 : 960,
+        transform: `translateX(${(1 - s) * (first ? -1200 : 1200)}px)`,
+        justifyContent: first ? "center" : "flex-start",
+        paddingTop: first ? 60 : 24,
+      }
+    : {
+        top: 0,
+        bottom: 0,
+        width: 960,
+        left: first ? 0 : 960,
+        transform: `translateY(${(1 - s) * (first ? -1100 : 1100)}px)`,
+        justifyContent: "center",
+      };
+  const k = vertical ? 0.82 : 1;
   return (
     <div
       style={{
         position: "absolute",
-        top: 0,
-        bottom: 0,
-        width: 960,
-        left: side === "left" ? 0 : 960,
         background: color,
-        transform: `translateY(${(1 - s) * (side === "left" ? -1100 : 1100)}px)`,
         display: "flex",
         flexDirection: "column",
         alignItems: "center",
-        justifyContent: "center",
         color: "#fff",
+        ...box,
       }}
     >
-      <div style={{ fontFamily: HEAD, fontSize: 96 }}>{tag}</div>
-      <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 36, opacity: 0.9 }}>inflación anual</div>
-      <div style={{ fontFamily: HEAD, fontSize: 150, lineHeight: 1.05 }}>{infl}</div>
-      <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 36, marginTop: 20 }}>con el sueldo quieto, comprás</div>
-      <div style={{ fontFamily: HEAD, fontSize: 110 }}>{keep}%</div>
-      <div style={{ fontFamily: HEAD, fontSize: 48, marginTop: 10, background: "rgba(0,0,0,0.18)", padding: "4px 22px" }}>
+      <div style={{ fontFamily: HEAD, fontSize: 96 * k }}>{tag}</div>
+      {vertical ? null : (
+        <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 36, opacity: 0.9 }}>inflación anual</div>
+      )}
+      <div style={{ fontFamily: HEAD, fontSize: 150 * k, lineHeight: 1.05 }}>{infl}</div>
+      <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 36, marginTop: 20 * k }}>
+        {vertical ? "de inflación · con el sueldo quieto comprás" : "con el sueldo quieto, comprás"}
+      </div>
+      <div style={{ fontFamily: HEAD, fontSize: 110 * k }}>{keep}%</div>
+      <div style={{ fontFamily: HEAD, fontSize: 48 * k, marginTop: 10, background: "rgba(0,0,0,0.18)", padding: "4px 22px" }}>
         {food}
       </div>
     </div>
@@ -274,6 +316,7 @@ const Panel: React.FC<{
 
 const S9AntesAhora: React.FC = () => {
   const ahora = cueAt(8, "ahora");
+  const { width, height } = useVideoConfig();
   return (
     <AbsoluteFill style={{ backgroundColor: C.paper }}>
       <Panel side="left" color={C.coral} tag="ANTES · 2023" infl="211%" keep={32} delay={2} food="ENSALADA" />
@@ -281,8 +324,8 @@ const S9AntesAhora: React.FC = () => {
       <div
         style={{
           position: "absolute",
-          left: 960 - 70,
-          top: 540 - 70,
+          left: width / 2 - 70,
+          top: height / 2 - 70,
           width: 140,
           height: 140,
           borderRadius: 70,
@@ -322,9 +365,14 @@ const S10Cierre: React.FC = () => (
         </div>
       </PopIn>
     </RightText>
-    <Source right text="Fuente: INDEC · IPC, variación dic. a dic." />
+    <CierreSource />
   </AbsoluteFill>
 );
+
+const CierreSource: React.FC = () => {
+  const vertical = useVertical();
+  return <Source right={!vertical} top={vertical ? 1090 : 40} text="Fuente: INDEC · IPC, variación dic. a dic." />;
+};
 
 // Música: tensa/curiosa para el "antes", alegre para el "ahora". Siempre por debajo de la voz.
 const Music: React.FC = () => {

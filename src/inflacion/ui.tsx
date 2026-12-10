@@ -18,6 +18,12 @@ export const C = {
   mute: "#8A8172",
 };
 
+// true en la versión vertical (9:16)
+export const useVertical = () => {
+  const { width, height } = useVideoConfig();
+  return height > width;
+};
+
 export const HEAD = "ArchivoBlack, sans-serif";
 export const BODY = "Archivo, sans-serif";
 
@@ -57,20 +63,23 @@ export const KenBurns: React.FC<{
   to?: number;
   panX?: number;
   panY?: number;
-}> = ({ src, dur, from = 1.04, to = 1.14, panX = -30, panY = 0 }) => {
+  focusX?: number; // % horizontal del sujeto, para el encuadre vertical
+}> = ({ src, dur, from = 1.04, to = 1.14, panX = -30, panY = 0, focusX = 25 }) => {
   const frame = useCurrentFrame();
+  const vertical = useVertical();
   const { fps } = useVideoConfig();
   const p = interpolate(frame, [0, dur], [0, 1], { extrapolateRight: "clamp" });
   const enter = spring({ frame, fps, config: { damping: 14, mass: 0.6 } });
   const scale = interpolate(p, [0, 1], [from, to]) * interpolate(enter, [0, 1], [1.08, 1]);
   return (
-    <AbsoluteFill style={{ overflow: "hidden", backgroundColor: C.paper }}>
+    <AbsoluteFill style={{ overflow: "hidden", backgroundColor: C.paper, ...(vertical ? { height: 1080 } : {}) }}>
       <Img
         src={staticFile(src)}
         style={{
           width: "100%",
           height: "100%",
           objectFit: "cover",
+          objectPosition: vertical ? `${focusX}% 50%` : "50% 50%",
           transform: `scale(${scale}) translate(${panX * p}px, ${panY * p}px)`,
           opacity: interpolate(frame, [0, 6], [0, 1], { extrapolateRight: "clamp" }),
         }}
@@ -136,6 +145,7 @@ export const PopIn: React.FC<{ delay?: number; children: React.ReactNode; style?
 // Subtítulos por bloques, sincronizados por proporción de caracteres.
 export const Subtitles: React.FC<{ text: string; dur: number }> = ({ text, dur }) => {
   const frame = useCurrentFrame();
+  const vertical = useVertical();
   const { fps } = useVideoConfig();
   const words = text.split(" ");
   const chunks: string[] = [];
@@ -143,7 +153,7 @@ export const Subtitles: React.FC<{ text: string; dur: number }> = ({ text, dur }
   for (const w of words) {
     cur.push(w);
     const end = /[.?!…:]$/.test(w);
-    if (cur.length >= 7 || (end && cur.length >= 2)) {
+    if (cur.length >= (vertical ? 5 : 7) || (end && cur.length >= 2)) {
       chunks.push(cur.join(" "));
       cur = [];
     }
@@ -164,17 +174,17 @@ export const Subtitles: React.FC<{ text: string; dur: number }> = ({ text, dur }
   }
   if (t > dur + 0.15) return null;
   return (
-    <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 56 }}>
+    <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: vertical ? 290 : 56 }}>
       <div
         style={{
           fontFamily: BODY,
           fontWeight: 700,
-          fontSize: 44,
+          fontSize: vertical ? 50 : 44,
           color: "#fff",
           background: "rgba(20,20,20,0.82)",
           padding: "10px 26px",
           borderRadius: 6,
-          maxWidth: 1500,
+          maxWidth: vertical ? 940 : 1500,
           textAlign: "center",
         }}
       >
@@ -184,12 +194,12 @@ export const Subtitles: React.FC<{ text: string; dur: number }> = ({ text, dur }
   );
 };
 
-export const Source: React.FC<{ text: string; right?: boolean }> = ({ text, right }) => (
+export const Source: React.FC<{ text: string; right?: boolean; top?: number }> = ({ text, right, top = 40 }) => (
   <div
     style={{
       position: "absolute",
       ...(right ? { right: 60 } : { left: 60 }),
-      top: 40,
+      top,
       fontFamily: BODY,
       fontWeight: 500,
       fontSize: 24,
