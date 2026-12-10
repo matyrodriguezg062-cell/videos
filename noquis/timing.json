@@ -1,0 +1,900 @@
+{
+ "duration": 59.41,
+ "scenes": [
+  {
+   "img": 0,
+   "start": 0,
+   "end": 6.477,
+   "zoom": "in",
+   "pan": [
+    0,
+    -0.4
+   ]
+  },
+  {
+   "img": 1,
+   "start": 6.477,
+   "end": 15.15,
+   "zoom": "in",
+   "pan": [
+    0,
+    0.3
+   ]
+  },
+  {
+   "img": 2,
+   "start": 15.15,
+   "end": 18.65,
+   "zoom": "out",
+   "pan": [
+    0.3,
+    0
+   ]
+  },
+  {
+   "img": 3,
+   "start": 18.65,
+   "end": 22.708,
+   "zoom": "in",
+   "pan": [
+    0,
+    -0.3
+   ]
+  },
+  {
+   "img": 4,
+   "start": 22.708,
+   "end": 29.362,
+   "zoom": "in",
+   "pan": [
+    0,
+    0.4
+   ]
+  },
+  {
+   "img": 5,
+   "start": 29.362,
+   "end": 39.746,
+   "zoom": "out",
+   "pan": [
+    0,
+    -0.4
+   ]
+  },
+  {
+   "img": 6,
+   "start": 39.746,
+   "end": 45.246,
+   "zoom": "in",
+   "pan": [
+    0,
+    0.3
+   ]
+  },
+  {
+   "img": 7,
+   "start": 45.246,
+   "end": 50.15,
+   "zoom": "in",
+   "pan": [
+    0.3,
+    0
+   ]
+  },
+  {
+   "img": 8,
+   "start": 50.15,
+   "end": 59.41,
+   "zoom": "in",
+   "pan": [
+    0,
+    0
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "kind": "box",
+   "text": "COBRAR POR NO HACER NADA",
+   "start": 2.096,
+   "end": 6.477,
+   "y": 330,
+   "size": 84
+  },
+  {
+   "kind": "box",
+   "text": "(NO, TU CUÑADO NO)",
+   "start": 4.25,
+   "end": 6.477,
+   "y": 560,
+   "size": 56,
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "rot": -3
+  },
+  {
+   "kind": "box",
+   "text": "ÑOQUI",
+   "start": 7.212,
+   "end": 15.15,
+   "y": 290,
+   "size": 150,
+   "bg": [
+    246,
+    238,
+    222
+   ]
+  },
+  {
+   "kind": "box",
+   "text": "DÍA 29 = DÍA DE COBRO",
+   "start": 9.788,
+   "end": 15.15,
+   "y": 500,
+   "size": 66
+  },
+  {
+   "kind": "box",
+   "text": "EN LA PLANILLA: SÍ",
+   "start": 15.25,
+   "end": 18.65,
+   "y": 320,
+   "size": 72,
+   "bg": [
+    24,
+    120,
+    120
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "kind": "box",
+   "text": "EN LA OFICINA: NUNCA",
+   "start": 17.212,
+   "end": 18.65,
+   "y": 500,
+   "size": 72,
+   "bg": [
+    226,
+    82,
+    62
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "kind": "box",
+   "text": "EL WIFI DE LA REPARTICIÓN",
+   "start": 19.173,
+   "end": 22.708,
+   "y": 330,
+   "size": 72
+  },
+  {
+   "kind": "stamp",
+   "text": "NO ANDA",
+   "start": 22.019,
+   "end": 22.708,
+   "y": 980,
+   "size": 130
+  },
+  {
+   "kind": "box",
+   "text": "¿CUÁNTOS HAY?",
+   "start": 22.808,
+   "end": 25.642,
+   "y": 320,
+   "size": 90
+  },
+  {
+   "kind": "box",
+   "text": "ENTRE 5% Y 7% SERÍAN FANTASMAS",
+   "start": 25.692,
+   "end": 29.362,
+   "y": 320,
+   "size": 74
+  },
+  {
+   "kind": "box",
+   "text": "DE ~4.000.000 DE EMPLEADOS PÚBLICOS",
+   "start": 27.385,
+   "end": 29.362,
+   "y": 560,
+   "size": 58,
+   "bg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "kind": "box",
+   "text": "Estimación citada por el diario La Nación",
+   "start": 27.385,
+   "end": 29.362,
+   "y": 1760,
+   "size": 34,
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "maxw": 1000
+  },
+  {
+   "kind": "counter",
+   "from": 0,
+   "to": 200000,
+   "suffix": " ÑOQUIS",
+   "start": 31.154,
+   "end": 39.746,
+   "y": 280,
+   "size": 92,
+   "count_dur": 1.0
+  },
+  {
+   "kind": "box",
+   "text": "× $1.000.000 POR MES",
+   "start": 32.981,
+   "end": 39.746,
+   "y": 460,
+   "size": 66,
+   "bg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "kind": "counter",
+   "from": 0,
+   "to": 200000000000,
+   "prefix": "$",
+   "start": 35.0,
+   "end": 39.746,
+   "y": 680,
+   "size": 92,
+   "count_dur": 1.3,
+   "bg": [
+    226,
+    82,
+    62
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "kind": "box",
+   "text": "POR MES",
+   "start": 35.6,
+   "end": 39.746,
+   "y": 850,
+   "size": 60
+  },
+  {
+   "kind": "stamp",
+   "text": "+$2,6 BILLONES AL AÑO",
+   "start": 37.385,
+   "end": 39.746,
+   "y": 1130,
+   "size": 78,
+   "bg": [
+    20,
+    20,
+    20
+   ],
+   "rot": -4
+  },
+  {
+   "kind": "box",
+   "text": "ESCUELAS",
+   "start": 41.077,
+   "end": 45.246,
+   "y": 300,
+   "size": 78,
+   "rot": -3
+  },
+  {
+   "kind": "box",
+   "text": "HOSPITALES",
+   "start": 41.846,
+   "end": 45.246,
+   "y": 500,
+   "size": 78,
+   "bg": [
+    255,
+    255,
+    255
+   ],
+   "rot": 2
+  },
+  {
+   "kind": "box",
+   "text": "RUTAS SIN POZOS",
+   "start": 42.865,
+   "end": 45.246,
+   "y": 700,
+   "size": 78,
+   "bg": [
+    24,
+    120,
+    120
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ],
+   "rot": -2
+  },
+  {
+   "kind": "box",
+   "text": "LA MAYORÍA DE LOS ESTATALES SÍ LABURA",
+   "start": 45.346,
+   "end": 50.15,
+   "y": 330,
+   "size": 66,
+   "bg": [
+    24,
+    120,
+    120
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "kind": "box",
+   "text": "A LOS ÑOQUIS LOS PAGAMOS TODOS",
+   "start": 47.942,
+   "end": 50.15,
+   "y": 600,
+   "size": 70,
+   "bg": [
+    226,
+    82,
+    62
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "kind": "box",
+   "text": "EL 29, PLATA ABAJO DEL PLATO",
+   "start": 50.25,
+   "end": 59.41,
+   "y": 320,
+   "size": 66,
+   "bg": [
+    255,
+    255,
+    255
+   ]
+  },
+  {
+   "kind": "box",
+   "text": "VOS, AL MENOS, TUS ÑOQUIS TE LOS COCINASTE",
+   "start": 54.827,
+   "end": 59.41,
+   "y": 560,
+   "size": 70
+  }
+ ],
+ "captions": [
+  {
+   "text": "Sabías que en",
+   "start": 0.0,
+   "end": 0.712
+  },
+  {
+   "text": "Argentina hay gente",
+   "start": 0.712,
+   "end": 1.962
+  },
+  {
+   "text": "que cobra un",
+   "start": 1.962,
+   "end": 2.442
+  },
+  {
+   "text": "sueldo por no",
+   "start": 2.442,
+   "end": 3.096
+  },
+  {
+   "text": "hacer nada",
+   "start": 3.096,
+   "end": 4.177
+  },
+  {
+   "text": "Y no",
+   "start": 4.25,
+   "end": 5.096
+  },
+  {
+   "text": "no hablo de",
+   "start": 5.096,
+   "end": 5.654
+  },
+  {
+   "text": "tu cuñado",
+   "start": 5.654,
+   "end": 6.577
+  },
+  {
+   "text": "Se les dice",
+   "start": 6.577,
+   "end": 7.212
+  },
+  {
+   "text": "ñoquis",
+   "start": 7.212,
+   "end": 8.792
+  },
+  {
+   "text": "Por qué",
+   "start": 8.865,
+   "end": 9.788
+  },
+  {
+   "text": "Porque como los",
+   "start": 9.788,
+   "end": 10.615
+  },
+  {
+   "text": "ñoquis del 29",
+   "start": 10.615,
+   "end": 11.327
+  },
+  {
+   "text": "aparecen una vez",
+   "start": 11.327,
+   "end": 12.692
+  },
+  {
+   "text": "por mes el",
+   "start": 12.692,
+   "end": 13.885
+  },
+  {
+   "text": "día de cobrar",
+   "start": 13.885,
+   "end": 15.215
+  },
+  {
+   "text": "Figuran en la",
+   "start": 15.25,
+   "end": 15.788
+  },
+  {
+   "text": "planilla",
+   "start": 15.788,
+   "end": 16.519
+  },
+  {
+   "text": "pero en la",
+   "start": 16.519,
+   "end": 16.904
+  },
+  {
+   "text": "oficina nadie los",
+   "start": 16.904,
+   "end": 17.904
+  },
+  {
+   "text": "vio nunca",
+   "start": 17.904,
+   "end": 18.75
+  },
+  {
+   "text": "Son como el",
+   "start": 18.75,
+   "end": 19.173
+  },
+  {
+   "text": "wifi de la",
+   "start": 19.173,
+   "end": 19.654
+  },
+  {
+   "text": "repartición",
+   "start": 19.654,
+   "end": 20.773
+  },
+  {
+   "text": "Dicen que está",
+   "start": 20.904,
+   "end": 21.962
+  },
+  {
+   "text": "pero no anda",
+   "start": 21.962,
+   "end": 22.808
+  },
+  {
+   "text": "Cuántos hay",
+   "start": 22.808,
+   "end": 23.269
+  },
+  {
+   "text": "Una estimación de",
+   "start": 23.269,
+   "end": 24.346
+  },
+  {
+   "text": "La Nación habló",
+   "start": 24.346,
+   "end": 25.346
+  },
+  {
+   "text": "de entre un",
+   "start": 25.346,
+   "end": 25.692
+  },
+  {
+   "text": "5 y un",
+   "start": 25.692,
+   "end": 26.231
+  },
+  {
+   "text": "7% de los",
+   "start": 26.231,
+   "end": 27.385
+  },
+  {
+   "text": "4 millones de",
+   "start": 27.385,
+   "end": 28.154
+  },
+  {
+   "text": "empleados públicos",
+   "start": 28.154,
+   "end": 29.462
+  },
+  {
+   "text": "Hagamos la cuenta",
+   "start": 29.462,
+   "end": 30.096
+  },
+  {
+   "text": "con el más",
+   "start": 30.096,
+   "end": 30.481
+  },
+  {
+   "text": "bajo",
+   "start": 30.481,
+   "end": 31.154
+  },
+  {
+   "text": "200.000 ñoquis",
+   "start": 31.154,
+   "end": 32.869
+  },
+  {
+   "text": "Si cada uno",
+   "start": 32.981,
+   "end": 33.538
+  },
+  {
+   "text": "cobra un palo",
+   "start": 33.538,
+   "end": 34.25
+  },
+  {
+   "text": "por mes",
+   "start": 34.25,
+   "end": 35.0
+  },
+  {
+   "text": "son 200.000 millones",
+   "start": 35.0,
+   "end": 36.192
+  },
+  {
+   "text": "de pesos por",
+   "start": 36.192,
+   "end": 36.788
+  },
+  {
+   "text": "mes",
+   "start": 36.788,
+   "end": 37.212
+  },
+  {
+   "text": "con aguinaldo más",
+   "start": 37.212,
+   "end": 38.038
+  },
+  {
+   "text": "de 2,6 billones",
+   "start": 38.038,
+   "end": 38.942
+  },
+  {
+   "text": "por año",
+   "start": 38.942,
+   "end": 39.846
+  },
+  {
+   "text": "Con esa guita",
+   "start": 39.846,
+   "end": 40.904
+  },
+  {
+   "text": "pagás escuelas",
+   "start": 40.904,
+   "end": 41.846
+  },
+  {
+   "text": "hospitales y rutas",
+   "start": 41.846,
+   "end": 43.231
+  },
+  {
+   "text": "sin pozos del",
+   "start": 43.231,
+   "end": 43.942
+  },
+  {
+   "text": "tamaño de una",
+   "start": 43.942,
+   "end": 44.442
+  },
+  {
+   "text": "pileta",
+   "start": 44.442,
+   "end": 45.346
+  },
+  {
+   "text": "Ojo",
+   "start": 45.346,
+   "end": 46.096
+  },
+  {
+   "text": "la mayoría de",
+   "start": 46.096,
+   "end": 46.615
+  },
+  {
+   "text": "los estatales labura",
+   "start": 46.615,
+   "end": 47.942
+  },
+  {
+   "text": "El problema es",
+   "start": 47.942,
+   "end": 48.788
+  },
+  {
+   "text": "que a los",
+   "start": 48.788,
+   "end": 49.019
+  },
+  {
+   "text": "ñoquis los pagamos",
+   "start": 49.019,
+   "end": 49.942
+  },
+  {
+   "text": "todos",
+   "start": 49.942,
+   "end": 50.25
+  },
+  {
+   "text": "Así que el",
+   "start": 50.25,
+   "end": 51.135
+  },
+  {
+   "text": "29",
+   "start": 51.135,
+   "end": 52.096
+  },
+  {
+   "text": "cuando pongas la",
+   "start": 52.096,
+   "end": 52.769
+  },
+  {
+   "text": "plata abajo del",
+   "start": 52.769,
+   "end": 53.923
+  },
+  {
+   "text": "plato",
+   "start": 53.923,
+   "end": 54.827
+  },
+  {
+   "text": "acordate",
+   "start": 54.827,
+   "end": 55.827
+  },
+  {
+   "text": "vos",
+   "start": 55.827,
+   "end": 56.385
+  },
+  {
+   "text": "por lo menos",
+   "start": 56.385,
+   "end": 57.038
+  },
+  {
+   "text": "tus ñoquis te",
+   "start": 57.038,
+   "end": 57.538
+  },
+  {
+   "text": "los cocinaste",
+   "start": 57.538,
+   "end": 58.515
+  }
+ ],
+ "sfx": [
+  {
+   "name": "pop",
+   "t": 2.096,
+   "vol": 0.35
+  },
+  {
+   "name": "pop",
+   "t": 4.25,
+   "vol": 0.35
+  },
+  {
+   "name": "scratch",
+   "t": 4.2,
+   "vol": 0.55
+  },
+  {
+   "name": "pop",
+   "t": 7.212,
+   "vol": 0.35
+  },
+  {
+   "name": "pop",
+   "t": 9.788,
+   "vol": 0.35
+  },
+  {
+   "name": "cash",
+   "t": 14.169,
+   "vol": 0.55
+  },
+  {
+   "name": "pop",
+   "t": 15.25,
+   "vol": 0.35
+  },
+  {
+   "name": "pop",
+   "t": 17.212,
+   "vol": 0.35
+  },
+  {
+   "name": "whoosh",
+   "t": 17.062,
+   "vol": 0.45
+  },
+  {
+   "name": "pop",
+   "t": 19.173,
+   "vol": 0.35
+  },
+  {
+   "name": "trombone",
+   "t": 22.315,
+   "vol": 0.42
+  },
+  {
+   "name": "pop",
+   "t": 22.808,
+   "vol": 0.35
+  },
+  {
+   "name": "pop",
+   "t": 25.692,
+   "vol": 0.35
+  },
+  {
+   "name": "pop",
+   "t": 27.385,
+   "vol": 0.35
+  },
+  {
+   "name": "pop",
+   "t": 27.385,
+   "vol": 0.35
+  },
+  {
+   "name": "pop",
+   "t": 31.154,
+   "vol": 0.35
+  },
+  {
+   "name": "pop",
+   "t": 32.981,
+   "vol": 0.35
+  },
+  {
+   "name": "pop",
+   "t": 35.6,
+   "vol": 0.35
+  },
+  {
+   "name": "cash",
+   "t": 36.1,
+   "vol": 0.6
+  },
+  {
+   "name": "cash",
+   "t": 38.173,
+   "vol": 0.6
+  },
+  {
+   "name": "pop",
+   "t": 41.077,
+   "vol": 0.35
+  },
+  {
+   "name": "pop",
+   "t": 41.846,
+   "vol": 0.35
+  },
+  {
+   "name": "pop",
+   "t": 42.865,
+   "vol": 0.35
+  },
+  {
+   "name": "scratch",
+   "t": 45.266,
+   "vol": 0.5
+  },
+  {
+   "name": "pop",
+   "t": 45.346,
+   "vol": 0.35
+  },
+  {
+   "name": "pop",
+   "t": 47.942,
+   "vol": 0.35
+  },
+  {
+   "name": "pop",
+   "t": 50.25,
+   "vol": 0.35
+  },
+  {
+   "name": "pop",
+   "t": 54.827,
+   "vol": 0.35
+  },
+  {
+   "name": "whoosh",
+   "t": 54.677,
+   "vol": 0.4
+  }
+ ]
+}
