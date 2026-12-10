@@ -10,7 +10,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import { Chart } from "./Chart";
-import { FPS, LEAD, SEGMENTS, segFrames, segStart, totalFrames, wordAt } from "./segments";
+import { FPS, LEAD, SEGMENTS, segFrames, segStart, totalFrames, cueAt } from "./segments";
 import { BODY, C, Fonts, HEAD, Highlight, KenBurns, PaperGrain, PopIn, Source, Subtitles } from "./ui";
 
 const sfx = (name: string) => staticFile(`audio/${name}.mp3`);
@@ -93,13 +93,13 @@ const S2Chart: React.FC = () => {
     <Chart
       title="¿Cuánto subieron los precios cada año?"
       reveal={{
-        2017: wordAt(1, "2017", 0.3),
-        2018: wordAt(1, "2018", 0.2),
-        2019: wordAt(1, "2019", 0.2),
+        2017: cueAt(1, "y2017", 0.3),
+        2018: cueAt(1, "y2018", 0.3),
+        2019: cueAt(1, "y2019", 0.3),
         2020: o - 14,
         2021: o - 6,
-        2022: o + wordAt(2, "2022", 0.2),
-        2023: o + wordAt(2, "211", 0),
+        2022: cueAt(1, "y2022", 0.3),
+        2023: cueAt(1, "y2023", 0),
       }}
     />
   );
@@ -124,8 +124,8 @@ const S4Maquinita: React.FC = () => (
 );
 
 const S5Sueldo: React.FC = () => {
-  const shrink = wordAt(4, "terminabas comprando");
-  const ens = wordAt(4, "ensalada");
+  const shrink = cueAt(4, "comprando");
+  const ens = cueAt(4, "ensalada");
   return (
     <AbsoluteFill>
       <KenBurns src="img/03_carrito.png" dur={segFrames(4)} panX={-25} />
@@ -148,7 +148,7 @@ const S5Sueldo: React.FC = () => {
           <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 32, color: C.mute }}>(sin aceite)</div>
         </PopIn>
       </RightText>
-      <Sfx at={shrink + 4} name="slide" volume={0.45} />
+      <Sfx at={shrink + 4} name="slide" volume={0.25} />
     </AbsoluteFill>
   );
 };
@@ -156,7 +156,7 @@ const S5Sueldo: React.FC = () => {
 const S6Mes: React.FC = () => {
   const frame = useCurrentFrame();
   const n = interpolate(frame, [4, 34], [0, 25.5], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const stamp = wordAt(5, "un solo mes");
+  const stamp = cueAt(5, "solomes");
   const st = spring({ frame: frame - stamp, fps: FPS, config: { damping: 9 } });
   return (
     <AbsoluteFill style={{ backgroundColor: C.paper, alignItems: "center", justifyContent: "center" }}>
@@ -187,21 +187,21 @@ const S7Motosierra: React.FC = () => (
   <AbsoluteFill>
     <KenBurns src="img/04_motosierra.png" dur={segFrames(6)} from={1.08} to={1.16} panX={-20} />
     <RightText top={330}>
-      <PopIn delay={wordAt(6, "déficit")}>
+      <PopIn delay={cueAt(6, "deficit")}>
         <Highlight size={84}>DÉFICIT CERO</Highlight>
       </PopIn>
-      <PopIn delay={wordAt(6, "chau")}>
+      <PopIn delay={cueAt(6, "chau")}>
         <Highlight size={84} color={C.teal} textColor="#fff">
           CHAU MAQUINITA
         </Highlight>
       </PopIn>
     </RightText>
-    <Sfx at={0} name="chainsaw" volume={0.22} />
+    <Sfx at={0} name="chainsaw" volume={0.45} />
   </AbsoluteFill>
 );
 
 const S8Resultado: React.FC = () => {
-  const m = wordAt(7, "mensual");
+  const m = cueAt(7, "mensual");
   return (
     <AbsoluteFill>
       <Chart
@@ -215,8 +215,8 @@ const S8Resultado: React.FC = () => {
           2021: -1,
           2022: -1,
           2023: -1,
-          2024: wordAt(7, "2024", 0.2),
-          2025: wordAt(7, "2025", 0.2),
+          2024: cueAt(7, "y2024", 0.3),
+          2025: cueAt(7, "y2025", 0.3),
         }}
       />
       <PopIn delay={m} style={{ position: "absolute", right: 90, top: 230 }}>
@@ -273,7 +273,7 @@ const Panel: React.FC<{
 };
 
 const S9AntesAhora: React.FC = () => {
-  const ahora = wordAt(8, "ahora");
+  const ahora = cueAt(8, "ahora");
   return (
     <AbsoluteFill style={{ backgroundColor: C.paper }}>
       <Panel side="left" color={C.coral} tag="ANTES · 2023" infl="211%" keep={32} delay={2} food="ENSALADA" />
@@ -308,15 +308,15 @@ const S10Cierre: React.FC = () => (
   <AbsoluteFill>
     <KenBurns src="img/05_asado.png" dur={segFrames(9)} from={1.03} to={1.12} panX={-25} />
     <RightText top={280}>
-      <PopIn delay={wordAt(9, "Pero")}>
+      <PopIn delay={cueAt(9, "pero")}>
         <Highlight size={70}>TU SUELDO YA</Highlight>
       </PopIn>
-      <PopIn delay={wordAt(9, "Pero", 0.3)}>
+      <PopIn delay={cueAt(9, "pero", 0.4)}>
         <Highlight size={70} color={C.teal} textColor="#fff">
           NO SE DERRITE
         </Highlight>
       </PopIn>
-      <PopIn delay={wordAt(9, "parrilla")}>
+      <PopIn delay={cueAt(9, "parrilla")}>
         <div style={{ fontFamily: HEAD, fontSize: 46, color: C.ink, paddingLeft: 14, marginTop: 20 }}>
           ¿Prendemos la parrilla?
         </div>
@@ -330,7 +330,9 @@ const S10Cierre: React.FC = () => (
 const Music: React.FC = () => {
   const cut = segStart(6);
   const end = totalFrames();
-  const MV = 0.11;
+  // niveles medidos: antes -28.7 LUFS, ahora -25.5 LUFS -> ambas a ~-33 LUFS (voz en -16)
+  const MV_ANTES = 0.6;
+  const MV_AHORA = 0.42;
   return (
     <>
       <Sequence from={0} durationInFrames={cut + 15} layout="none">
@@ -338,7 +340,7 @@ const Music: React.FC = () => {
           src={sfx("music_antes")}
           loop
           volume={(f) =>
-            MV * interpolate(f, [0, 20, cut - 5, cut + 15], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
+            MV_ANTES * interpolate(f, [0, 20, cut - 5, cut + 15], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
           }
         />
       </Sequence>
@@ -347,7 +349,7 @@ const Music: React.FC = () => {
           src={sfx("music_ahora")}
           loop
           volume={(f) =>
-            MV * 1.1 * interpolate(f, [0, 15, end - cut - 40, end - cut], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
+            MV_AHORA * interpolate(f, [0, 15, end - cut - 40, end - cut], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
           }
         />
       </Sequence>
@@ -361,7 +363,7 @@ export const Inflacion: React.FC = () => {
       <Fonts />
       <Scene i={0} whoosh={false}>
         <S1Hook />
-        <Sfx at={segStart(0) + wordAt(0, "cobrabas")} name="kaching" volume={0.3} />
+        <Sfx at={segStart(0) + cueAt(0, "cobrabas")} name="kaching" volume={0.3} />
       </Scene>
       <Scene i={1} span={2}>
         <S2Chart />
@@ -399,21 +401,21 @@ export const Inflacion: React.FC = () => {
 
       {/* Audio */}
       <Sequence from={Math.round(LEAD * FPS)} layout="none">
-        <Audio src={staticFile("voice/narracion.mp3")} volume={1} />
+        <Audio src={staticFile("voice/narracion.wav")} volume={1} />
       </Sequence>
       <Music />
       {/* "pop" en cada barra del gráfico */}
       {[
-        segStart(1) + wordAt(1, "2017", 0.3),
-        segStart(1) + wordAt(1, "2018", 0.2),
-        segStart(1) + wordAt(1, "2019", 0.2),
-        segStart(2) + wordAt(2, "2022", 0.2),
-        segStart(7) + wordAt(7, "2024", 0.2),
-        segStart(7) + wordAt(7, "2025", 0.2),
+        segStart(1) + cueAt(1, "y2017", 0.3),
+        segStart(1) + cueAt(1, "y2018", 0.3),
+        segStart(1) + cueAt(1, "y2019", 0.3),
+        segStart(2) + cueAt(2, "y2022", 0.3),
+        segStart(7) + cueAt(7, "y2024", 0.3),
+        segStart(7) + cueAt(7, "y2025", 0.3),
       ].map((f) => (
         <Sfx key={f} at={f} name="pop" volume={0.5} />
       ))}
-      <Sfx at={segStart(2) + wordAt(2, "211")} name="kaching" volume={0.35} />
+      <Sfx at={segStart(2) + cueAt(2, "y2023")} name="kaching" volume={0.35} />
     </AbsoluteFill>
   );
 };
