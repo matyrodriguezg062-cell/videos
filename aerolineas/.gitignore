@@ -1,0 +1,4 @@
+build/
+sfx/
+audio/test_seed.mp3*
+img/requests.json
