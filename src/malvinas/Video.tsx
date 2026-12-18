@@ -301,7 +301,7 @@ const Chip: React.FC<{ text: string; delay: number; x: number; y: number; bg?: s
   );
 };
 
-const CheckItem: React.FC<{ text: string; delay: number; y: number }> = ({ text, delay, y }) => {
+const CheckItem: React.FC<{ text: string; delay: number; y: number; size?: number }> = ({ text, delay, y, size = 92 }) => {
   const frame = useCurrentFrame() - delay;
   const { fps } = useVideoConfig();
   if (frame < 0) return null;
@@ -311,7 +311,7 @@ const CheckItem: React.FC<{ text: string; delay: number; y: number }> = ({ text,
     <div
       style={{
         position: "absolute",
-        left: 150,
+        left: 90,
         top: y,
         display: "flex",
         alignItems: "center",
@@ -345,7 +345,9 @@ const CheckItem: React.FC<{ text: string; delay: number; y: number }> = ({ text,
       <div
         style={{
           fontFamily: TITLE,
-          fontSize: 92,
+          fontSize: size,
+          lineHeight: 1.05,
+          whiteSpace: "pre-line",
           color: INK,
           background: "rgba(251,248,240,0.92)",
           padding: "0 18px",
@@ -469,132 +471,134 @@ const rel = (id: string, sec: number, scenesFrom: number) => f(seg(id).start + s
 const Scenes: React.FC = () => {
   const sc = (id: string) => T.scenes.find((s) => s.id === id)!;
   const d = (id: string) => f(sc(id).to - sc(id).from);
+  const at = (id: string, sec: number) => rel(id, sec, sc(id).from);
 
   return (
     <>
-      {/* 1 — tarea obligatoria */}
+      {/* 1 — media sancion */}
       <SceneWrap from={sc("s01").from} to={sc("s01").to}>
         <Cutout src={sc("s01").img} dur={d("s01")} rotate={-3} />
-        <Marker top={1180} size={120} delay={rel("s01", 2.2, sc("s01").from)}>
-          {"Tarea obligatoria"}
-        </Marker>
-        <Chip text="sobre Malvinas" delay={rel("s01", 3.0, sc("s01").from)} x={540} y={1380} bg={CELESTE} color={INK} />
-      </SceneWrap>
-
-      {/* 2 — no te la copia nadie */}
-      <SceneWrap from={sc("s02").from} to={sc("s02").to}>
-        <Cutout src={sc("s01").img} dur={d("s02") + 60} rotate={2} dir={-1} />
-        <Stamp text={"Prohibido\ncopiarse"} top={560} size={150} delay={rel("s02", 1.3, sc("s02").from)} />
-      </SceneWrap>
-
-      {/* 3 — ley 27.671 */}
-      <SceneWrap from={sc("s03").from} to={sc("s03").to}>
-        <Cutout src={sc("s03").img} dur={d("s03")} rotate={-1.5} />
-        <Marker top={1130} size={170} delay={rel("s03", 0.4, sc("s03").from)}>
-          {"Ley 27.671"}
-        </Marker>
-        <Chip text='alias "Ley Malvinas"' delay={rel("s03", 2.2, sc("s03").from)} x={540} y={1390} bg={INK} rotate={-2} />
-        <Chip text="2022" delay={rel("s03", 3.4, sc("s03").from)} x={860} y={300} bg={RED} size={70} rotate={8} />
-      </SceneWrap>
-
-      {/* 4 — obligatoria / periodica / permanente */}
-      <SceneWrap from={sc("s04").from} to={sc("s04").to}>
-        <Cutout src={sc("s04").img} dur={d("s04")} rotate={2} dir={-1} />
-        <Chip text="Obligatoria" delay={rel("s04", 1.1, sc("s04").from)} x={540} y={420} bg={INK} size={70} rotate={-3} />
-        <Chip text="Periódica" delay={rel("s04", 1.8, sc("s04").from)} x={540} y={560} bg={CELESTE} color={INK} size={70} rotate={2} />
-        <Chip text="Permanente" delay={rel("s04", 2.5, sc("s04").from)} x={540} y={700} bg={RED} size={70} rotate={-2} />
-        <Marker top={1150} size={100} delay={rel("s04", 3.6, sc("s04").from)}>
-          {"vuelve siempre,\ncomo el mate"}
-        </Marker>
-      </SceneWrap>
-
-      {/* 5 — tres poderes */}
-      <SceneWrap from={sc("s05").from} to={sc("s05").to}>
-        <Cutout src={sc("s05").img} dur={d("s05")} rotate={-2} />
-        <Marker top={340} size={96} delay={rel("s05", 1.0, sc("s05").from)}>
-          {"Función pública"}
-        </Marker>
-        <Chip text="Ejecutivo" delay={rel("s05", 2.9, sc("s05").from)} x={300} y={1180} size={54} rotate={-4} />
-        <Chip text="Legislativo" delay={rel("s05", 3.2, sc("s05").from)} x={760} y={1240} size={54} bg={CELESTE} color={INK} rotate={3} />
-        <Chip text="Judicial" delay={rel("s05", 3.5, sc("s05").from)} x={420} y={1340} size={54} bg={RED} rotate={-1} />
-      </SceneWrap>
-
-      {/* 6 — decretos vs libro de entrada */}
-      <SceneWrap from={sc("s06").from} to={sc("s06").to}>
-        <Cutout src={sc("s06").img} dur={d("s06")} rotate={1.5} dir={-1} />
-        <Stamp text="Decretos" top={420} size={110} color={INK} rotate={-8} delay={rel("s06", 0.6, sc("s06").from)} />
-        <Stamp text={"Libro de\nentrada"} top={1050} size={110} color={RED} rotate={7} delay={rel("s06", 2.0, sc("s06").from)} />
-      </SceneWrap>
-
-      {/* 7 — checklist */}
-      <SceneWrap from={sc("s07").from} to={sc("s07").to}>
-        <div style={{ opacity: 0.55 }}>
-          <Cutout src={sc("s07").img} dur={d("s07")} rotate={-1} />
-        </div>
-        {["Históricos", "Geográficos", "Ambientales", "Jurídicos", "Políticos"].map((w, i) => (
-          <CheckItem key={w} text={w} y={380 + i * 140} delay={rel("s07", 1.6 + i * 0.62, sc("s07").from)} />
-        ))}
-      </SceneWrap>
-
-      {/* 8 — spoiler */}
-      <SceneWrap from={sc("s08").from} to={sc("s08").to}>
-        <Cutout src={sc("s08").img} dur={d("s08")} rotate={2} dir={-1} />
-        <Chip text="Spoiler" delay={0} x={540} y={330} bg={RED} size={80} rotate={-6} />
-        <Marker top={500} size={70} font={BODY} delay={rel("s08", 0.8, sc("s08").from)} bg="#FBF8F0">
-          {"versión corta:"}
-        </Marker>
-        <Marker top={580} size={150} delay={rel("s08", 1.5, sc("s08").from)} bg={CELESTE}>
-          {"Son argentinas"}
-        </Marker>
-        <Marker top={1130} size={70} font={BODY} delay={rel("s08", 2.4, sc("s08").from)}>
-          {"versión larga:\nun curso entero"}
-        </Marker>
-      </SceneWrap>
-
-      {/* 9 — cancilleria */}
-      <SceneWrap from={sc("s09").from} to={sc("s09").to}>
-        <Cutout src={sc("s09").img} dur={d("s09")} rotate={-2} />
-        <Marker top={350} size={140} delay={rel("s09", 0.8, sc("s09").from)}>
-          {"Cancillería"}
-        </Marker>
-        <Marker top={1130} size={58} font={BODY} delay={rel("s09", 1.9, sc("s09").from)} bg={CELESTE}>
-          {"Secretaría de Malvinas,\nAntártida y Atlántico Sur"}
-        </Marker>
-        <Chip text="Reglamentada: Decreto 720/2022" delay={rel("s09", 3.1, sc("s09").from)} x={540} y={1370} size={40} />
-      </SceneWrap>
-
-      {/* 10a — constitucion */}
-      <SceneWrap from={sc("s10a").from} to={sc("s10a").to}>
-        <Cutout src={sc("s10a").img} dur={d("s10a")} rotate={1.5} dir={-1} />
-        <Marker top={330} size={110} delay={rel("s10", 0.9, sc("s10a").from)}>
-          {"Soberanía"}
-        </Marker>
-        <Chip text="Constitución Nacional · 1994" delay={rel("s10", 2.4, sc("s10a").from)} x={540} y={1190} size={50} bg={INK} rotate={-2} />
-        <Chip text="Disposición transitoria 1ª" delay={rel("s10", 3.0, sc("s10a").from)} x={540} y={1300} size={42} bg={CELESTE} color={INK} rotate={1} />
-      </SceneWrap>
-
-      {/* 10b — sticker del auto */}
-      <SceneWrap from={sc("s10b").from} to={sc("s10b").to}>
-        <Cutout src={sc("s10b").img} dur={d("s10b")} rotate={-2} />
-        <Sticker delay={f(T.marks.sticker - sc("s10b").from)} />
-        <Marker top={1220} size={86} delay={f(T.marks.conocer - sc("s10b").from)}>
-          {"conocerlo de verdad"}
-        </Marker>
-      </SceneWrap>
-
-      {/* 11 — cierre */}
-      <SceneWrap from={sc("s11").from} to={sc("s11").to}>
-        <Cutout src={sc("s11").img} dur={d("s11")} rotate={1} dir={-1} />
-        <Marker top={330} size={150} delay={rel("s11", 0.2, sc("s11").from)} bg={CELESTE}>
+        <Marker top={1160} size={150} delay={at("s01", 1.2)} bg={CELESTE}>
           {"Ley Malvinas"}
         </Marker>
-        <Marker top={500} size={80} delay={rel("s11", 1.1, sc("s11").from)}>
-          {"en 60 segundos"}
+        <Chip text="Media sanción en Diputados" delay={at("s01", 2.0)} x={540} y={1390} bg={INK} size={50} rotate={-2} />
+      </SceneWrap>
+
+      {/* 2 — buffet libre */}
+      <SceneWrap from={sc("s02").from} to={sc("s02").to}>
+        <Cutout src={sc("s02").img} dur={d("s02")} rotate={2} dir={-1} />
+        <Stamp text={"Buffet\ncerrado"} top={560} size={160} delay={at("s02", 2.2)} />
+      </SceneWrap>
+
+      {/* 3 — votacion */}
+      <SceneWrap from={sc("s03").from} to={sc("s03").to}>
+        <Cutout src={sc("s03").img} dur={d("s03")} rotate={-1.5} />
+        <Marker top={340} size={72} delay={at("s03", 0.5)}>
+          {"Defensa de la\nSoberanía Nacional"}
         </Marker>
-        <Chip text="Compartilo ↗" delay={rel("s11", 1.9, sc("s11").from)} x={540} y={1180} bg={RED} size={70} rotate={-3} />
-        <Stamp text={"Tarea\nhecha"} top={1360} size={90} color={INK} rotate={10} delay={rel("s11", 5.0, sc("s11").from)} />
+        <Scoreboard delay={at("s03", 2.6)} />
+      </SceneWrap>
+
+      {/* 4 — que castiga */}
+      <SceneWrap from={sc("s04").from} to={sc("s04").to}>
+        <Cutout src={sc("s04").img} dur={d("s04")} rotate={2} dir={-1} />
+        <Marker top={1150} size={84} delay={at("s04", 2.4)}>
+          {"sin autorización\nargentina"}
+        </Marker>
+        <Chip text="Pesca" delay={at("s04", 4.3)} x={540} y={420} bg={INK} size={72} rotate={-3} />
+        <Chip text="Petróleo" delay={at("s04", 4.8)} x={540} y={560} bg={CELESTE} color={INK} size={72} rotate={2} />
+        <Chip text="Minería" delay={at("s04", 5.3)} x={540} y={700} bg={RED} size={72} rotate={-2} />
+      </SceneWrap>
+
+      {/* 5 — penas */}
+      <SceneWrap from={sc("s05").from} to={sc("s05").to}>
+        <div style={{ opacity: 0.55 }}>
+          <Cutout src={sc("s05").img} dur={d("s05")} rotate={-1} />
+        </div>
+        <CheckItem text={"Hasta 20 años\nde prisión"} y={380} size={78} delay={at("s05", 0.9)} />
+        <CheckItem text={"Multas en barriles\nde petróleo"} y={640} size={78} delay={at("s05", 2.4)} />
+        <CheckItem text={"Inhabilitación\nhasta 20 años"} y={900} size={78} delay={at("s05", 4.1)} />
+      </SceneWrap>
+
+      {/* 6 — asado */}
+      <SceneWrap from={sc("s06").from} to={sc("s06").to}>
+        <Cutout src={sc("s06").img} dur={d("s06")} rotate={1.5} dir={-1} />
+        <Chip text="Calamar trucho" delay={at("s06", 0.7)} x={540} y={380} bg={INK} size={64} rotate={-4} />
+        <Marker top={1150} size={96} delay={at("s06", 1.8)}>
+          {"más caro que\nun asado"}
+        </Marker>
+        <Chip text="en Puerto Madero" delay={at("s06", 2.8)} x={540} y={1400} bg={RED} size={56} rotate={3} />
+      </SceneWrap>
+
+      {/* 7 — juicio en ausencia */}
+      <SceneWrap from={sc("s07").from} to={sc("s07").to}>
+        <Cutout src={sc("s07").img} dur={d("s07")} rotate={-2} />
+        <Stamp text={"Juicio en\nausencia"} top={520} size={140} delay={at("s07", 1.6)} />
+        <Chip text="¿Hacerse el distraído? No va más" delay={at("s07", 2.8)} x={540} y={1300} bg={INK} size={44} rotate={-2} />
+      </SceneWrap>
+
+      {/* 8 — consejo */}
+      <SceneWrap from={sc("s08").from} to={sc("s08").to}>
+        <Cutout src={sc("s08").img} dur={d("s08")} rotate={2} dir={-1} />
+        <Marker top={320} size={88} delay={at("s08", 0.9)}>
+          {"Consejo de\nAsuntos Estratégicos"}
+        </Marker>
+        <Chip text="Lo preside el Presidente" delay={at("s08", 3.0)} x={540} y={1180} bg={INK} size={52} rotate={-2} />
+        <Chip text="Control del Congreso" delay={at("s08", 4.1)} x={540} y={1300} bg={CELESTE} color={INK} size={52} rotate={2} />
+      </SceneWrap>
+
+      {/* 9 — con hechos */}
+      <SceneWrap from={sc("s09").from} to={sc("s09").to}>
+        <Cutout src={sc("s09").img} dur={d("s09")} rotate={-1.5} />
+        <Marker top={330} size={96} delay={at("s09", 2.2)} bg="#FBF8F0">
+          {"no se declama"}
+        </Marker>
+        <Marker top={1150} size={110} delay={at("s09", 3.2)} bg={CELESTE}>
+          {"se defiende\ncon hechos"}
+        </Marker>
+      </SceneWrap>
+
+      {/* 10 — cierre */}
+      <SceneWrap from={sc("s10").from} to={sc("s10").to}>
+        <Cutout src={sc("s10").img} dur={d("s10")} rotate={1} dir={-1} />
+        <Chip text="Próxima parada: Senado" delay={at("s10", 0.4)} x={540} y={350} bg={INK} size={60} rotate={-3} />
+        <Sticker delay={at("s10", 2.2)} />
+        <Chip text="Compartilo ↗" delay={at("s10", 3.6)} x={540} y={1300} bg={RED} size={72} rotate={-3} />
       </SceneWrap>
     </>
+  );
+};
+
+const Scoreboard: React.FC<{ delay: number }> = ({ delay }) => {
+  const frame = useCurrentFrame() - delay;
+  const { fps } = useVideoConfig();
+  if (frame < 0) return null;
+  const s = spring({ frame, fps, config: { damping: 12, stiffness: 150 } });
+  const count = (n: number) => Math.round(interpolate(frame, [4, 30], [0, n], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
+  const box = (label: string, n: number, bg: string, color: string) => (
+    <div style={{ background: bg, color, padding: "18px 34px", borderRadius: 16, textAlign: "center", boxShadow: "0 12px 26px rgba(0,0,0,0.35)" }}>
+      <div style={{ fontFamily: TITLE, fontSize: 150, lineHeight: 1 }}>{count(n)}</div>
+      <div style={{ fontFamily: BODY, fontWeight: 900, fontSize: 40, textTransform: "uppercase" }}>{label}</div>
+    </div>
+  );
+  return (
+    <div
+      style={{
+        position: "absolute",
+        top: 1020,
+        left: 0,
+        right: 0,
+        display: "flex",
+        justifyContent: "center",
+        alignItems: "center",
+        gap: 30,
+        transform: `scale(${s}) rotate(-2deg)`,
+      }}
+    >
+      {box("a favor", 138, CELESTE, INK)}
+      <div style={{ fontFamily: TITLE, fontSize: 80, color: INK }}>VS</div>
+      {box("en contra", 110, INK, "white")}
+    </div>
   );
 };
 
