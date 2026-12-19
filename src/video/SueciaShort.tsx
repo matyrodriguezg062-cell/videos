@@ -171,7 +171,7 @@ export const SueciaShort: React.FC = () => {
           durationInFrames={FPS * 3}
           name={`SFX · ${x.file}`}
         >
-          <Audio src={staticFile(`sfx/${x.file}`)} volume={x.vol} />
+          <Audio src={staticFile(`sfx/${x.file}`)} volume={() => x.vol} />
         </Sequence>
       ))}
     </AbsoluteFill>
