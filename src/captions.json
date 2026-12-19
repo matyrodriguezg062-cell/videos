@@ -1,0 +1,1014 @@
+{
+ "hook": [
+  {
+   "startMs": 94.625,
+   "endMs": 1121.416,
+   "words": [
+    {
+     "text": "Amanece",
+     "startMs": 94.625,
+     "endMs": 596.875,
+     "key": false
+    },
+    {
+     "text": "en",
+     "startMs": 608.041,
+     "endMs": 674.999,
+     "key": false
+    },
+    {
+     "text": "Baviera.",
+     "startMs": 686.166,
+     "endMs": 1121.416,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 1886.166,
+   "endMs": 3180.791,
+   "words": [
+    {
+     "text": "La",
+     "startMs": 1886.166,
+     "endMs": 2031.249,
+     "key": false
+    },
+    {
+     "text": "policía",
+     "startMs": 2042.416,
+     "endMs": 2488.832,
+     "key": true
+    },
+    {
+     "text": "toca",
+     "startMs": 2500.0,
+     "endMs": 2756.708,
+     "key": false
+    },
+    {
+     "text": "la",
+     "startMs": 2767.875,
+     "endMs": 2868.333,
+     "key": false
+    },
+    {
+     "text": "puerta",
+     "startMs": 2879.458,
+     "endMs": 3180.791,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 3191.958,
+   "endMs": 4017.874,
+   "words": [
+    {
+     "text": "de",
+     "startMs": 3191.958,
+     "endMs": 3303.583,
+     "key": false
+    },
+    {
+     "text": "un",
+     "startMs": 3314.75,
+     "endMs": 3448.666,
+     "key": false
+    },
+    {
+     "text": "jubilado.",
+     "startMs": 3459.833,
+     "endMs": 4017.874,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 4787.958,
+   "endMs": 5457.582,
+   "words": [
+    {
+     "text": "¿Su",
+     "startMs": 4787.958,
+     "endMs": 4999.999,
+     "key": false
+    },
+    {
+     "text": "delito?",
+     "startMs": 5011.166,
+     "endMs": 5457.582,
+     "key": true
+    }
+   ]
+  },
+  {
+   "startMs": 6238.833,
+   "endMs": 6752.25,
+   "words": [
+    {
+     "text": "Un",
+     "startMs": 6238.833,
+     "endMs": 6395.083,
+     "key": false
+    },
+    {
+     "text": "meme.",
+     "startMs": 6406.25,
+     "endMs": 6752.25,
+     "key": true
+    }
+   ]
+  }
+ ],
+ "niehoff": [
+  {
+   "startMs": 94.625,
+   "endMs": 1378.125,
+   "words": [
+    {
+     "text": "Stefan",
+     "startMs": 94.625,
+     "endMs": 574.541,
+     "key": false
+    },
+    {
+     "text": "Niehoff",
+     "startMs": 585.708,
+     "endMs": 898.208,
+     "key": false
+    },
+    {
+     "text": "compartió",
+     "startMs": 909.375,
+     "endMs": 1378.125,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 1389.291,
+   "endMs": 2505.333,
+   "words": [
+    {
+     "text": "una",
+     "startMs": 1389.291,
+     "endMs": 1556.707,
+     "key": false
+    },
+    {
+     "text": "imagen",
+     "startMs": 1567.875,
+     "endMs": 1947.333,
+     "key": false
+    },
+    {
+     "text": "que",
+     "startMs": 1958.5,
+     "endMs": 2058.958,
+     "key": false
+    },
+    {
+     "text": "llamaba",
+     "startMs": 2070.083,
+     "endMs": 2505.333,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 2750.875,
+   "endMs": 4190.625,
+   "words": [
+    {
+     "text": "«tonto»",
+     "startMs": 2750.875,
+     "endMs": 3108.0,
+     "key": true
+    },
+    {
+     "text": "al",
+     "startMs": 3286.625,
+     "endMs": 3431.708,
+     "key": false
+    },
+    {
+     "text": "ministro",
+     "startMs": 3442.875,
+     "endMs": 3867.0,
+     "key": false
+    },
+    {
+     "text": "Habeck.",
+     "startMs": 3878.125,
+     "endMs": 4190.625,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 4955.375,
+   "endMs": 5558.041,
+   "words": [
+    {
+     "text": "Resultado:",
+     "startMs": 4955.375,
+     "endMs": 5558.041,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 5803.583,
+   "endMs": 6886.166,
+   "words": [
+    {
+     "text": "registro",
+     "startMs": 5803.583,
+     "endMs": 6261.166,
+     "key": true
+    },
+    {
+     "text": "de",
+     "startMs": 6272.333,
+     "endMs": 6361.624,
+     "key": false
+    },
+    {
+     "text": "su",
+     "startMs": 6372.75,
+     "endMs": 6495.5,
+     "key": false
+    },
+    {
+     "text": "casa.",
+     "startMs": 6506.708,
+     "endMs": 6886.166,
+     "key": false
+    }
+   ]
+  }
+ ],
+ "giro1": [
+  {
+   "startMs": 94.625,
+   "endMs": 1266.499,
+   "words": [
+    {
+     "text": "Ese",
+     "startMs": 94.625,
+     "endMs": 362.5,
+     "key": false
+    },
+    {
+     "text": "cargo",
+     "startMs": 373.666,
+     "endMs": 686.166,
+     "key": false
+    },
+    {
+     "text": "se",
+     "startMs": 697.333,
+     "endMs": 797.791,
+     "key": false
+    },
+    {
+     "text": "archivó.",
+     "startMs": 808.916,
+     "endMs": 1266.499,
+     "key": true
+    }
+   ]
+  },
+  {
+   "startMs": 2042.416,
+   "endMs": 3247.791,
+   "words": [
+    {
+     "text": "Pero",
+     "startMs": 2042.416,
+     "endMs": 2198.666,
+     "key": false
+    },
+    {
+     "text": "en",
+     "startMs": 2209.833,
+     "endMs": 2276.791,
+     "key": false
+    },
+    {
+     "text": "sus",
+     "startMs": 2287.958,
+     "endMs": 2455.374,
+     "key": false
+    },
+    {
+     "text": "posteos",
+     "startMs": 2466.5,
+     "endMs": 2890.625,
+     "key": false
+    },
+    {
+     "text": "hallaron",
+     "startMs": 2901.791,
+     "endMs": 3247.791,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 3258.916,
+   "endMs": 4709.791,
+   "words": [
+    {
+     "text": "símbolos",
+     "startMs": 3258.916,
+     "endMs": 3716.499,
+     "key": false
+    },
+    {
+     "text": "nazis",
+     "startMs": 3727.666,
+     "endMs": 4028.999,
+     "key": true
+    },
+    {
+     "text": "satíricos.",
+     "startMs": 4040.166,
+     "endMs": 4709.791,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 5479.916,
+   "endMs": 5870.541,
+   "words": [
+    {
+     "text": "Multa:",
+     "startMs": 5479.916,
+     "endMs": 5870.541,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 6127.25,
+   "endMs": 7790.166,
+   "words": [
+    {
+     "text": "825 €.",
+     "startMs": 6127.25,
+     "endMs": 7790.166,
+     "key": true
+    }
+   ]
+  }
+ ],
+ "bendels": [
+  {
+   "startMs": 94.625,
+   "endMs": 719.625,
+   "words": [
+    {
+     "text": "Otro",
+     "startMs": 94.625,
+     "endMs": 351.333,
+     "key": false
+    },
+    {
+     "text": "caso:",
+     "startMs": 362.5,
+     "endMs": 719.625,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 998.666,
+   "endMs": 2003.125,
+   "words": [
+    {
+     "text": "un",
+     "startMs": 998.666,
+     "endMs": 1099.124,
+     "key": false
+    },
+    {
+     "text": "periodista",
+     "startMs": 1110.25,
+     "endMs": 1645.958,
+     "key": false
+    },
+    {
+     "text": "publicó",
+     "startMs": 1657.125,
+     "endMs": 2003.125,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 2014.291,
+   "endMs": 3085.708,
+   "words": [
+    {
+     "text": "una",
+     "startMs": 2014.291,
+     "endMs": 2215.166,
+     "key": false
+    },
+    {
+     "text": "foto",
+     "startMs": 2226.333,
+     "endMs": 2494.208,
+     "key": false
+    },
+    {
+     "text": "trucada",
+     "startMs": 2505.375,
+     "endMs": 2884.833,
+     "key": true
+    },
+    {
+     "text": "de",
+     "startMs": 2896.0,
+     "endMs": 2996.458,
+     "key": false
+    },
+    {
+     "text": "la",
+     "startMs": 3007.583,
+     "endMs": 3085.708,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 3096.875,
+   "endMs": 4212.916,
+   "words": [
+    {
+     "text": "ministra",
+     "startMs": 3096.875,
+     "endMs": 3521.0,
+     "key": false
+    },
+    {
+     "text": "del",
+     "startMs": 3532.125,
+     "endMs": 3677.208,
+     "key": false
+    },
+    {
+     "text": "Interior.",
+     "startMs": 3688.375,
+     "endMs": 4212.916,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 4977.666,
+   "endMs": 5859.375,
+   "words": [
+    {
+     "text": "Condena",
+     "startMs": 4977.666,
+     "endMs": 5368.291,
+     "key": false
+    },
+    {
+     "text": "en",
+     "startMs": 5379.458,
+     "endMs": 5457.583,
+     "key": false
+    },
+    {
+     "text": "Bamberg:",
+     "startMs": 5468.75,
+     "endMs": 5859.375,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 6104.916,
+   "endMs": 7176.332,
+   "words": [
+    {
+     "text": "siete",
+     "startMs": 6104.916,
+     "endMs": 6417.416,
+     "key": true
+    },
+    {
+     "text": "meses",
+     "startMs": 6428.583,
+     "endMs": 6752.249,
+     "key": false
+    },
+    {
+     "text": "de",
+     "startMs": 6763.375,
+     "endMs": 6841.5,
+     "key": false
+    },
+    {
+     "text": "prisión",
+     "startMs": 6852.666,
+     "endMs": 7176.332,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 7187.5,
+   "endMs": 7845.999,
+   "words": [
+    {
+     "text": "en",
+     "startMs": 7187.5,
+     "endMs": 7265.625,
+     "key": false
+    },
+    {
+     "text": "suspenso.",
+     "startMs": 7276.791,
+     "endMs": 7845.999,
+     "key": false
+    }
+   ]
+  }
+ ],
+ "giro2": [
+  {
+   "startMs": 94.625,
+   "endMs": 1701.791,
+   "words": [
+    {
+     "text": "Pero",
+     "startMs": 94.625,
+     "endMs": 295.5,
+     "key": false
+    },
+    {
+     "text": "en",
+     "startMs": 306.708,
+     "endMs": 384.833,
+     "key": false
+    },
+    {
+     "text": "enero",
+     "startMs": 396.0,
+     "endMs": 686.166,
+     "key": false
+    },
+    {
+     "text": "de",
+     "startMs": 697.333,
+     "endMs": 775.458,
+     "key": false
+    },
+    {
+     "text": "2026,",
+     "startMs": 786.625,
+     "endMs": 1701.791,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 1936.166,
+   "endMs": 3174.999,
+   "words": [
+    {
+     "text": "otro",
+     "startMs": 1936.166,
+     "endMs": 2159.374,
+     "key": false
+    },
+    {
+     "text": "tribunal",
+     "startMs": 2170.541,
+     "endMs": 2594.666,
+     "key": false
+    },
+    {
+     "text": "lo",
+     "startMs": 2605.791,
+     "endMs": 2672.749,
+     "key": false
+    },
+    {
+     "text": "absolvió:",
+     "startMs": 2683.916,
+     "endMs": 3174.999,
+     "key": true
+    }
+   ]
+  },
+  {
+   "startMs": 3409.375,
+   "endMs": 4837.958,
+   "words": [
+    {
+     "text": "era",
+     "startMs": 3409.375,
+     "endMs": 3576.791,
+     "key": false
+    },
+    {
+     "text": "sátira,",
+     "startMs": 3587.958,
+     "endMs": 4056.708,
+     "key": true
+    },
+    {
+     "text": "protegida",
+     "startMs": 4302.25,
+     "endMs": 4837.958,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 4849.125,
+   "endMs": 6244.166,
+   "words": [
+    {
+     "text": "por",
+     "startMs": 4849.125,
+     "endMs": 5016.541,
+     "key": false
+    },
+    {
+     "text": "la",
+     "startMs": 5027.666,
+     "endMs": 5094.624,
+     "key": false
+    },
+    {
+     "text": "libertad",
+     "startMs": 5105.791,
+     "endMs": 5563.374,
+     "key": true
+    },
+    {
+     "text": "de",
+     "startMs": 5574.541,
+     "endMs": 5641.499,
+     "key": false
+    },
+    {
+     "text": "expresión.",
+     "startMs": 5652.666,
+     "endMs": 6244.166,
+     "key": false
+    }
+   ]
+  }
+ ],
+ "connolly": [
+  {
+   "startMs": 94.625,
+   "endMs": 1858.041,
+   "words": [
+    {
+     "text": "En",
+     "startMs": 94.625,
+     "endMs": 262.041,
+     "key": false
+    },
+    {
+     "text": "Reino",
+     "startMs": 273.208,
+     "endMs": 552.208,
+     "key": false
+    },
+    {
+     "text": "Unido,",
+     "startMs": 563.375,
+     "endMs": 942.833,
+     "key": false
+    },
+    {
+     "text": "Lucy",
+     "startMs": 1255.375,
+     "endMs": 1500.916,
+     "key": false
+    },
+    {
+     "text": "Connolly",
+     "startMs": 1512.041,
+     "endMs": 1858.041,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 1869.208,
+   "endMs": 3453.999,
+   "words": [
+    {
+     "text": "pidió",
+     "startMs": 1869.208,
+     "endMs": 2181.708,
+     "key": false
+    },
+    {
+     "text": "en",
+     "startMs": 2192.875,
+     "endMs": 2293.333,
+     "key": false
+    },
+    {
+     "text": "X",
+     "startMs": 2304.458,
+     "endMs": 2583.458,
+     "key": false
+    },
+    {
+     "text": "incendiar",
+     "startMs": 2594.625,
+     "endMs": 3063.375,
+     "key": true
+    },
+    {
+     "text": "hoteles",
+     "startMs": 3074.541,
+     "endMs": 3453.999,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 3465.166,
+   "endMs": 4793.291,
+   "words": [
+    {
+     "text": "con",
+     "startMs": 3465.166,
+     "endMs": 3610.249,
+     "key": false
+    },
+    {
+     "text": "solicitantes",
+     "startMs": 3621.416,
+     "endMs": 4313.374,
+     "key": false
+    },
+    {
+     "text": "de",
+     "startMs": 4324.541,
+     "endMs": 4391.499,
+     "key": false
+    },
+    {
+     "text": "asilo.",
+     "startMs": 4402.666,
+     "endMs": 4793.291,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 5558.041,
+   "endMs": 7053.541,
+   "words": [
+    {
+     "text": "31 meses",
+     "startMs": 5558.041,
+     "endMs": 6417.416,
+     "key": false
+    },
+    {
+     "text": "de",
+     "startMs": 6428.583,
+     "endMs": 6506.708,
+     "key": false
+    },
+    {
+     "text": "cárcel",
+     "startMs": 6517.875,
+     "endMs": 6908.5,
+     "key": false
+    },
+    {
+     "text": "por",
+     "startMs": 6919.625,
+     "endMs": 7053.541,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 7064.75,
+   "endMs": 8292.375,
+   "words": [
+    {
+     "text": "incitar",
+     "startMs": 7064.75,
+     "endMs": 7477.708,
+     "key": false
+    },
+    {
+     "text": "al",
+     "startMs": 7488.833,
+     "endMs": 7611.583,
+     "key": false
+    },
+    {
+     "text": "odio",
+     "startMs": 7622.75,
+     "endMs": 7845.958,
+     "key": true
+    },
+    {
+     "text": "racial.",
+     "startMs": 7857.125,
+     "endMs": 8292.375,
+     "key": false
+    }
+   ]
+  }
+ ],
+ "debate": [
+  {
+   "startMs": 94.625,
+   "endMs": 764.25,
+   "words": [
+    {
+     "text": "Insultar.",
+     "startMs": 94.625,
+     "endMs": 764.25,
+     "key": true
+    }
+   ]
+  },
+  {
+   "startMs": 1529.0,
+   "endMs": 2131.666,
+   "words": [
+    {
+     "text": "Burlarse.",
+     "startMs": 1529.0,
+     "endMs": 2131.666,
+     "key": true
+    }
+   ]
+  },
+  {
+   "startMs": 2901.791,
+   "endMs": 3537.957,
+   "words": [
+    {
+     "text": "Incitar.",
+     "startMs": 2901.791,
+     "endMs": 3537.957,
+     "key": true
+    }
+   ]
+  },
+  {
+   "startMs": 4319.208,
+   "endMs": 5479.916,
+   "words": [
+    {
+     "text": "¿Dónde",
+     "startMs": 4319.208,
+     "endMs": 4587.083,
+     "key": false
+    },
+    {
+     "text": "termina",
+     "startMs": 4598.208,
+     "endMs": 4977.666,
+     "key": false
+    },
+    {
+     "text": "la",
+     "startMs": 4988.833,
+     "endMs": 5078.124,
+     "key": false
+    },
+    {
+     "text": "opinión",
+     "startMs": 5089.291,
+     "endMs": 5479.916,
+     "key": true
+    }
+   ]
+  },
+  {
+   "startMs": 5491.083,
+   "endMs": 6506.666,
+   "words": [
+    {
+     "text": "y",
+     "startMs": 5491.083,
+     "endMs": 5569.208,
+     "key": false
+    },
+    {
+     "text": "empieza",
+     "startMs": 5580.375,
+     "endMs": 5993.333,
+     "key": false
+    },
+    {
+     "text": "el",
+     "startMs": 6004.458,
+     "endMs": 6060.249,
+     "key": false
+    },
+    {
+     "text": "delito?",
+     "startMs": 6071.416,
+     "endMs": 6506.666,
+     "key": true
+    }
+   ]
+  }
+ ],
+ "cierre": [
+  {
+   "startMs": 94.625,
+   "endMs": 1389.291,
+   "words": [
+    {
+     "text": "Y",
+     "startMs": 94.625,
+     "endMs": 228.541,
+     "key": false
+    },
+    {
+     "text": "tú,",
+     "startMs": 239.75,
+     "endMs": 440.625,
+     "key": false
+    },
+    {
+     "text": "¿dónde",
+     "startMs": 719.625,
+     "endMs": 920.5,
+     "key": false
+    },
+    {
+     "text": "pondrías",
+     "startMs": 931.708,
+     "endMs": 1389.291,
+     "key": false
+    }
+   ]
+  },
+  {
+   "startMs": 1400.458,
+   "endMs": 1925.0,
+   "words": [
+    {
+     "text": "el",
+     "startMs": 1400.458,
+     "endMs": 1478.583,
+     "key": false
+    },
+    {
+     "text": "límite?",
+     "startMs": 1489.75,
+     "endMs": 1925.0,
+     "key": true
+    }
+   ]
+  },
+  {
+   "startMs": 2689.75,
+   "endMs": 3850.416,
+   "words": [
+    {
+     "text": "Te",
+     "startMs": 2689.75,
+     "endMs": 2790.208,
+     "key": false
+    },
+    {
+     "text": "leo",
+     "startMs": 2801.333,
+     "endMs": 3013.374,
+     "key": false
+    },
+    {
+     "text": "en",
+     "startMs": 3024.541,
+     "endMs": 3091.499,
+     "key": false
+    },
+    {
+     "text": "comentarios.",
+     "startMs": 3102.666,
+     "endMs": 3850.416,
+     "key": false
+    }
+   ]
+  }
+ ]
+}
