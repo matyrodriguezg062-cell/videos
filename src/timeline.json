@@ -1,0 +1,17 @@
+{
+  "fps": 30,
+  "duration": 60.0,
+  "scenes": {
+    "hook": 0,
+    "exodo": 4.0,
+    "petroleo": 11.6,
+    "modelo": 14.7,
+    "desplome": 21.3,
+    "inflacion": 27.9,
+    "sanciones": 35.0,
+    "luis": 38.9,
+    "talento": 43.6,
+    "retorno": 47.8,
+    "final": 55.0
+  }
+}
