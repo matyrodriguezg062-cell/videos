@@ -1,0 +1,1049 @@
+{
+ "fps": 30,
+ "totalFrames": 1729,
+ "voice": "es-MX-JorgeNeural",
+ "segments": [
+  {
+   "id": "postal",
+   "text": "Autos clásicos, fachadas de colores y música en cada esquina. La Habana de postal.",
+   "audio": "audio/vo_postal.mp3",
+   "startFrame": 0,
+   "durationInFrames": 163,
+   "voOffsetFrames": 3,
+   "words": [
+    {
+     "text": "Autos",
+     "startMs": 193,
+     "endMs": 538,
+     "highlight": false
+    },
+    {
+     "text": "clásicos",
+     "startMs": 549,
+     "endMs": 1044,
+     "highlight": false
+    },
+    {
+     "text": "fachadas",
+     "startMs": 1281,
+     "endMs": 1702,
+     "highlight": false
+    },
+    {
+     "text": "de",
+     "startMs": 1713,
+     "endMs": 1777,
+     "highlight": false
+    },
+    {
+     "text": "colores",
+     "startMs": 1788,
+     "endMs": 2197,
+     "highlight": false
+    },
+    {
+     "text": "y",
+     "startMs": 2208,
+     "endMs": 2251,
+     "highlight": false
+    },
+    {
+     "text": "música",
+     "startMs": 2262,
+     "endMs": 2661,
+     "highlight": false
+    },
+    {
+     "text": "en",
+     "startMs": 2672,
+     "endMs": 2779,
+     "highlight": false
+    },
+    {
+     "text": "cada",
+     "startMs": 2790,
+     "endMs": 3006,
+     "highlight": false
+    },
+    {
+     "text": "esquina",
+     "startMs": 3016,
+     "endMs": 3437,
+     "highlight": false
+    },
+    {
+     "text": "La",
+     "startMs": 4173,
+     "endMs": 4335,
+     "highlight": false
+    },
+    {
+     "text": "Habana",
+     "startMs": 4346,
+     "endMs": 4604,
+     "highlight": false
+    },
+    {
+     "text": "de",
+     "startMs": 4615,
+     "endMs": 4712,
+     "highlight": false
+    },
+    {
+     "text": "postal",
+     "startMs": 4723,
+     "endMs": 5143,
+     "highlight": true
+    }
+   ]
+  },
+  {
+   "id": "gira",
+   "text": "Pero gira la cámara una sola calle… y todo cambia.",
+   "audio": "audio/vo_gira.mp3",
+   "startFrame": 163,
+   "durationInFrames": 94,
+   "voOffsetFrames": 3,
+   "words": [
+    {
+     "text": "Pero",
+     "startMs": 5626,
+     "endMs": 5810,
+     "highlight": false
+    },
+    {
+     "text": "gira",
+     "startMs": 5820,
+     "endMs": 6057,
+     "highlight": true
+    },
+    {
+     "text": "la",
+     "startMs": 6068,
+     "endMs": 6165,
+     "highlight": false
+    },
+    {
+     "text": "cámara",
+     "startMs": 6176,
+     "endMs": 6510,
+     "highlight": false
+    },
+    {
+     "text": "una",
+     "startMs": 6521,
+     "endMs": 6682,
+     "highlight": false
+    },
+    {
+     "text": "sola",
+     "startMs": 6693,
+     "endMs": 6952,
+     "highlight": false
+    },
+    {
+     "text": "calle",
+     "startMs": 6963,
+     "endMs": 7286,
+     "highlight": false
+    },
+    {
+     "text": "y",
+     "startMs": 7512,
+     "endMs": 7598,
+     "highlight": false
+    },
+    {
+     "text": "todo",
+     "startMs": 7609,
+     "endMs": 7857,
+     "highlight": false
+    },
+    {
+     "text": "cambia",
+     "startMs": 7868,
+     "endMs": 8267,
+     "highlight": true
+    }
+   ]
+  },
+  {
+   "id": "rey",
+   "text": "Él es Rey. Gana el salario medio estatal: seis mil novecientos treinta pesos al mes.",
+   "audio": "audio/vo_rey.mp3",
+   "startFrame": 257,
+   "durationInFrames": 169,
+   "voOffsetFrames": 3,
+   "words": [
+    {
+     "text": "Él",
+     "startMs": 8760,
+     "endMs": 8954,
+     "highlight": false
+    },
+    {
+     "text": "es",
+     "startMs": 8964,
+     "endMs": 9126,
+     "highlight": false
+    },
+    {
+     "text": "Rey",
+     "startMs": 9137,
+     "endMs": 9374,
+     "highlight": true
+    },
+    {
+     "text": "Gana",
+     "startMs": 10111,
+     "endMs": 10369,
+     "highlight": false
+    },
+    {
+     "text": "el",
+     "startMs": 10380,
+     "endMs": 10455,
+     "highlight": false
+    },
+    {
+     "text": "salario",
+     "startMs": 10466,
+     "endMs": 10843,
+     "highlight": false
+    },
+    {
+     "text": "medio",
+     "startMs": 10854,
+     "endMs": 11091,
+     "highlight": false
+    },
+    {
+     "text": "estatal",
+     "startMs": 11102,
+     "endMs": 11522,
+     "highlight": false
+    },
+    {
+     "text": "6.930 pesos",
+     "startMs": 11781,
+     "endMs": 13440,
+     "highlight": true
+    },
+    {
+     "text": "al",
+     "startMs": 13451,
+     "endMs": 13548,
+     "highlight": false
+    },
+    {
+     "text": "mes",
+     "startMs": 13559,
+     "endMs": 13914,
+     "highlight": false
+    }
+   ]
+  },
+  {
+   "id": "dolares",
+   "text": "En el mercado informal, eso son unos trece dólares. Menos que la cena de un turista.",
+   "audio": "audio/vo_dolares.mp3",
+   "startFrame": 426,
+   "durationInFrames": 167,
+   "voOffsetFrames": 3,
+   "words": [
+    {
+     "text": "En",
+     "startMs": 14393,
+     "endMs": 14544,
+     "highlight": false
+    },
+    {
+     "text": "el",
+     "startMs": 14555,
+     "endMs": 14641,
+     "highlight": false
+    },
+    {
+     "text": "mercado",
+     "startMs": 14652,
+     "endMs": 14975,
+     "highlight": false
+    },
+    {
+     "text": "informal",
+     "startMs": 14986,
+     "endMs": 15417,
+     "highlight": false
+    },
+    {
+     "text": "eso",
+     "startMs": 15697,
+     "endMs": 15891,
+     "highlight": false
+    },
+    {
+     "text": "son",
+     "startMs": 15902,
+     "endMs": 16106,
+     "highlight": false
+    },
+    {
+     "text": "unos",
+     "startMs": 16117,
+     "endMs": 16365,
+     "highlight": false
+    },
+    {
+     "text": "13 dólares",
+     "startMs": 16376,
+     "endMs": 17216,
+     "highlight": true
+    },
+    {
+     "text": "Menos",
+     "startMs": 17953,
+     "endMs": 18319,
+     "highlight": false
+    },
+    {
+     "text": "que",
+     "startMs": 18330,
+     "endMs": 18427,
+     "highlight": false
+    },
+    {
+     "text": "la",
+     "startMs": 18438,
+     "endMs": 18513,
+     "highlight": false
+    },
+    {
+     "text": "cena",
+     "startMs": 18524,
+     "endMs": 18772,
+     "highlight": true
+    },
+    {
+     "text": "de",
+     "startMs": 18783,
+     "endMs": 18890,
+     "highlight": false
+    },
+    {
+     "text": "un",
+     "startMs": 18901,
+     "endMs": 19020,
+     "highlight": false
+    },
+    {
+     "text": "turista",
+     "startMs": 19031,
+     "endMs": 19462,
+     "highlight": false
+    }
+   ]
+  },
+  {
+   "id": "luz",
+   "text": "Y la luz… Hasta septiembre de 2026, la red eléctrica de todo el país colapsó ocho veces.",
+   "audio": "audio/vo_luz.mp3",
+   "startFrame": 593,
+   "durationInFrames": 201,
+   "voOffsetFrames": 3,
+   "words": [
+    {
+     "text": "Y",
+     "startMs": 19960,
+     "endMs": 20067,
+     "highlight": false
+    },
+    {
+     "text": "la",
+     "startMs": 20078,
+     "endMs": 20186,
+     "highlight": false
+    },
+    {
+     "text": "luz",
+     "startMs": 20197,
+     "endMs": 20606,
+     "highlight": true
+    },
+    {
+     "text": "Hasta",
+     "startMs": 21354,
+     "endMs": 21623,
+     "highlight": false
+    },
+    {
+     "text": "septiembre de 2026",
+     "startMs": 21634,
+     "endMs": 23110,
+     "highlight": false
+    },
+    {
+     "text": "la",
+     "startMs": 23336,
+     "endMs": 23444,
+     "highlight": false
+    },
+    {
+     "text": "red",
+     "startMs": 23455,
+     "endMs": 23660,
+     "highlight": false
+    },
+    {
+     "text": "eléctrica",
+     "startMs": 23671,
+     "endMs": 24112,
+     "highlight": false
+    },
+    {
+     "text": "de",
+     "startMs": 24123,
+     "endMs": 24242,
+     "highlight": false
+    },
+    {
+     "text": "todo",
+     "startMs": 24252,
+     "endMs": 24468,
+     "highlight": false
+    },
+    {
+     "text": "el",
+     "startMs": 24479,
+     "endMs": 24554,
+     "highlight": false
+    },
+    {
+     "text": "país",
+     "startMs": 24565,
+     "endMs": 24910,
+     "highlight": false
+    },
+    {
+     "text": "colapsó",
+     "startMs": 24921,
+     "endMs": 25405,
+     "highlight": false
+    },
+    {
+     "text": "8 veces",
+     "startMs": 25416,
+     "endMs": 26160,
+     "highlight": true
+    }
+   ]
+  },
+  {
+   "id": "reuters",
+   "text": "Un vecino le contó a Reuters: esta vez ni nos dimos cuenta de que todo el sistema había colapsado, porque ya estábamos en apagón.",
+   "audio": "audio/vo_reuters.mp3",
+   "startFrame": 794,
+   "durationInFrames": 202,
+   "voOffsetFrames": 3,
+   "words": [
+    {
+     "text": "Un",
+     "startMs": 26660,
+     "endMs": 26778,
+     "highlight": false
+    },
+    {
+     "text": "vecino",
+     "startMs": 26789,
+     "endMs": 27145,
+     "highlight": false
+    },
+    {
+     "text": "le",
+     "startMs": 27155,
+     "endMs": 27231,
+     "highlight": false
+    },
+    {
+     "text": "contó",
+     "startMs": 27242,
+     "endMs": 27554,
+     "highlight": false
+    },
+    {
+     "text": "a",
+     "startMs": 27565,
+     "endMs": 27597,
+     "highlight": false
+    },
+    {
+     "text": "Reuters",
+     "startMs": 27608,
+     "endMs": 27974,
+     "highlight": true
+    },
+    {
+     "text": "esta",
+     "startMs": 28244,
+     "endMs": 28459,
+     "highlight": false
+    },
+    {
+     "text": "vez",
+     "startMs": 28470,
+     "endMs": 28675,
+     "highlight": false
+    },
+    {
+     "text": "ni",
+     "startMs": 28686,
+     "endMs": 28772,
+     "highlight": false
+    },
+    {
+     "text": "nos",
+     "startMs": 28783,
+     "endMs": 28944,
+     "highlight": false
+    },
+    {
+     "text": "dimos",
+     "startMs": 28955,
+     "endMs": 29203,
+     "highlight": false
+    },
+    {
+     "text": "cuenta",
+     "startMs": 29214,
+     "endMs": 29483,
+     "highlight": false
+    },
+    {
+     "text": "de",
+     "startMs": 29494,
+     "endMs": 29602,
+     "highlight": false
+    },
+    {
+     "text": "que",
+     "startMs": 29612,
+     "endMs": 29742,
+     "highlight": false
+    },
+    {
+     "text": "todo",
+     "startMs": 29752,
+     "endMs": 29957,
+     "highlight": false
+    },
+    {
+     "text": "el",
+     "startMs": 29968,
+     "endMs": 30011,
+     "highlight": false
+    },
+    {
+     "text": "sistema",
+     "startMs": 30022,
+     "endMs": 30421,
+     "highlight": false
+    },
+    {
+     "text": "había",
+     "startMs": 30431,
+     "endMs": 30668,
+     "highlight": false
+    },
+    {
+     "text": "colapsado",
+     "startMs": 30679,
+     "endMs": 31239,
+     "highlight": false
+    },
+    {
+     "text": "porque",
+     "startMs": 31477,
+     "endMs": 31714,
+     "highlight": false
+    },
+    {
+     "text": "ya",
+     "startMs": 31724,
+     "endMs": 31886,
+     "highlight": false
+    },
+    {
+     "text": "estábamos",
+     "startMs": 31897,
+     "endMs": 32382,
+     "highlight": false
+    },
+    {
+     "text": "en",
+     "startMs": 32393,
+     "endMs": 32468,
+     "highlight": false
+    },
+    {
+     "text": "apagón",
+     "startMs": 32479,
+     "endMs": 32910,
+     "highlight": true
+    }
+   ]
+  },
+  {
+   "id": "nbc",
+   "text": "Otros, a NBC News: apagones de hasta treinta horas, comida que se echa a perder y cocinas de carbón.",
+   "audio": "audio/vo_nbc.mp3",
+   "startFrame": 996,
+   "durationInFrames": 189,
+   "voOffsetFrames": 3,
+   "words": [
+    {
+     "text": "Otros",
+     "startMs": 33393,
+     "endMs": 33824,
+     "highlight": false
+    },
+    {
+     "text": "a",
+     "startMs": 34018,
+     "endMs": 34147,
+     "highlight": false
+    },
+    {
+     "text": "NBC",
+     "startMs": 34158,
+     "endMs": 34568,
+     "highlight": true
+    },
+    {
+     "text": "News",
+     "startMs": 34578,
+     "endMs": 34891,
+     "highlight": false
+    },
+    {
+     "text": "apagones",
+     "startMs": 35106,
+     "endMs": 35581,
+     "highlight": false
+    },
+    {
+     "text": "de",
+     "startMs": 35591,
+     "endMs": 35656,
+     "highlight": false
+    },
+    {
+     "text": "hasta",
+     "startMs": 35667,
+     "endMs": 35861,
+     "highlight": false
+    },
+    {
+     "text": "30 horas",
+     "startMs": 35872,
+     "endMs": 36561,
+     "highlight": true
+    },
+    {
+     "text": "comida",
+     "startMs": 36766,
+     "endMs": 37111,
+     "highlight": false
+    },
+    {
+     "text": "que",
+     "startMs": 37122,
+     "endMs": 37240,
+     "highlight": false
+    },
+    {
+     "text": "se",
+     "startMs": 37251,
+     "endMs": 37434,
+     "highlight": false
+    },
+    {
+     "text": "echa",
+     "startMs": 37445,
+     "endMs": 37682,
+     "highlight": false
+    },
+    {
+     "text": "a",
+     "startMs": 37693,
+     "endMs": 37736,
+     "highlight": false
+    },
+    {
+     "text": "perder",
+     "startMs": 37747,
+     "endMs": 38091,
+     "highlight": false
+    },
+    {
+     "text": "y",
+     "startMs": 38102,
+     "endMs": 38156,
+     "highlight": false
+    },
+    {
+     "text": "cocinas",
+     "startMs": 38167,
+     "endMs": 38630,
+     "highlight": false
+    },
+    {
+     "text": "de",
+     "startMs": 38641,
+     "endMs": 38716,
+     "highlight": false
+    },
+    {
+     "text": "carbón",
+     "startMs": 38727,
+     "endMs": 39191,
+     "highlight": true
+    }
+   ]
+  },
+  {
+   "id": "exodo",
+   "text": "Por eso tantos se van. Un demógrafo cubano estima que la población cayó casi un veinticuatro por ciento en cuatro años.",
+   "audio": "audio/vo_exodo.mp3",
+   "startFrame": 1185,
+   "durationInFrames": 202,
+   "voOffsetFrames": 3,
+   "words": [
+    {
+     "text": "Por",
+     "startMs": 39693,
+     "endMs": 39844,
+     "highlight": false
+    },
+    {
+     "text": "eso",
+     "startMs": 39855,
+     "endMs": 40038,
+     "highlight": false
+    },
+    {
+     "text": "tantos",
+     "startMs": 40049,
+     "endMs": 40372,
+     "highlight": false
+    },
+    {
+     "text": "se",
+     "startMs": 40383,
+     "endMs": 40469,
+     "highlight": false
+    },
+    {
+     "text": "van",
+     "startMs": 40480,
+     "endMs": 40760,
+     "highlight": true
+    },
+    {
+     "text": "Un",
+     "startMs": 41497,
+     "endMs": 41615,
+     "highlight": false
+    },
+    {
+     "text": "demógrafo",
+     "startMs": 41626,
+     "endMs": 42100,
+     "highlight": false
+    },
+    {
+     "text": "cubano",
+     "startMs": 42111,
+     "endMs": 42434,
+     "highlight": false
+    },
+    {
+     "text": "estima",
+     "startMs": 42445,
+     "endMs": 42768,
+     "highlight": false
+    },
+    {
+     "text": "que",
+     "startMs": 42779,
+     "endMs": 42897,
+     "highlight": false
+    },
+    {
+     "text": "la",
+     "startMs": 42908,
+     "endMs": 42984,
+     "highlight": false
+    },
+    {
+     "text": "población",
+     "startMs": 42994,
+     "endMs": 43447,
+     "highlight": false
+    },
+    {
+     "text": "cayó",
+     "startMs": 43458,
+     "endMs": 43738,
+     "highlight": false
+    },
+    {
+     "text": "casi",
+     "startMs": 43749,
+     "endMs": 44040,
+     "highlight": false
+    },
+    {
+     "text": "un",
+     "startMs": 44050,
+     "endMs": 44147,
+     "highlight": false
+    },
+    {
+     "text": "24 %",
+     "startMs": 44158,
+     "endMs": 45139,
+     "highlight": true
+    },
+    {
+     "text": "en",
+     "startMs": 45150,
+     "endMs": 45225,
+     "highlight": false
+    },
+    {
+     "text": "4 años",
+     "startMs": 45236,
+     "endMs": 45947,
+     "highlight": false
+    }
+   ]
+  },
+  {
+   "id": "giro",
+   "text": "Y aquí el giro: la postal y el apagón no están en dos países distintos. Están en la misma calle.",
+   "audio": "audio/vo_giro.mp3",
+   "startFrame": 1387,
+   "durationInFrames": 186,
+   "voOffsetFrames": 3,
+   "words": [
+    {
+     "text": "Y",
+     "startMs": 46426,
+     "endMs": 46566,
+     "highlight": false
+    },
+    {
+     "text": "aquí",
+     "startMs": 46577,
+     "endMs": 46804,
+     "highlight": false
+    },
+    {
+     "text": "el",
+     "startMs": 46814,
+     "endMs": 46890,
+     "highlight": false
+    },
+    {
+     "text": "giro",
+     "startMs": 46901,
+     "endMs": 47202,
+     "highlight": true
+    },
+    {
+     "text": "la",
+     "startMs": 47472,
+     "endMs": 47547,
+     "highlight": false
+    },
+    {
+     "text": "postal",
+     "startMs": 47558,
+     "endMs": 47913,
+     "highlight": false
+    },
+    {
+     "text": "y",
+     "startMs": 47924,
+     "endMs": 47989,
+     "highlight": false
+    },
+    {
+     "text": "el",
+     "startMs": 48000,
+     "endMs": 48075,
+     "highlight": false
+    },
+    {
+     "text": "apagón",
+     "startMs": 48086,
+     "endMs": 48441,
+     "highlight": false
+    },
+    {
+     "text": "no",
+     "startMs": 48452,
+     "endMs": 48560,
+     "highlight": false
+    },
+    {
+     "text": "están",
+     "startMs": 48571,
+     "endMs": 48840,
+     "highlight": false
+    },
+    {
+     "text": "en",
+     "startMs": 48851,
+     "endMs": 48970,
+     "highlight": false
+    },
+    {
+     "text": "dos",
+     "startMs": 48980,
+     "endMs": 49164,
+     "highlight": false
+    },
+    {
+     "text": "países",
+     "startMs": 49174,
+     "endMs": 49562,
+     "highlight": false
+    },
+    {
+     "text": "distintos",
+     "startMs": 49573,
+     "endMs": 50176,
+     "highlight": false
+    },
+    {
+     "text": "Están",
+     "startMs": 50913,
+     "endMs": 51247,
+     "highlight": false
+    },
+    {
+     "text": "en",
+     "startMs": 51258,
+     "endMs": 51355,
+     "highlight": false
+    },
+    {
+     "text": "la",
+     "startMs": 51366,
+     "endMs": 51441,
+     "highlight": false
+    },
+    {
+     "text": "misma",
+     "startMs": 51452,
+     "endMs": 51764,
+     "highlight": true
+    },
+    {
+     "text": "calle",
+     "startMs": 51775,
+     "endMs": 52120,
+     "highlight": true
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "text": "La próxima vez que veas la foto perfecta… mira lo que queda detrás.",
+   "audio": "audio/vo_final.mp3",
+   "startFrame": 1573,
+   "durationInFrames": 156,
+   "voOffsetFrames": 3,
+   "words": [
+    {
+     "text": "La",
+     "startMs": 52626,
+     "endMs": 52766,
+     "highlight": false
+    },
+    {
+     "text": "próxima",
+     "startMs": 52777,
+     "endMs": 53144,
+     "highlight": false
+    },
+    {
+     "text": "vez",
+     "startMs": 53154,
+     "endMs": 53327,
+     "highlight": false
+    },
+    {
+     "text": "que",
+     "startMs": 53338,
+     "endMs": 53435,
+     "highlight": false
+    },
+    {
+     "text": "veas",
+     "startMs": 53445,
+     "endMs": 53715,
+     "highlight": false
+    },
+    {
+     "text": "la",
+     "startMs": 53726,
+     "endMs": 53801,
+     "highlight": false
+    },
+    {
+     "text": "foto",
+     "startMs": 53812,
+     "endMs": 54049,
+     "highlight": false
+    },
+    {
+     "text": "perfecta",
+     "startMs": 54060,
+     "endMs": 54545,
+     "highlight": false
+    },
+    {
+     "text": "mira",
+     "startMs": 54814,
+     "endMs": 55019,
+     "highlight": false
+    },
+    {
+     "text": "lo",
+     "startMs": 55029,
+     "endMs": 55148,
+     "highlight": false
+    },
+    {
+     "text": "que",
+     "startMs": 55159,
+     "endMs": 55277,
+     "highlight": false
+    },
+    {
+     "text": "queda",
+     "startMs": 55288,
+     "endMs": 55514,
+     "highlight": false
+    },
+    {
+     "text": "detrás",
+     "startMs": 55525,
+     "endMs": 56032,
+     "highlight": true
+    }
+   ]
+  }
+ ]
+}
