@@ -1,0 +1,770 @@
+{
+  "total": 56.25000000000001,
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0.4,
+      "file": "voice/s00.mp3",
+      "duration": 4.968,
+      "words": [
+        {
+          "text": "Suecia",
+          "start": 0.09,
+          "end": 0.51
+        },
+        {
+          "text": "era",
+          "start": 0.52,
+          "end": 0.62
+        },
+        {
+          "text": "el",
+          "start": 0.63,
+          "end": 0.7
+        },
+        {
+          "text": "país",
+          "start": 0.71,
+          "end": 1.0
+        },
+        {
+          "text": "que",
+          "start": 1.01,
+          "end": 1.13
+        },
+        {
+          "text": "todos",
+          "start": 1.14,
+          "end": 1.43
+        },
+        {
+          "text": "querían",
+          "start": 1.44,
+          "end": 1.73
+        },
+        {
+          "text": "copiar",
+          "start": 1.74,
+          "end": 2.14
+        },
+        {
+          "text": "Hasta",
+          "start": 2.82,
+          "end": 3.07
+        },
+        {
+          "text": "que",
+          "start": 3.08,
+          "end": 3.17
+        },
+        {
+          "text": "empezaron",
+          "start": 3.18,
+          "end": 3.61
+        },
+        {
+          "text": "los",
+          "start": 3.62,
+          "end": 3.73
+        },
+        {
+          "text": "disparos",
+          "start": 3.74,
+          "end": 4.25
+        }
+      ],
+      "highlight": ["Suecia", "copiar", "disparos"],
+      "text": "Suecia era el país que todos querían copiar. Hasta que empezaron los disparos."
+    },
+    {
+      "id": "modelo",
+      "start": 5.0,
+      "file": "voice/s01.mp3",
+      "duration": 5.136,
+      "words": [
+        {
+          "text": "Escuelas",
+          "start": 0.09,
+          "end": 0.51
+        },
+        {
+          "text": "gratis",
+          "start": 0.52,
+          "end": 0.89
+        },
+        {
+          "text": "hospitales",
+          "start": 1.08,
+          "end": 1.56
+        },
+        {
+          "text": "públicos",
+          "start": 1.57,
+          "end": 2.02
+        },
+        {
+          "text": "calles",
+          "start": 2.21,
+          "end": 2.49
+        },
+        {
+          "text": "tranquilas",
+          "start": 2.5,
+          "end": 3.0
+        },
+        {
+          "text": "el",
+          "start": 3.19,
+          "end": 3.31
+        },
+        {
+          "text": "modelo",
+          "start": 3.32,
+          "end": 3.63
+        },
+        {
+          "text": "socialdemócrata",
+          "start": 3.64,
+          "end": 4.44
+        }
+      ],
+      "highlight": ["gratis", "públicos", "socialdemócrata"],
+      "text": "Escuelas gratis, hospitales públicos, calles tranquilas: el modelo socialdemócrata."
+    },
+    {
+      "id": "asilo",
+      "start": 9.79,
+      "file": "voice/s02.mp3",
+      "duration": 7.128,
+      "words": [
+        {
+          "text": "En",
+          "start": 0.09,
+          "end": 0.24
+        },
+        {
+          "text": "2015",
+          "start": 0.25,
+          "end": 0.85
+        },
+        {
+          "text": "pidieron",
+          "start": 0.86,
+          "end": 1.23
+        },
+        {
+          "text": "asilo",
+          "start": 1.24,
+          "end": 1.56
+        },
+        {
+          "text": "casi",
+          "start": 1.57,
+          "end": 1.82
+        },
+        {
+          "text": "163 mil",
+          "start": 1.83,
+          "end": 2.9
+        },
+        {
+          "text": "personas",
+          "start": 2.91,
+          "end": 3.49
+        },
+        {
+          "text": "Hoy",
+          "start": 4.17,
+          "end": 4.4
+        },
+        {
+          "text": "uno",
+          "start": 4.64,
+          "end": 4.78
+        },
+        {
+          "text": "de",
+          "start": 4.79,
+          "end": 4.88
+        },
+        {
+          "text": "cada",
+          "start": 4.89,
+          "end": 5.11
+        },
+        {
+          "text": "cinco",
+          "start": 5.12,
+          "end": 5.39
+        },
+        {
+          "text": "habitantes",
+          "start": 5.4,
+          "end": 5.85
+        },
+        {
+          "text": "nació",
+          "start": 5.86,
+          "end": 6.11
+        },
+        {
+          "text": "fuera",
+          "start": 6.12,
+          "end": 6.43
+        }
+      ],
+      "highlight": ["2015", "163", "mil", "cinco"],
+      "text": "En 2015 pidieron asilo casi 163 mil personas. Hoy, uno de cada cinco habitantes nació fuera."
+    },
+    {
+      "id": "barrios",
+      "start": 16.57,
+      "file": "voice/s03.mp3",
+      "duration": 5.112,
+      "words": [
+        {
+          "text": "En",
+          "start": 0.09,
+          "end": 0.26
+        },
+        {
+          "text": "barrios",
+          "start": 0.27,
+          "end": 0.55
+        },
+        {
+          "text": "segregados",
+          "start": 0.56,
+          "end": 1.05
+        },
+        {
+          "text": "la",
+          "start": 1.06,
+          "end": 1.11
+        },
+        {
+          "text": "integración",
+          "start": 1.12,
+          "end": 1.6
+        },
+        {
+          "text": "falló",
+          "start": 1.61,
+          "end": 1.91
+        },
+        {
+          "text": "y",
+          "start": 2.14,
+          "end": 2.22
+        },
+        {
+          "text": "las",
+          "start": 2.23,
+          "end": 2.39
+        },
+        {
+          "text": "bandas",
+          "start": 2.4,
+          "end": 2.69
+        },
+        {
+          "text": "reclutaron",
+          "start": 2.7,
+          "end": 3.15
+        },
+        {
+          "text": "adolescentes",
+          "start": 3.16,
+          "end": 3.74
+        },
+        {
+          "text": "por",
+          "start": 3.75,
+          "end": 3.88
+        },
+        {
+          "text": "el",
+          "start": 3.89,
+          "end": 3.96
+        },
+        {
+          "text": "celular",
+          "start": 3.97,
+          "end": 4.42
+        }
+      ],
+      "highlight": ["segregados", "falló", "bandas", "adolescentes"],
+      "text": "En barrios segregados la integración falló, y las bandas reclutaron adolescentes por el celular."
+    },
+    {
+      "id": "cifras",
+      "start": 21.34,
+      "file": "voice/s04.mp3",
+      "duration": 8.088,
+      "words": [
+        {
+          "text": "En",
+          "start": 0.09,
+          "end": 0.24
+        },
+        {
+          "text": "2022",
+          "start": 0.25,
+          "end": 1.04
+        },
+        {
+          "text": "391 tiroteos",
+          "start": 1.26,
+          "end": 2.74
+        },
+        {
+          "text": "y",
+          "start": 2.75,
+          "end": 2.8
+        },
+        {
+          "text": "62 muertos",
+          "start": 2.81,
+          "end": 3.93
+        },
+        {
+          "text": "Homicidios",
+          "start": 4.61,
+          "end": 5.13
+        },
+        {
+          "text": "con",
+          "start": 5.14,
+          "end": 5.28
+        },
+        {
+          "text": "armas",
+          "start": 5.29,
+          "end": 5.63
+        },
+        {
+          "text": "más",
+          "start": 5.85,
+          "end": 6.03
+        },
+        {
+          "text": "del",
+          "start": 6.04,
+          "end": 6.16
+        },
+        {
+          "text": "doble",
+          "start": 6.17,
+          "end": 6.39
+        },
+        {
+          "text": "del",
+          "start": 6.4,
+          "end": 6.54
+        },
+        {
+          "text": "promedio",
+          "start": 6.55,
+          "end": 6.88
+        },
+        {
+          "text": "europeo",
+          "start": 6.89,
+          "end": 7.38
+        }
+      ],
+      "highlight": ["391", "62", "doble"],
+      "text": "En 2022: 391 tiroteos y 62 muertos. Homicidios con armas: más del doble del promedio europeo."
+    },
+    {
+      "id": "matiz",
+      "start": 29.07,
+      "file": "voice/s05.mp3",
+      "duration": 5.448,
+      "words": [
+        {
+          "text": "Ojo",
+          "start": 0.09,
+          "end": 0.38
+        },
+        {
+          "text": "la",
+          "start": 0.64,
+          "end": 0.7
+        },
+        {
+          "text": "gran",
+          "start": 0.71,
+          "end": 0.91
+        },
+        {
+          "text": "mayoría",
+          "start": 0.92,
+          "end": 1.29
+        },
+        {
+          "text": "de",
+          "start": 1.3,
+          "end": 1.39
+        },
+        {
+          "text": "los",
+          "start": 1.4,
+          "end": 1.54
+        },
+        {
+          "text": "migrantes",
+          "start": 1.55,
+          "end": 2.01
+        },
+        {
+          "text": "no",
+          "start": 2.02,
+          "end": 2.16
+        },
+        {
+          "text": "delinque",
+          "start": 2.17,
+          "end": 2.62
+        },
+        {
+          "text": "Las",
+          "start": 3.3,
+          "end": 3.5
+        },
+        {
+          "text": "bandas",
+          "start": 3.51,
+          "end": 3.8
+        },
+        {
+          "text": "viven",
+          "start": 3.81,
+          "end": 4.05
+        },
+        {
+          "text": "de",
+          "start": 4.06,
+          "end": 4.14
+        },
+        {
+          "text": "la",
+          "start": 4.15,
+          "end": 4.21
+        },
+        {
+          "text": "exclusión",
+          "start": 4.22,
+          "end": 4.75
+        }
+      ],
+      "highlight": ["mayoría", "no", "exclusión"],
+      "text": "Ojo: la gran mayoría de los migrantes no delinque. Las bandas viven de la exclusión."
+    },
+    {
+      "id": "giro",
+      "start": 34.17,
+      "file": "voice/s06.mp3",
+      "duration": 6.768,
+      "words": [
+        {
+          "text": "Entonces",
+          "start": 0.09,
+          "end": 0.52
+        },
+        {
+          "text": "Suecia",
+          "start": 0.53,
+          "end": 0.79
+        },
+        {
+          "text": "giró",
+          "start": 0.8,
+          "end": 1.08
+        },
+        {
+          "text": "menos",
+          "start": 1.33,
+          "end": 1.58
+        },
+        {
+          "text": "asilo",
+          "start": 1.59,
+          "end": 1.94
+        },
+        {
+          "text": "más",
+          "start": 2.16,
+          "end": 2.32
+        },
+        {
+          "text": "policías",
+          "start": 2.33,
+          "end": 2.79
+        },
+        {
+          "text": "y",
+          "start": 2.8,
+          "end": 2.84
+        },
+        {
+          "text": "penas",
+          "start": 2.85,
+          "end": 3.2
+        },
+        {
+          "text": "y",
+          "start": 3.41,
+          "end": 3.49
+        },
+        {
+          "text": "hasta",
+          "start": 3.5,
+          "end": 3.7
+        },
+        {
+          "text": "350 mil",
+          "start": 3.71,
+          "end": 4.67
+        },
+        {
+          "text": "coronas",
+          "start": 4.68,
+          "end": 5.06
+        },
+        {
+          "text": "por",
+          "start": 5.07,
+          "end": 5.22
+        },
+        {
+          "text": "volver",
+          "start": 5.23,
+          "end": 5.5
+        },
+        {
+          "text": "a",
+          "start": 5.51,
+          "end": 5.55
+        },
+        {
+          "text": "tu",
+          "start": 5.56,
+          "end": 5.65
+        },
+        {
+          "text": "país",
+          "start": 5.66,
+          "end": 6.08
+        }
+      ],
+      "highlight": ["giró", "policías", "350", "mil"],
+      "text": "Entonces Suecia giró: menos asilo, más policías y penas, y hasta 350 mil coronas por volver a tu país."
+    },
+    {
+      "id": "resultado",
+      "start": 40.6,
+      "file": "voice/s07.mp3",
+      "duration": 9.12,
+      "words": [
+        {
+          "text": "En",
+          "start": 0.09,
+          "end": 0.24
+        },
+        {
+          "text": "2025",
+          "start": 0.25,
+          "end": 1.08
+        },
+        {
+          "text": "el",
+          "start": 1.31,
+          "end": 1.45
+        },
+        {
+          "text": "asilo",
+          "start": 1.46,
+          "end": 1.76
+        },
+        {
+          "text": "tocó",
+          "start": 1.77,
+          "end": 2.0
+        },
+        {
+          "text": "su",
+          "start": 2.01,
+          "end": 2.14
+        },
+        {
+          "text": "mínimo",
+          "start": 2.15,
+          "end": 2.47
+        },
+        {
+          "text": "en",
+          "start": 2.48,
+          "end": 2.55
+        },
+        {
+          "text": "40 años",
+          "start": 2.56,
+          "end": 3.27
+        },
+        {
+          "text": "y",
+          "start": 3.28,
+          "end": 3.33
+        },
+        {
+          "text": "los",
+          "start": 3.34,
+          "end": 3.48
+        },
+        {
+          "text": "tiroteos",
+          "start": 3.49,
+          "end": 3.93
+        },
+        {
+          "text": "bajaron",
+          "start": 3.94,
+          "end": 4.28
+        },
+        {
+          "text": "a",
+          "start": 4.29,
+          "end": 4.33
+        },
+        {
+          "text": "158",
+          "start": 4.34,
+          "end": 5.39
+        },
+        {
+          "text": "Pero",
+          "start": 6.07,
+          "end": 6.23
+        },
+        {
+          "text": "las",
+          "start": 6.24,
+          "end": 6.39
+        },
+        {
+          "text": "muertes",
+          "start": 6.4,
+          "end": 6.72
+        },
+        {
+          "text": "casi",
+          "start": 6.73,
+          "end": 6.98
+        },
+        {
+          "text": "no",
+          "start": 6.99,
+          "end": 7.11
+        },
+        {
+          "text": "bajaron",
+          "start": 7.12,
+          "end": 7.51
+        },
+        {
+          "text": "44",
+          "start": 7.72,
+          "end": 8.42
+        }
+      ],
+      "highlight": ["mínimo", "158", "44"],
+      "text": "En 2025, el asilo tocó su mínimo en 40 años y los tiroteos bajaron a 158. Pero las muertes casi no bajaron: 44."
+    },
+    {
+      "id": "final",
+      "start": 49.370000000000005,
+      "file": "voice/s08.mp3",
+      "duration": 6.24,
+      "words": [
+        {
+          "text": "Suecia",
+          "start": 0.09,
+          "end": 0.48
+        },
+        {
+          "text": "ya",
+          "start": 0.49,
+          "end": 0.62
+        },
+        {
+          "text": "no",
+          "start": 0.63,
+          "end": 0.75
+        },
+        {
+          "text": "es",
+          "start": 0.76,
+          "end": 0.85
+        },
+        {
+          "text": "solo",
+          "start": 0.86,
+          "end": 1.06
+        },
+        {
+          "text": "un",
+          "start": 1.07,
+          "end": 1.18
+        },
+        {
+          "text": "modelo",
+          "start": 1.19,
+          "end": 1.5
+        },
+        {
+          "text": "de",
+          "start": 1.51,
+          "end": 1.58
+        },
+        {
+          "text": "bienestar",
+          "start": 1.59,
+          "end": 2.1
+        },
+        {
+          "text": "Es",
+          "start": 2.78,
+          "end": 2.93
+        },
+        {
+          "text": "un",
+          "start": 2.94,
+          "end": 3.02
+        },
+        {
+          "text": "experimento",
+          "start": 3.03,
+          "end": 3.56
+        },
+        {
+          "text": "de",
+          "start": 3.57,
+          "end": 3.65
+        },
+        {
+          "text": "seguridad",
+          "start": 3.66,
+          "end": 4.22
+        },
+        {
+          "text": "Funcionará",
+          "start": 4.91,
+          "end": 5.53
+        }
+      ],
+      "highlight": ["bienestar", "seguridad", "Funcionará"],
+      "text": "Suecia ya no es solo un modelo de bienestar. Es un experimento de seguridad. ¿Funcionará?"
+    }
+  ]
+}
