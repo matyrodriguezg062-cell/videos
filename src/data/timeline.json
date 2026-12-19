@@ -1,0 +1,856 @@
+{
+ "total": 60.092,
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "Dos países, mismo continente. Hace diez años, ambos sufrían por las pandillas. Hoy, uno es de los más seguros de América. El otro casi no tiene gobierno.",
+   "start": 0.0,
+   "audioDuration": 10.07,
+   "duration": 10.37,
+   "words": [
+    {
+     "text": "Dos",
+     "start": 0.091,
+     "end": 0.316
+    },
+    {
+     "text": "países",
+     "start": 0.327,
+     "end": 0.788
+    },
+    {
+     "text": "mismo",
+     "start": 1.003,
+     "end": 1.3
+    },
+    {
+     "text": "continente",
+     "start": 1.31,
+     "end": 1.884
+    },
+    {
+     "text": "Hace",
+     "start": 2.582,
+     "end": 2.818
+    },
+    {
+     "text": "diez",
+     "start": 2.828,
+     "end": 3.053
+    },
+    {
+     "text": "años",
+     "start": 3.064,
+     "end": 3.391
+    },
+    {
+     "text": "ambos",
+     "start": 3.596,
+     "end": 3.801
+    },
+    {
+     "text": "sufrían",
+     "start": 3.811,
+     "end": 4.17
+    },
+    {
+     "text": "por",
+     "start": 4.18,
+     "end": 4.324
+    },
+    {
+     "text": "las",
+     "start": 4.334,
+     "end": 4.457
+    },
+    {
+     "text": "pandillas",
+     "start": 4.467,
+     "end": 5.041
+    },
+    {
+     "text": "Hoy",
+     "start": 5.748,
+     "end": 5.984
+    },
+    {
+     "text": "uno",
+     "start": 6.229,
+     "end": 6.414
+    },
+    {
+     "text": "es",
+     "start": 6.424,
+     "end": 6.547
+    },
+    {
+     "text": "de",
+     "start": 6.557,
+     "end": 6.619
+    },
+    {
+     "text": "los",
+     "start": 6.629,
+     "end": 6.783
+    },
+    {
+     "text": "más",
+     "start": 6.793,
+     "end": 6.926
+    },
+    {
+     "text": "seguros",
+     "start": 6.936,
+     "end": 7.295
+    },
+    {
+     "text": "de",
+     "start": 7.305,
+     "end": 7.367
+    },
+    {
+     "text": "América",
+     "start": 7.377,
+     "end": 7.807
+    },
+    {
+     "text": "El",
+     "start": 8.514,
+     "end": 8.678
+    },
+    {
+     "text": "otro",
+     "start": 8.689,
+     "end": 8.873
+    },
+    {
+     "text": "casi",
+     "start": 8.883,
+     "end": 9.15
+    },
+    {
+     "text": "no",
+     "start": 9.16,
+     "end": 9.314
+    },
+    {
+     "text": "tiene",
+     "start": 9.324,
+     "end": 9.539
+    },
+    {
+     "text": "gobierno",
+     "start": 9.549,
+     "end": 10.02
+    }
+   ]
+  },
+  {
+   "id": "salvador2015",
+   "text": "En 2015, El Salvador era el país más violento del mundo: 103 homicidios por cada 100 mil habitantes.",
+   "start": 10.37,
+   "audioDuration": 6.002,
+   "duration": 6.302,
+   "words": [
+    {
+     "text": "En",
+     "start": 0.091,
+     "end": 0.245
+    },
+    {
+     "text": "2015",
+     "start": 0.255,
+     "end": 0.911
+    },
+    {
+     "text": "El",
+     "start": 1.167,
+     "end": 1.29
+    },
+    {
+     "text": "Salvador",
+     "start": 1.3,
+     "end": 1.7
+    },
+    {
+     "text": "era",
+     "start": 1.71,
+     "end": 1.833
+    },
+    {
+     "text": "el",
+     "start": 1.843,
+     "end": 1.925
+    },
+    {
+     "text": "país",
+     "start": 1.935,
+     "end": 2.243
+    },
+    {
+     "text": "más",
+     "start": 2.253,
+     "end": 2.437
+    },
+    {
+     "text": "violento",
+     "start": 2.448,
+     "end": 2.796
+    },
+    {
+     "text": "del",
+     "start": 2.806,
+     "end": 2.929
+    },
+    {
+     "text": "mundo",
+     "start": 2.939,
+     "end": 3.236
+    },
+    {
+     "text": "103 homicidios",
+     "start": 3.482,
+     "end": 4.517
+    },
+    {
+     "text": "por",
+     "start": 4.527,
+     "end": 4.681
+    },
+    {
+     "text": "cada",
+     "start": 4.691,
+     "end": 4.907
+    },
+    {
+     "text": "100 mil",
+     "start": 4.917,
+     "end": 5.327
+    },
+    {
+     "text": "habitantes",
+     "start": 5.337,
+     "end": 5.952
+    }
+   ]
+  },
+  {
+   "id": "excepcion",
+   "text": "En 2022, tras 62 asesinatos en un solo día, Bukele declaró un régimen de excepción.",
+   "start": 16.672,
+   "audioDuration": 5.51,
+   "duration": 5.81,
+   "words": [
+    {
+     "text": "En",
+     "start": 0.091,
+     "end": 0.245
+    },
+    {
+     "text": "2022",
+     "start": 0.255,
+     "end": 1.044
+    },
+    {
+     "text": "tras",
+     "start": 1.269,
+     "end": 1.443
+    },
+    {
+     "text": "62 asesinatos",
+     "start": 1.454,
+     "end": 2.642
+    },
+    {
+     "text": "en",
+     "start": 2.652,
+     "end": 2.734
+    },
+    {
+     "text": "un",
+     "start": 2.745,
+     "end": 2.847
+    },
+    {
+     "text": "solo",
+     "start": 2.857,
+     "end": 3.073
+    },
+    {
+     "text": "día",
+     "start": 3.083,
+     "end": 3.329
+    },
+    {
+     "text": "Bukele",
+     "start": 3.605,
+     "end": 3.933
+    },
+    {
+     "text": "declaró",
+     "start": 3.943,
+     "end": 4.282
+    },
+    {
+     "text": "un",
+     "start": 4.292,
+     "end": 4.415
+    },
+    {
+     "text": "régimen",
+     "start": 4.425,
+     "end": 4.804
+    },
+    {
+     "text": "de",
+     "start": 4.814,
+     "end": 4.886
+    },
+    {
+     "text": "excepción",
+     "start": 4.896,
+     "end": 5.46
+    }
+   ]
+  },
+  {
+   "id": "resultados",
+   "text": "Más de 85 mil detenidos, una megacárcel para 40 mil presos, y los homicidios se desplomaron.",
+   "start": 22.482,
+   "audioDuration": 5.325,
+   "duration": 5.625,
+   "words": [
+    {
+     "text": "Más",
+     "start": 0.091,
+     "end": 0.337
+    },
+    {
+     "text": "de",
+     "start": 0.347,
+     "end": 0.388
+    },
+    {
+     "text": "85 mil",
+     "start": 0.398,
+     "end": 1.146
+    },
+    {
+     "text": "detenidos",
+     "start": 1.157,
+     "end": 1.648
+    },
+    {
+     "text": "una",
+     "start": 1.925,
+     "end": 2.038
+    },
+    {
+     "text": "megacárcel",
+     "start": 2.048,
+     "end": 2.591
+    },
+    {
+     "text": "para",
+     "start": 2.601,
+     "end": 2.775
+    },
+    {
+     "text": "40 mil",
+     "start": 2.786,
+     "end": 3.277
+    },
+    {
+     "text": "presos",
+     "start": 3.288,
+     "end": 3.677
+    },
+    {
+     "text": "y",
+     "start": 3.872,
+     "end": 3.943
+    },
+    {
+     "text": "los",
+     "start": 3.954,
+     "end": 4.118
+    },
+    {
+     "text": "homicidios",
+     "start": 4.128,
+     "end": 4.589
+    },
+    {
+     "text": "se",
+     "start": 4.599,
+     "end": 4.681
+    },
+    {
+     "text": "desplomaron",
+     "start": 4.691,
+     "end": 5.275
+    }
+   ]
+  },
+  {
+   "id": "haiti",
+   "text": "En Haití, el presidente fue asesinado en 2021. Hoy, las pandillas controlan casi el 90% de la capital.",
+   "start": 28.107,
+   "audioDuration": 7.13,
+   "duration": 7.43,
+   "words": [
+    {
+     "text": "En",
+     "start": 0.091,
+     "end": 0.245
+    },
+    {
+     "text": "Haití",
+     "start": 0.255,
+     "end": 0.583
+    },
+    {
+     "text": "el",
+     "start": 0.849,
+     "end": 0.952
+    },
+    {
+     "text": "presidente",
+     "start": 0.962,
+     "end": 1.443
+    },
+    {
+     "text": "fue",
+     "start": 1.454,
+     "end": 1.587
+    },
+    {
+     "text": "asesinado",
+     "start": 1.597,
+     "end": 2.079
+    },
+    {
+     "text": "en",
+     "start": 2.089,
+     "end": 2.161
+    },
+    {
+     "text": "2021",
+     "start": 2.171,
+     "end": 2.96
+    },
+    {
+     "text": "Hoy",
+     "start": 3.658,
+     "end": 3.904
+    },
+    {
+     "text": "las",
+     "start": 4.201,
+     "end": 4.324
+    },
+    {
+     "text": "pandillas",
+     "start": 4.334,
+     "end": 4.754
+    },
+    {
+     "text": "controlan",
+     "start": 4.764,
+     "end": 5.236
+    },
+    {
+     "text": "casi",
+     "start": 5.246,
+     "end": 5.523
+    },
+    {
+     "text": "el",
+     "start": 5.533,
+     "end": 5.604
+    },
+    {
+     "text": "90%",
+     "start": 5.615,
+     "end": 6.424
+    },
+    {
+     "text": "de",
+     "start": 6.434,
+     "end": 6.516
+    },
+    {
+     "text": "la",
+     "start": 6.527,
+     "end": 6.598
+    },
+    {
+     "text": "capital",
+     "start": 6.609,
+     "end": 7.08
+    }
+   ]
+  },
+  {
+   "id": "crisis",
+   "text": "En 2024 hubo más de 5 mil asesinatos, y más de un millón de desplazados.",
+   "start": 35.537,
+   "audioDuration": 4.547,
+   "duration": 4.847,
+   "words": [
+    {
+     "text": "En",
+     "start": 0.091,
+     "end": 0.245
+    },
+    {
+     "text": "2024",
+     "start": 0.255,
+     "end": 1.105
+    },
+    {
+     "text": "hubo",
+     "start": 1.116,
+     "end": 1.32
+    },
+    {
+     "text": "más",
+     "start": 1.331,
+     "end": 1.536
+    },
+    {
+     "text": "de",
+     "start": 1.546,
+     "end": 1.607
+    },
+    {
+     "text": "5 mil",
+     "start": 1.618,
+     "end": 2.079
+    },
+    {
+     "text": "asesinatos",
+     "start": 2.089,
+     "end": 2.704
+    },
+    {
+     "text": "y",
+     "start": 2.919,
+     "end": 2.98
+    },
+    {
+     "text": "más",
+     "start": 2.991,
+     "end": 3.206
+    },
+    {
+     "text": "de",
+     "start": 3.216,
+     "end": 3.288
+    },
+    {
+     "text": "un",
+     "start": 3.298,
+     "end": 3.421
+    },
+    {
+     "text": "millón",
+     "start": 3.431,
+     "end": 3.718
+    },
+    {
+     "text": "de",
+     "start": 3.728,
+     "end": 3.8
+    },
+    {
+     "text": "desplazados",
+     "start": 3.81,
+     "end": 4.497
+    }
+   ]
+  },
+  {
+   "id": "giro",
+   "text": "Pero hay un costo: detenciones sin orden judicial, juicios masivos y cientos de muertes bajo custodia, según grupos de derechos humanos.",
+   "start": 40.384,
+   "audioDuration": 6.719,
+   "duration": 7.019,
+   "words": [
+    {
+     "text": "Pero",
+     "start": 0.091,
+     "end": 0.286
+    },
+    {
+     "text": "hay",
+     "start": 0.296,
+     "end": 0.409
+    },
+    {
+     "text": "un",
+     "start": 0.419,
+     "end": 0.511
+    },
+    {
+     "text": "costo",
+     "start": 0.521,
+     "end": 0.839
+    },
+    {
+     "text": "detenciones",
+     "start": 1.075,
+     "end": 1.577
+    },
+    {
+     "text": "sin",
+     "start": 1.587,
+     "end": 1.73
+    },
+    {
+     "text": "orden",
+     "start": 1.741,
+     "end": 1.966
+    },
+    {
+     "text": "judicial",
+     "start": 1.976,
+     "end": 2.437
+    },
+    {
+     "text": "juicios",
+     "start": 2.652,
+     "end": 3.001
+    },
+    {
+     "text": "masivos",
+     "start": 3.011,
+     "end": 3.411
+    },
+    {
+     "text": "y",
+     "start": 3.421,
+     "end": 3.472
+    },
+    {
+     "text": "cientos",
+     "start": 3.482,
+     "end": 3.81
+    },
+    {
+     "text": "de",
+     "start": 3.821,
+     "end": 3.882
+    },
+    {
+     "text": "muertes",
+     "start": 3.892,
+     "end": 4.251
+    },
+    {
+     "text": "bajo",
+     "start": 4.261,
+     "end": 4.466
+    },
+    {
+     "text": "custodia",
+     "start": 4.476,
+     "end": 4.958
+    },
+    {
+     "text": "según",
+     "start": 5.173,
+     "end": 5.439
+    },
+    {
+     "text": "grupos",
+     "start": 5.45,
+     "end": 5.747
+    },
+    {
+     "text": "de",
+     "start": 5.757,
+     "end": 5.818
+    },
+    {
+     "text": "derechos",
+     "start": 5.829,
+     "end": 6.198
+    },
+    {
+     "text": "humanos",
+     "start": 6.208,
+     "end": 6.669
+    }
+   ]
+  },
+  {
+   "id": "metafora",
+   "text": "Haití es un auto sin conductor. El Salvador, un auto sin frenos.",
+   "start": 47.403,
+   "audioDuration": 4.169,
+   "duration": 4.469,
+   "words": [
+    {
+     "text": "Haití",
+     "start": 0.091,
+     "end": 0.439
+    },
+    {
+     "text": "es",
+     "start": 0.45,
+     "end": 0.562
+    },
+    {
+     "text": "un",
+     "start": 0.573,
+     "end": 0.675
+    },
+    {
+     "text": "auto",
+     "start": 0.685,
+     "end": 0.911
+    },
+    {
+     "text": "sin",
+     "start": 0.921,
+     "end": 1.075
+    },
+    {
+     "text": "conductor",
+     "start": 1.085,
+     "end": 1.628
+    },
+    {
+     "text": "El",
+     "start": 2.326,
+     "end": 2.49
+    },
+    {
+     "text": "Salvador",
+     "start": 2.5,
+     "end": 2.92
+    },
+    {
+     "text": "un",
+     "start": 3.125,
+     "end": 3.227
+    },
+    {
+     "text": "auto",
+     "start": 3.238,
+     "end": 3.463
+    },
+    {
+     "text": "sin",
+     "start": 3.473,
+     "end": 3.648
+    },
+    {
+     "text": "frenos",
+     "start": 3.658,
+     "end": 4.119
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "text": "Sin Estado, no hay seguridad. Pero sin Estado de derecho, ¿quién te protege del Estado? ¿Tú qué elegirías?",
+   "start": 51.872,
+   "audioDuration": 6.72,
+   "duration": 7.02,
+   "words": [
+    {
+     "text": "Sin",
+     "start": 0.091,
+     "end": 0.316
+    },
+    {
+     "text": "Estado",
+     "start": 0.327,
+     "end": 0.716
+    },
+    {
+     "text": "no",
+     "start": 0.941,
+     "end": 1.075
+    },
+    {
+     "text": "hay",
+     "start": 1.085,
+     "end": 1.167
+    },
+    {
+     "text": "seguridad",
+     "start": 1.177,
+     "end": 1.751
+    },
+    {
+     "text": "Pero",
+     "start": 2.449,
+     "end": 2.613
+    },
+    {
+     "text": "sin",
+     "start": 2.623,
+     "end": 2.777
+    },
+    {
+     "text": "Estado",
+     "start": 2.787,
+     "end": 3.074
+    },
+    {
+     "text": "de",
+     "start": 3.084,
+     "end": 3.156
+    },
+    {
+     "text": "derecho",
+     "start": 3.166,
+     "end": 3.566
+    },
+    {
+     "text": "quién",
+     "start": 3.811,
+     "end": 3.996
+    },
+    {
+     "text": "te",
+     "start": 4.006,
+     "end": 4.098
+    },
+    {
+     "text": "protege",
+     "start": 4.109,
+     "end": 4.467
+    },
+    {
+     "text": "del",
+     "start": 4.477,
+     "end": 4.6
+    },
+    {
+     "text": "Estado",
+     "start": 4.611,
+     "end": 5.01
+    },
+    {
+     "text": "Tú",
+     "start": 5.717,
+     "end": 5.83
+    },
+    {
+     "text": "qué",
+     "start": 5.84,
+     "end": 5.973
+    },
+    {
+     "text": "elegirías",
+     "start": 5.984,
+     "end": 6.67
+    }
+   ]
+  }
+ ]
+}

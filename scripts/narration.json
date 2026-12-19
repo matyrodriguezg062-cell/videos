@@ -1,0 +1,43 @@
+{
+  "voice": "es-MX-JorgeNeural",
+  "rate": "+22%",
+  "pitch": "-2Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Dos países, mismo continente. Hace diez años, ambos sufrían por las pandillas. Hoy, uno es de los más seguros de América. El otro casi no tiene gobierno."
+    },
+    {
+      "id": "salvador2015",
+      "text": "En 2015, El Salvador era el país más violento del mundo: 103 homicidios por cada 100 mil habitantes."
+    },
+    {
+      "id": "excepcion",
+      "text": "En 2022, tras 62 asesinatos en un solo día, Bukele declaró un régimen de excepción."
+    },
+    {
+      "id": "resultados",
+      "text": "Más de 85 mil detenidos, una megacárcel para 40 mil presos, y los homicidios se desplomaron."
+    },
+    {
+      "id": "haiti",
+      "text": "En Haití, el presidente fue asesinado en 2021. Hoy, las pandillas controlan casi el 90% de la capital."
+    },
+    {
+      "id": "crisis",
+      "text": "En 2024 hubo más de 5 mil asesinatos, y más de un millón de desplazados."
+    },
+    {
+      "id": "giro",
+      "text": "Pero hay un costo: detenciones sin orden judicial, juicios masivos y cientos de muertes bajo custodia, según grupos de derechos humanos."
+    },
+    {
+      "id": "metafora",
+      "text": "Haití es un auto sin conductor. El Salvador, un auto sin frenos."
+    },
+    {
+      "id": "cierre",
+      "text": "Sin Estado, no hay seguridad. Pero sin Estado de derecho, ¿quién te protege del Estado? ¿Tú qué elegirías?"
+    }
+  ]
+}
