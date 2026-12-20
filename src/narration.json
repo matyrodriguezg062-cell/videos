@@ -1,0 +1,818 @@
+[
+ {
+  "id": "s1",
+  "text": "¿Se puede defender a las mujeres… y darle la mano a quien las encarcela por mostrar su cabello?",
+  "duration": 5.472,
+  "words": [
+   {
+    "text": "Se",
+    "start": 0.095375,
+    "end": 0.299541
+   },
+   {
+    "text": "puede",
+    "start": 0.310875,
+    "end": 0.53775
+   },
+   {
+    "text": "defender",
+    "start": 0.549083,
+    "end": 0.980124
+   },
+   {
+    "text": "a",
+    "start": 0.991458,
+    "end": 1.0254989
+   },
+   {
+    "text": "las",
+    "start": 1.036833,
+    "end": 1.184291
+   },
+   {
+    "text": "mujeres",
+    "start": 1.195625,
+    "end": 1.660708
+   },
+   {
+    "text": "y",
+    "start": 1.876208,
+    "end": 1.955624
+   },
+   {
+    "text": "darle",
+    "start": 1.966958,
+    "end": 2.250541
+   },
+   {
+    "text": "la",
+    "start": 2.261875,
+    "end": 2.352625
+   },
+   {
+    "text": "mano",
+    "start": 2.363958,
+    "end": 2.613499
+   },
+   {
+    "text": "a",
+    "start": 2.624875,
+    "end": 2.681583
+   },
+   {
+    "text": "quien",
+    "start": 2.692916,
+    "end": 2.885749
+   },
+   {
+    "text": "las",
+    "start": 2.897083,
+    "end": 3.033208
+   },
+   {
+    "text": "encarcela",
+    "start": 3.044541,
+    "end": 3.554957
+   },
+   {
+    "text": "por",
+    "start": 3.566333,
+    "end": 3.725124
+   },
+   {
+    "text": "mostrar",
+    "start": 3.736458,
+    "end": 4.099416
+   },
+   {
+    "text": "su",
+    "start": 4.110791,
+    "end": 4.224207
+   },
+   {
+    "text": "cabello",
+    "start": 4.235583,
+    "end": 4.689291
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "text": "Irán, 2022. Mahsa Amini, de veintidós años, muere bajo custodia policial. ¿Su falta? Llevar mal el velo.",
+  "duration": 10.2,
+  "words": [
+   {
+    "text": "Irán",
+    "start": 0.095375,
+    "end": 0.503708
+   },
+   {
+    "text": "2022",
+    "start": 0.775958,
+    "end": 1.774124
+   },
+   {
+    "text": "Mahsa",
+    "start": 2.552166,
+    "end": 2.915124
+   },
+   {
+    "text": "Amini",
+    "start": 2.9265,
+    "end": 3.23275
+   },
+   {
+    "text": "de",
+    "start": 3.459625,
+    "end": 3.527666
+   },
+   {
+    "text": "veintidós",
+    "start": 3.539,
+    "end": 4.02675
+   },
+   {
+    "text": "años",
+    "start": 4.038125,
+    "end": 4.412458
+   },
+   {
+    "text": "muere",
+    "start": 4.650625,
+    "end": 4.854791
+   },
+   {
+    "text": "bajo",
+    "start": 4.866166,
+    "end": 5.104374
+   },
+   {
+    "text": "custodia",
+    "start": 5.115708,
+    "end": 5.592124
+   },
+   {
+    "text": "policial",
+    "start": 5.603458,
+    "end": 6.136583
+   },
+   {
+    "text": "Su",
+    "start": 6.91925,
+    "end": 7.123416
+   },
+   {
+    "text": "falta",
+    "start": 7.13475,
+    "end": 7.565791
+   },
+   {
+    "text": "Llevar",
+    "start": 8.359791,
+    "end": 8.711416
+   },
+   {
+    "text": "mal",
+    "start": 8.722791,
+    "end": 8.949666
+   },
+   {
+    "text": "el",
+    "start": 8.961,
+    "end": 9.063083
+   },
+   {
+    "text": "velo",
+    "start": 9.074416,
+    "end": 9.403374
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "text": "Miles de mujeres salen a las calles gritando: ¡Mujer, vida, libertad!",
+  "duration": 5.04,
+  "words": [
+   {
+    "text": "Miles",
+    "start": 0.095375,
+    "end": 0.481041
+   },
+   {
+    "text": "de",
+    "start": 0.492375,
+    "end": 0.549083
+   },
+   {
+    "text": "mujeres",
+    "start": 0.560416,
+    "end": 0.957416
+   },
+   {
+    "text": "salen",
+    "start": 0.968791,
+    "end": 1.275041
+   },
+   {
+    "text": "a",
+    "start": 1.286375,
+    "end": 1.3204159
+   },
+   {
+    "text": "las",
+    "start": 1.33175,
+    "end": 1.479208
+   },
+   {
+    "text": "calles",
+    "start": 1.490583,
+    "end": 1.808208
+   },
+   {
+    "text": "gritando",
+    "start": 1.8195,
+    "end": 2.318583
+   },
+   {
+    "text": "Mujer",
+    "start": 2.48875,
+    "end": 2.840375
+   },
+   {
+    "text": "vida",
+    "start": 3.123958,
+    "end": 3.396208
+   },
+   {
+    "text": "libertad",
+    "start": 3.668416,
+    "end": 4.246916
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "text": "Pero ese mismo régimen tenía un asiento en la Comisión de la Mujer de la ONU. Solo lo expulsaron tras las protestas.",
+  "duration": 7.344,
+  "words": [
+   {
+    "text": "Pero",
+    "start": 0.095375,
+    "end": 0.310875
+   },
+   {
+    "text": "ese",
+    "start": 0.32225,
+    "end": 0.50375
+   },
+   {
+    "text": "mismo",
+    "start": 0.515083,
+    "end": 0.821333
+   },
+   {
+    "text": "régimen",
+    "start": 0.832666,
+    "end": 1.275041
+   },
+   {
+    "text": "tenía",
+    "start": 1.286375,
+    "end": 1.604
+   },
+   {
+    "text": "un",
+    "start": 1.615333,
+    "end": 1.740124
+   },
+   {
+    "text": "asiento",
+    "start": 1.751458,
+    "end": 2.114416
+   },
+   {
+    "text": "en",
+    "start": 2.125791,
+    "end": 2.182499
+   },
+   {
+    "text": "la",
+    "start": 2.193833,
+    "end": 2.261874
+   },
+   {
+    "text": "Comisión",
+    "start": 2.27325,
+    "end": 2.715625
+   },
+   {
+    "text": "de",
+    "start": 2.726958,
+    "end": 2.806374
+   },
+   {
+    "text": "la",
+    "start": 2.817708,
+    "end": 2.885749
+   },
+   {
+    "text": "Mujer",
+    "start": 2.897083,
+    "end": 3.214708
+   },
+   {
+    "text": "de",
+    "start": 3.226041,
+    "end": 3.328124
+   },
+   {
+    "text": "la",
+    "start": 3.339458,
+    "end": 3.452874
+   },
+   {
+    "text": "ONU",
+    "start": 3.46425,
+    "end": 3.747833
+   },
+   {
+    "text": "Solo",
+    "start": 4.525875,
+    "end": 4.8435
+   },
+   {
+    "text": "lo",
+    "start": 4.854791,
+    "end": 4.922832
+   },
+   {
+    "text": "expulsaron",
+    "start": 4.934208,
+    "end": 5.535374
+   },
+   {
+    "text": "tras",
+    "start": 5.54675,
+    "end": 5.76225
+   },
+   {
+    "text": "las",
+    "start": 5.773583,
+    "end": 5.898374
+   },
+   {
+    "text": "protestas",
+    "start": 5.909708,
+    "end": 6.544916
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "text": "Y en 2025, Arabia Saudita, donde las mujeres no podían manejar hasta 2018, presidió esa misma comisión.",
+  "duration": 8.04,
+  "words": [
+   {
+    "text": "Y",
+    "start": 0.095375,
+    "end": 0.242833
+   },
+   {
+    "text": "en",
+    "start": 0.254166,
+    "end": 0.344916
+   },
+   {
+    "text": "2025",
+    "start": 0.35625,
+    "end": 1.320416
+   },
+   {
+    "text": "Arabia",
+    "start": 1.535916,
+    "end": 1.887541
+   },
+   {
+    "text": "Saudita",
+    "start": 1.898916,
+    "end": 2.363999
+   },
+   {
+    "text": "donde",
+    "start": 2.647541,
+    "end": 2.851707
+   },
+   {
+    "text": "las",
+    "start": 2.863083,
+    "end": 3.010541
+   },
+   {
+    "text": "mujeres",
+    "start": 3.021875,
+    "end": 3.430208
+   },
+   {
+    "text": "no",
+    "start": 3.441541,
+    "end": 3.600332
+   },
+   {
+    "text": "podían",
+    "start": 3.611708,
+    "end": 3.951999
+   },
+   {
+    "text": "manejar",
+    "start": 3.963333,
+    "end": 4.348999
+   },
+   {
+    "text": "hasta",
+    "start": 4.360333,
+    "end": 4.553166
+   },
+   {
+    "text": "2018",
+    "start": 4.5645,
+    "end": 5.4265829
+   },
+   {
+    "text": "presidió",
+    "start": 5.676125,
+    "end": 6.141208
+   },
+   {
+    "text": "esa",
+    "start": 6.152541,
+    "end": 6.345374
+   },
+   {
+    "text": "misma",
+    "start": 6.356708,
+    "end": 6.685666
+   },
+   {
+    "text": "comisión",
+    "start": 6.697,
+    "end": 7.252791
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "text": "Mientras, España, con su política exterior feminista, le vende buques de guerra a Riad. Y gobiernos latinoamericanos que celebran el ocho de marzo firman pactos con Teherán.",
+  "duration": 10.992,
+  "words": [
+   {
+    "text": "Mientras",
+    "start": 0.095375,
+    "end": 0.605791
+   },
+   {
+    "text": "España",
+    "start": 0.821333,
+    "end": 1.331749
+   },
+   {
+    "text": "con",
+    "start": 1.558625,
+    "end": 1.717416
+   },
+   {
+    "text": "su",
+    "start": 1.72875,
+    "end": 1.853541
+   },
+   {
+    "text": "política",
+    "start": 1.864875,
+    "end": 2.284583
+   },
+   {
+    "text": "exterior",
+    "start": 2.295916,
+    "end": 2.726957
+   },
+   {
+    "text": "feminista",
+    "start": 2.738291,
+    "end": 3.282749
+   },
+   {
+    "text": "le",
+    "start": 3.577666,
+    "end": 3.657082
+   },
+   {
+    "text": "vende",
+    "start": 3.668416,
+    "end": 3.940666
+   },
+   {
+    "text": "buques",
+    "start": 3.952,
+    "end": 4.303625
+   },
+   {
+    "text": "de",
+    "start": 4.314958,
+    "end": 4.394374
+   },
+   {
+    "text": "guerra",
+    "start": 4.405708,
+    "end": 4.723333
+   },
+   {
+    "text": "a",
+    "start": 4.734666,
+    "end": 4.780041
+   },
+   {
+    "text": "Riad",
+    "start": 4.791375,
+    "end": 5.177041
+   },
+   {
+    "text": "Y",
+    "start": 5.955083,
+    "end": 6.057166
+   },
+   {
+    "text": "gobiernos",
+    "start": 6.0685,
+    "end": 6.590291
+   },
+   {
+    "text": "latinoamericanos",
+    "start": 6.601625,
+    "end": 7.406958
+   },
+   {
+    "text": "que",
+    "start": 7.418333,
+    "end": 7.520416
+   },
+   {
+    "text": "celebran",
+    "start": 7.53175,
+    "end": 7.974125
+   },
+   {
+    "text": "el",
+    "start": 7.9855,
+    "end": 8.110291
+   },
+   {
+    "text": "ocho",
+    "start": 8.121583,
+    "end": 8.337083
+   },
+   {
+    "text": "de",
+    "start": 8.348458,
+    "end": 8.427874
+   },
+   {
+    "text": "marzo",
+    "start": 8.439208,
+    "end": 8.756833
+   },
+   {
+    "text": "firman",
+    "start": 8.768166,
+    "end": 9.165166
+   },
+   {
+    "text": "pactos",
+    "start": 9.1765,
+    "end": 9.5735
+   },
+   {
+    "text": "con",
+    "start": 9.584833,
+    "end": 9.743624
+   },
+   {
+    "text": "Teherán",
+    "start": 9.755,
+    "end": 10.186041
+   }
+  ]
+ },
+ {
+  "id": "s7",
+  "text": "El problema no es el feminismo. Es usarlo como bandera… y guardarla cuando hay petróleo, armas o votos en juego.",
+  "duration": 7.752,
+  "words": [
+   {
+    "text": "El",
+    "start": 0.095375,
+    "end": 0.2655
+   },
+   {
+    "text": "problema",
+    "start": 0.276875,
+    "end": 0.685208
+   },
+   {
+    "text": "no",
+    "start": 0.696541,
+    "end": 0.912041
+   },
+   {
+    "text": "es",
+    "start": 0.923416,
+    "end": 1.059541
+   },
+   {
+    "text": "el",
+    "start": 1.070875,
+    "end": 1.150291
+   },
+   {
+    "text": "feminismo",
+    "start": 1.161625,
+    "end": 1.728791
+   },
+   {
+    "text": "Es",
+    "start": 2.506791,
+    "end": 2.676916
+   },
+   {
+    "text": "usarlo",
+    "start": 2.688291,
+    "end": 3.062624
+   },
+   {
+    "text": "como",
+    "start": 3.073958,
+    "end": 3.289458
+   },
+   {
+    "text": "bandera",
+    "start": 3.300833,
+    "end": 3.743208
+   },
+   {
+    "text": "y",
+    "start": 3.981416,
+    "end": 4.049457
+   },
+   {
+    "text": "guardarla",
+    "start": 4.060791,
+    "end": 4.559874
+   },
+   {
+    "text": "cuando",
+    "start": 4.57125,
+    "end": 4.832125
+   },
+   {
+    "text": "hay",
+    "start": 4.843458,
+    "end": 4.945541
+   },
+   {
+    "text": "petróleo",
+    "start": 4.956916,
+    "end": 5.455999
+   },
+   {
+    "text": "armas",
+    "start": 5.660166,
+    "end": 6.034499
+   },
+   {
+    "text": "o",
+    "start": 6.045833,
+    "end": 6.102541
+   },
+   {
+    "text": "votos",
+    "start": 6.113875,
+    "end": 6.4655
+   },
+   {
+    "text": "en",
+    "start": 6.476875,
+    "end": 6.567625
+   },
+   {
+    "text": "juego",
+    "start": 6.578958,
+    "end": 6.964624
+   }
+  ]
+ },
+ {
+  "id": "s8",
+  "text": "Porque los derechos de las mujeres no dependen de quién es tu aliado. O son universales… o no son derechos.",
+  "duration": 6.936,
+  "words": [
+   {
+    "text": "Porque",
+    "start": 0.095375,
+    "end": 0.35625
+   },
+   {
+    "text": "los",
+    "start": 0.367625,
+    "end": 0.50375
+   },
+   {
+    "text": "derechos",
+    "start": 0.515083,
+    "end": 0.878041
+   },
+   {
+    "text": "de",
+    "start": 0.889375,
+    "end": 0.957416
+   },
+   {
+    "text": "las",
+    "start": 0.968791,
+    "end": 1.116249
+   },
+   {
+    "text": "mujeres",
+    "start": 1.127583,
+    "end": 1.547291
+   },
+   {
+    "text": "no",
+    "start": 1.558625,
+    "end": 1.717416
+   },
+   {
+    "text": "dependen",
+    "start": 1.72875,
+    "end": 2.182458
+   },
+   {
+    "text": "de",
+    "start": 2.193833,
+    "end": 2.295916
+   },
+   {
+    "text": "quién",
+    "start": 2.30725,
+    "end": 2.52275
+   },
+   {
+    "text": "es",
+    "start": 2.534125,
+    "end": 2.658916
+   },
+   {
+    "text": "tu",
+    "start": 2.67025,
+    "end": 2.738291
+   },
+   {
+    "text": "aliado",
+    "start": 2.749625,
+    "end": 3.146625
+   },
+   {
+    "text": "O",
+    "start": 3.924666,
+    "end": 4.015416
+   },
+   {
+    "text": "son",
+    "start": 4.02675,
+    "end": 4.230916
+   },
+   {
+    "text": "universales",
+    "start": 4.242291,
+    "end": 4.922874
+   },
+   {
+    "text": "o",
+    "start": 5.138375,
+    "end": 5.195083
+   },
+   {
+    "text": "no",
+    "start": 5.206458,
+    "end": 5.365249
+   },
+   {
+    "text": "son",
+    "start": 5.376583,
+    "end": 5.569416
+   },
+   {
+    "text": "derechos",
+    "start": 5.58075,
+    "end": 6.147916
+   }
+  ]
+ }
+]

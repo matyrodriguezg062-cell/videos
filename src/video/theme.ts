@@ -1,0 +1,25 @@
+export const INK = "#14121a";
+export const SW = 7; // main outline width
+export const C = {
+  purple: "#8b4fd6",
+  purpleLight: "#b98af0",
+  purpleDark: "#5a2a9c",
+  red: "#e2384d",
+  redDark: "#9e1b2e",
+  gold: "#f6c445",
+  green: "#2fae76",
+  teal: "#1f8a99",
+  navy: "#243a6b",
+  sky: "#7ec8f0",
+  night: "#141a3a",
+  nightLight: "#2b3570",
+  cream: "#fff3df",
+  olive: "#5d6b3a",
+  oliveDark: "#3e4826",
+  skinA: "#e8b48a",
+  skinB: "#f2c9a0",
+  skinC: "#c98e63",
+  skinD: "#a8714b",
+  white: "#ffffff",
+  grey: "#8a8fa3",
+};
