@@ -1,0 +1,54 @@
+{
+ "fps": 30,
+ "durationInFrames": 1773,
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "durationInFrames": 150,
+   "startMs": 0
+  },
+  {
+   "id": "leo",
+   "from": 150,
+   "durationInFrames": 140,
+   "startMs": 5000
+  },
+  {
+   "id": "brands",
+   "from": 290,
+   "durationInFrames": 257,
+   "startMs": 9667
+  },
+  {
+   "id": "phone",
+   "from": 547,
+   "durationInFrames": 283,
+   "startMs": 18233
+  },
+  {
+   "id": "hater",
+   "from": 830,
+   "durationInFrames": 108,
+   "startMs": 27667
+  },
+  {
+   "id": "twist",
+   "from": 938,
+   "durationInFrames": 323,
+   "startMs": 31267
+  },
+  {
+   "id": "factory",
+   "from": 1261,
+   "durationInFrames": 266,
+   "startMs": 42033
+  },
+  {
+   "id": "ending",
+   "from": 1527,
+   "durationInFrames": 246,
+   "startMs": 50900
+  }
+ ]
+}

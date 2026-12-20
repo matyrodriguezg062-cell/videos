@@ -1,0 +1,791 @@
+[
+ {
+  "id": "hook",
+  "text": "Grita contra el capitalismo… y lo transmite en vivo, desde un teléfono de mil dólares.",
+  "file": "voice/hook.mp3",
+  "durationMs": 5496,
+  "words": [
+   {
+    "text": "Grita",
+    "startMs": 95,
+    "endMs": 396
+   },
+   {
+    "text": "contra",
+    "startMs": 407,
+    "endMs": 675
+   },
+   {
+    "text": "el",
+    "startMs": 686,
+    "endMs": 753
+   },
+   {
+    "text": "capitalismo",
+    "startMs": 764,
+    "endMs": 1445
+   },
+   {
+    "text": "y",
+    "startMs": 1668,
+    "endMs": 1746
+   },
+   {
+    "text": "lo",
+    "startMs": 1758,
+    "endMs": 1869
+   },
+   {
+    "text": "transmite",
+    "startMs": 1880,
+    "endMs": 2349
+   },
+   {
+    "text": "en",
+    "startMs": 2360,
+    "endMs": 2450
+   },
+   {
+    "text": "vivo",
+    "startMs": 2461,
+    "endMs": 2751
+   },
+   {
+    "text": "desde",
+    "startMs": 3019,
+    "endMs": 3253
+   },
+   {
+    "text": "un",
+    "startMs": 3264,
+    "endMs": 3398
+   },
+   {
+    "text": "teléfono",
+    "startMs": 3409,
+    "endMs": 3845
+   },
+   {
+    "text": "de",
+    "startMs": 3856,
+    "endMs": 3945
+   },
+   {
+    "text": "mil",
+    "startMs": 3956,
+    "endMs": 4157
+   },
+   {
+    "text": "dólares",
+    "startMs": 4168,
+    "endMs": 4726
+   }
+  ]
+ },
+ {
+  "id": "leo",
+  "text": "Este es Leo. Activista, idealista… y cliente perfecto.",
+  "file": "voice/leo.mp3",
+  "durationMs": 5136,
+  "words": [
+   {
+    "text": "Este",
+    "startMs": 95,
+    "endMs": 429
+   },
+   {
+    "text": "es",
+    "startMs": 441,
+    "endMs": 597
+   },
+   {
+    "text": "Leo",
+    "startMs": 608,
+    "endMs": 887
+   },
+   {
+    "text": "Activista",
+    "startMs": 1652,
+    "endMs": 2288
+   },
+   {
+    "text": "idealista",
+    "startMs": 2500,
+    "endMs": 3092
+   },
+   {
+    "text": "y",
+    "startMs": 3315,
+    "endMs": 3404
+   },
+   {
+    "text": "cliente",
+    "startMs": 3415,
+    "endMs": 3806
+   },
+   {
+    "text": "perfecto",
+    "startMs": 3817,
+    "endMs": 4341
+   }
+  ]
+ },
+ {
+  "id": "brands",
+  "text": "Su café, de una cadena global. Sus tenis, de una multinacional. Y su protesta vive en apps que ganan dinero con cada like.",
+  "file": "voice/brands.mp3",
+  "durationMs": 9024,
+  "words": [
+   {
+    "text": "Su",
+    "startMs": 95,
+    "endMs": 296
+   },
+   {
+    "text": "café",
+    "startMs": 307,
+    "endMs": 608
+   },
+   {
+    "text": "de",
+    "startMs": 865,
+    "endMs": 943
+   },
+   {
+    "text": "una",
+    "startMs": 954,
+    "endMs": 1144
+   },
+   {
+    "text": "cadena",
+    "startMs": 1155,
+    "endMs": 1479
+   },
+   {
+    "text": "global",
+    "startMs": 1490,
+    "endMs": 1914
+   },
+   {
+    "text": "Sus",
+    "startMs": 2679,
+    "endMs": 2946
+   },
+   {
+    "text": "tenis",
+    "startMs": 2958,
+    "endMs": 3337
+   },
+   {
+    "text": "de",
+    "startMs": 3571,
+    "endMs": 3672
+   },
+   {
+    "text": "una",
+    "startMs": 3683,
+    "endMs": 3873
+   },
+   {
+    "text": "multinacional",
+    "startMs": 3884,
+    "endMs": 4643
+   },
+   {
+    "text": "Y",
+    "startMs": 5413,
+    "endMs": 5513
+   },
+   {
+    "text": "su",
+    "startMs": 5525,
+    "endMs": 5658
+   },
+   {
+    "text": "protesta",
+    "startMs": 5670,
+    "endMs": 6071
+   },
+   {
+    "text": "vive",
+    "startMs": 6083,
+    "endMs": 6306
+   },
+   {
+    "text": "en",
+    "startMs": 6317,
+    "endMs": 6417
+   },
+   {
+    "text": "apps",
+    "startMs": 6429,
+    "endMs": 6641
+   },
+   {
+    "text": "que",
+    "startMs": 6652,
+    "endMs": 6763
+   },
+   {
+    "text": "ganan",
+    "startMs": 6775,
+    "endMs": 7065
+   },
+   {
+    "text": "dinero",
+    "startMs": 7076,
+    "endMs": 7422
+   },
+   {
+    "text": "con",
+    "startMs": 7433,
+    "endMs": 7600
+   },
+   {
+    "text": "cada",
+    "startMs": 7612,
+    "endMs": 7868
+   },
+   {
+    "text": "like",
+    "startMs": 7879,
+    "endMs": 8237
+   }
+  ]
+ },
+ {
+  "id": "phone",
+  "text": "Solo su teléfono junta piezas de cientos de proveedores en decenas de países. Minas, fábricas, barcos… el capitalismo entero, en su bolsillo.",
+  "file": "voice/phone.mp3",
+  "durationMs": 9888,
+  "words": [
+   {
+    "text": "Solo",
+    "startMs": 95,
+    "endMs": 396
+   },
+   {
+    "text": "su",
+    "startMs": 407,
+    "endMs": 541
+   },
+   {
+    "text": "teléfono",
+    "startMs": 552,
+    "endMs": 988
+   },
+   {
+    "text": "junta",
+    "startMs": 999,
+    "endMs": 1300
+   },
+   {
+    "text": "piezas",
+    "startMs": 1311,
+    "endMs": 1657
+   },
+   {
+    "text": "de",
+    "startMs": 1668,
+    "endMs": 1746
+   },
+   {
+    "text": "cientos",
+    "startMs": 1758,
+    "endMs": 2137
+   },
+   {
+    "text": "de",
+    "startMs": 2148,
+    "endMs": 2226
+   },
+   {
+    "text": "proveedores",
+    "startMs": 2238,
+    "endMs": 2818
+   },
+   {
+    "text": "en",
+    "startMs": 2829,
+    "endMs": 2941
+   },
+   {
+    "text": "decenas",
+    "startMs": 2952,
+    "endMs": 3387
+   },
+   {
+    "text": "de",
+    "startMs": 3398,
+    "endMs": 3476
+   },
+   {
+    "text": "países",
+    "startMs": 3488,
+    "endMs": 4068
+   },
+   {
+    "text": "Minas",
+    "startMs": 4833,
+    "endMs": 5268
+   },
+   {
+    "text": "fábricas",
+    "startMs": 5525,
+    "endMs": 6071
+   },
+   {
+    "text": "barcos",
+    "startMs": 6317,
+    "endMs": 6741
+   },
+   {
+    "text": "el",
+    "startMs": 6942,
+    "endMs": 7076
+   },
+   {
+    "text": "capitalismo",
+    "startMs": 7087,
+    "endMs": 7712
+   },
+   {
+    "text": "entero",
+    "startMs": 7723,
+    "endMs": 8136
+   },
+   {
+    "text": "en",
+    "startMs": 8315,
+    "endMs": 8438
+   },
+   {
+    "text": "su",
+    "startMs": 8449,
+    "endMs": 8560
+   },
+   {
+    "text": "bolsillo",
+    "startMs": 8571,
+    "endMs": 9107
+   }
+  ]
+ },
+ {
+  "id": "hater",
+  "text": "Y claro, internet ya dictó sentencia: ¡hipócrita!",
+  "file": "voice/hater.mp3",
+  "durationMs": 3864,
+  "words": [
+   {
+    "text": "Y",
+    "startMs": 95,
+    "endMs": 217
+   },
+   {
+    "text": "claro",
+    "startMs": 229,
+    "endMs": 552
+   },
+   {
+    "text": "internet",
+    "startMs": 787,
+    "endMs": 1244
+   },
+   {
+    "text": "ya",
+    "startMs": 1255,
+    "endMs": 1378
+   },
+   {
+    "text": "dictó",
+    "startMs": 1389,
+    "endMs": 1668
+   },
+   {
+    "text": "sentencia",
+    "startMs": 1679,
+    "endMs": 2271
+   },
+   {
+    "text": "hipócrita",
+    "startMs": 2483,
+    "endMs": 3075
+   }
+  ]
+ },
+ {
+  "id": "twist",
+  "text": "Pero espera. ¿Usar el sistema te prohíbe criticarlo? Eso tiene nombre: falacia tu quoque. Como decir que no puedes quejarte del tráfico… si manejas un auto.",
+  "file": "voice/twist.mp3",
+  "durationMs": 11232,
+  "words": [
+   {
+    "text": "Pero",
+    "startMs": 95,
+    "endMs": 262
+   },
+   {
+    "text": "espera",
+    "startMs": 273,
+    "endMs": 686
+   },
+   {
+    "text": "Usar",
+    "startMs": 1451,
+    "endMs": 1752
+   },
+   {
+    "text": "el",
+    "startMs": 1763,
+    "endMs": 1842
+   },
+   {
+    "text": "sistema",
+    "startMs": 1853,
+    "endMs": 2266
+   },
+   {
+    "text": "te",
+    "startMs": 2277,
+    "endMs": 2388
+   },
+   {
+    "text": "prohíbe",
+    "startMs": 2400,
+    "endMs": 2757
+   },
+   {
+    "text": "criticarlo",
+    "startMs": 2768,
+    "endMs": 3393
+   },
+   {
+    "text": "Eso",
+    "startMs": 4163,
+    "endMs": 4420
+   },
+   {
+    "text": "tiene",
+    "startMs": 4431,
+    "endMs": 4676
+   },
+   {
+    "text": "nombre",
+    "startMs": 4688,
+    "endMs": 5034
+   },
+   {
+    "text": "falacia",
+    "startMs": 5268,
+    "endMs": 5658
+   },
+   {
+    "text": "tu",
+    "startMs": 5670,
+    "endMs": 5781
+   },
+   {
+    "text": "quoque",
+    "startMs": 5792,
+    "endMs": 6239
+   },
+   {
+    "text": "Como",
+    "startMs": 7009,
+    "endMs": 7221
+   },
+   {
+    "text": "decir",
+    "startMs": 7232,
+    "endMs": 7556
+   },
+   {
+    "text": "que",
+    "startMs": 7567,
+    "endMs": 7667
+   },
+   {
+    "text": "no",
+    "startMs": 7679,
+    "endMs": 7835
+   },
+   {
+    "text": "puedes",
+    "startMs": 7846,
+    "endMs": 8136
+   },
+   {
+    "text": "quejarte",
+    "startMs": 8147,
+    "endMs": 8538
+   },
+   {
+    "text": "del",
+    "startMs": 8549,
+    "endMs": 8705
+   },
+   {
+    "text": "tráfico",
+    "startMs": 8716,
+    "endMs": 9185
+   },
+   {
+    "text": "si",
+    "startMs": 9397,
+    "endMs": 9520
+   },
+   {
+    "text": "manejas",
+    "startMs": 9531,
+    "endMs": 9989
+   },
+   {
+    "text": "un",
+    "startMs": 10000,
+    "endMs": 10112
+   },
+   {
+    "text": "auto",
+    "startMs": 10123,
+    "endMs": 10458
+   }
+  ]
+ },
+ {
+  "id": "factory",
+  "text": "Y lo más curioso: el mercado convierte hasta la rebeldía en producto. Camisetas, pósters, frases de protesta… todo con código de barras.",
+  "file": "voice/factory.mp3",
+  "durationMs": 9312,
+  "words": [
+   {
+    "text": "Y",
+    "startMs": 95,
+    "endMs": 217
+   },
+   {
+    "text": "lo",
+    "startMs": 229,
+    "endMs": 329
+   },
+   {
+    "text": "más",
+    "startMs": 340,
+    "endMs": 552
+   },
+   {
+    "text": "curioso",
+    "startMs": 563,
+    "endMs": 1043
+   },
+   {
+    "text": "el",
+    "startMs": 1289,
+    "endMs": 1423
+   },
+   {
+    "text": "mercado",
+    "startMs": 1434,
+    "endMs": 1813
+   },
+   {
+    "text": "convierte",
+    "startMs": 1825,
+    "endMs": 2271
+   },
+   {
+    "text": "hasta",
+    "startMs": 2282,
+    "endMs": 2472
+   },
+   {
+    "text": "la",
+    "startMs": 2483,
+    "endMs": 2583
+   },
+   {
+    "text": "rebeldía",
+    "startMs": 2595,
+    "endMs": 3041
+   },
+   {
+    "text": "en",
+    "startMs": 3052,
+    "endMs": 3130
+   },
+   {
+    "text": "producto",
+    "startMs": 3142,
+    "endMs": 3633
+   },
+   {
+    "text": "Camisetas",
+    "startMs": 4397,
+    "endMs": 5067
+   },
+   {
+    "text": "pósters",
+    "startMs": 5257,
+    "endMs": 5725
+   },
+   {
+    "text": "frases",
+    "startMs": 5982,
+    "endMs": 6328
+   },
+   {
+    "text": "de",
+    "startMs": 6339,
+    "endMs": 6417
+   },
+   {
+    "text": "protesta",
+    "startMs": 6429,
+    "endMs": 6908
+   },
+   {
+    "text": "todo",
+    "startMs": 7154,
+    "endMs": 7377
+   },
+   {
+    "text": "con",
+    "startMs": 7388,
+    "endMs": 7567
+   },
+   {
+    "text": "código",
+    "startMs": 7578,
+    "endMs": 7946
+   },
+   {
+    "text": "de",
+    "startMs": 7958,
+    "endMs": 8047
+   },
+   {
+    "text": "barras",
+    "startMs": 8058,
+    "endMs": 8538
+   }
+  ]
+ },
+ {
+  "id": "ending",
+  "text": "Hoy casi nadie puede vivir fuera del mercado. Así que la pregunta no es qué teléfono usas… sino qué haces con él.",
+  "file": "voice/ending.mp3",
+  "durationMs": 7368,
+  "words": [
+   {
+    "text": "Hoy",
+    "startMs": 95,
+    "endMs": 273
+   },
+   {
+    "text": "casi",
+    "startMs": 284,
+    "endMs": 575
+   },
+   {
+    "text": "nadie",
+    "startMs": 586,
+    "endMs": 898
+   },
+   {
+    "text": "puede",
+    "startMs": 909,
+    "endMs": 1133
+   },
+   {
+    "text": "vivir",
+    "startMs": 1144,
+    "endMs": 1434
+   },
+   {
+    "text": "fuera",
+    "startMs": 1445,
+    "endMs": 1691
+   },
+   {
+    "text": "del",
+    "startMs": 1702,
+    "endMs": 1847
+   },
+   {
+    "text": "mercado",
+    "startMs": 1858,
+    "endMs": 2327
+   },
+   {
+    "text": "Así",
+    "startMs": 3092,
+    "endMs": 3359
+   },
+   {
+    "text": "que",
+    "startMs": 3371,
+    "endMs": 3482
+   },
+   {
+    "text": "la",
+    "startMs": 3493,
+    "endMs": 3571
+   },
+   {
+    "text": "pregunta",
+    "startMs": 3583,
+    "endMs": 3984
+   },
+   {
+    "text": "no",
+    "startMs": 3996,
+    "endMs": 4185
+   },
+   {
+    "text": "es",
+    "startMs": 4196,
+    "endMs": 4308
+   },
+   {
+    "text": "qué",
+    "startMs": 4319,
+    "endMs": 4431
+   },
+   {
+    "text": "teléfono",
+    "startMs": 4442,
+    "endMs": 4866
+   },
+   {
+    "text": "usas",
+    "startMs": 4877,
+    "endMs": 5234
+   },
+   {
+    "text": "sino",
+    "startMs": 5446,
+    "endMs": 5737
+   },
+   {
+    "text": "qué",
+    "startMs": 5748,
+    "endMs": 5882
+   },
+   {
+    "text": "haces",
+    "startMs": 5893,
+    "endMs": 6172
+   },
+   {
+    "text": "con",
+    "startMs": 6183,
+    "endMs": 6339
+   },
+   {
+    "text": "él",
+    "startMs": 6350,
+    "endMs": 6574
+   }
+  ]
+ }
+]

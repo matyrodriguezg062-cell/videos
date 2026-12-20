@@ -1,0 +1,39 @@
+{
+  "voice": "es-MX-JorgeNeural",
+  "rate": "+12%",
+  "pitch": "+0Hz",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Grita contra el capitalismo… y lo transmite en vivo, desde un teléfono de mil dólares."
+    },
+    {
+      "id": "leo",
+      "text": "Este es Leo. Activista, idealista… y cliente perfecto."
+    },
+    {
+      "id": "brands",
+      "text": "Su café, de una cadena global. Sus tenis, de una multinacional. Y su protesta vive en apps que ganan dinero con cada like."
+    },
+    {
+      "id": "phone",
+      "text": "Solo su teléfono junta piezas de cientos de proveedores en decenas de países. Minas, fábricas, barcos… el capitalismo entero, en su bolsillo."
+    },
+    {
+      "id": "hater",
+      "text": "Y claro, internet ya dictó sentencia: ¡hipócrita!"
+    },
+    {
+      "id": "twist",
+      "text": "Pero espera. ¿Usar el sistema te prohíbe criticarlo? Eso tiene nombre: falacia tu quoque. Como decir que no puedes quejarte del tráfico… si manejas un auto."
+    },
+    {
+      "id": "factory",
+      "text": "Y lo más curioso: el mercado convierte hasta la rebeldía en producto. Camisetas, pósters, frases de protesta… todo con código de barras."
+    },
+    {
+      "id": "ending",
+      "text": "Hoy casi nadie puede vivir fuera del mercado. Así que la pregunta no es qué teléfono usas… sino qué haces con él."
+    }
+  ]
+}
