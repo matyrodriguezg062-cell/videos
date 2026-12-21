@@ -1,0 +1,100 @@
+{
+  "voice": "es-US-AlonsoNeural",
+  "rate": "+27%",
+  "pitch": "+0Hz",
+  "gapSeconds": 0.32,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "¿Qué pasa cuando un país le cobra a sus ricos… el 75%?",
+      "keywords": [
+        "75%",
+        "ricos"
+      ]
+    },
+    {
+      "id": "francia",
+      "text": "Francia lo probó en 2012, con quienes ganaban más de un millón de euros.",
+      "keywords": [
+        "Francia",
+        "2012",
+        "millón"
+      ]
+    },
+    {
+      "id": "recaudacion",
+      "text": "Prometía una lluvia de dinero. Recaudó apenas 420 millones en dos años… y lo eliminaron.",
+      "keywords": [
+        "420",
+        "eliminaron"
+      ]
+    },
+    {
+      "id": "fuga",
+      "text": "Y su impuesto a la fortuna ya empujaba a cientos de ricos cada año hacia Bélgica, Suiza o Londres.",
+      "keywords": [
+        "fortuna",
+        "cientos",
+        "Suiza"
+      ]
+    },
+    {
+      "id": "reemplazo",
+      "text": "En 2018, lo redujo a un impuesto solo a los inmuebles.",
+      "keywords": [
+        "2018",
+        "inmuebles"
+      ]
+    },
+    {
+      "id": "noruega",
+      "text": "Noruega subió su impuesto al patrimonio en 2022. Ese año, más de 30 de sus mayores fortunas se fueron a Suiza: más que en los 13 años anteriores juntos.",
+      "keywords": [
+        "Noruega",
+        "subió",
+        "30",
+        "13"
+      ]
+    },
+    {
+      "id": "ocde",
+      "text": "En 1990, 12 países de la OCDE gravaban la riqueza. Hoy quedan muy pocos.",
+      "keywords": [
+        "12",
+        "pocos"
+      ]
+    },
+    {
+      "id": "giro",
+      "text": "Lo curioso: Suiza, a donde todos se mudan, también cobra impuesto a la riqueza.",
+      "keywords": [
+        "curioso",
+        "también"
+      ]
+    },
+    {
+      "id": "diferencia",
+      "text": "Pero con tasas bajas, base amplia y casi sin gravar las ganancias de capital.",
+      "keywords": [
+        "bajas",
+        "amplia",
+        "ganancias"
+      ]
+    },
+    {
+      "id": "leccion",
+      "text": "La lección: a los ricos se les puede cobrar… pero el dinero tiene pies, y el talento, pasaporte.",
+      "keywords": [
+        "pies",
+        "pasaporte"
+      ]
+    },
+    {
+      "id": "cierre",
+      "text": "¿Tú cómo lo diseñarías?",
+      "keywords": [
+        "diseñarías"
+      ]
+    }
+  ]
+}

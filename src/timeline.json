@@ -1,0 +1,946 @@
+{
+ "total": 55.136,
+ "scenes": [
+  {
+   "id": "hook",
+   "text": "¿Qué pasa cuando un país le cobra a sus ricos… el 75%?",
+   "keywords": [
+    "75%",
+    "ricos"
+   ],
+   "start": 0.35,
+   "duration": 3.878,
+   "words": [
+    {
+     "text": "Qué",
+     "start": 0.441,
+     "end": 0.555
+    },
+    {
+     "text": "pasa",
+     "start": 0.566,
+     "end": 0.804
+    },
+    {
+     "text": "cuando",
+     "start": 0.814,
+     "end": 1.042
+    },
+    {
+     "text": "un",
+     "start": 1.053,
+     "end": 1.156
+    },
+    {
+     "text": "país",
+     "start": 1.167,
+     "end": 1.477
+    },
+    {
+     "text": "le",
+     "start": 1.488,
+     "end": 1.56
+    },
+    {
+     "text": "cobra",
+     "start": 1.571,
+     "end": 1.819
+    },
+    {
+     "text": "a",
+     "start": 1.83,
+     "end": 1.85
+    },
+    {
+     "text": "sus",
+     "start": 1.861,
+     "end": 2.047
+    },
+    {
+     "text": "ricos",
+     "start": 2.058,
+     "end": 2.379
+    },
+    {
+     "text": "el",
+     "start": 2.576,
+     "end": 2.69
+    },
+    {
+     "text": "75%",
+     "start": 2.7,
+     "end": 3.943
+    }
+   ]
+  },
+  {
+   "id": "francia",
+   "text": "Francia lo probó en 2012, con quienes ganaban más de un millón de euros.",
+   "keywords": [
+    "Francia",
+    "2012",
+    "millón"
+   ],
+   "start": 4.228,
+   "duration": 4.135,
+   "words": [
+    {
+     "text": "Francia",
+     "start": 4.319,
+     "end": 4.692
+    },
+    {
+     "text": "lo",
+     "start": 4.703,
+     "end": 4.796
+    },
+    {
+     "text": "probó",
+     "start": 4.806,
+     "end": 5.055
+    },
+    {
+     "text": "en",
+     "start": 5.065,
+     "end": 5.148
+    },
+    {
+     "text": "2012",
+     "start": 5.158,
+     "end": 5.77
+    },
+    {
+     "text": "con",
+     "start": 5.987,
+     "end": 6.132
+    },
+    {
+     "text": "quienes",
+     "start": 6.143,
+     "end": 6.402
+    },
+    {
+     "text": "ganaban",
+     "start": 6.412,
+     "end": 6.775
+    },
+    {
+     "text": "más",
+     "start": 6.785,
+     "end": 6.992
+    },
+    {
+     "text": "de",
+     "start": 7.003,
+     "end": 7.075
+    },
+    {
+     "text": "un",
+     "start": 7.085,
+     "end": 7.199
+    },
+    {
+     "text": "millón",
+     "start": 7.21,
+     "end": 7.49
+    },
+    {
+     "text": "de",
+     "start": 7.5,
+     "end": 7.614
+    },
+    {
+     "text": "euros",
+     "start": 7.624,
+     "end": 8.07
+    }
+   ]
+  },
+  {
+   "id": "recaudacion",
+   "text": "Prometía una lluvia de dinero. Recaudó apenas 420 millones en dos años… y lo eliminaron.",
+   "keywords": [
+    "420",
+    "eliminaron"
+   ],
+   "start": 8.363,
+   "duration": 6.033,
+   "words": [
+    {
+     "text": "Prometía",
+     "start": 8.454,
+     "end": 8.889
+    },
+    {
+     "text": "una",
+     "start": 8.899,
+     "end": 9.065
+    },
+    {
+     "text": "lluvia",
+     "start": 9.076,
+     "end": 9.345
+    },
+    {
+     "text": "de",
+     "start": 9.355,
+     "end": 9.438
+    },
+    {
+     "text": "dinero",
+     "start": 9.449,
+     "end": 9.842
+    },
+    {
+     "text": "Recaudó",
+     "start": 10.549,
+     "end": 10.973
+    },
+    {
+     "text": "apenas",
+     "start": 10.984,
+     "end": 11.315
+    },
+    {
+     "text": "420 millones",
+     "start": 11.326,
+     "end": 12.538
+    },
+    {
+     "text": "en",
+     "start": 12.548,
+     "end": 12.662
+    },
+    {
+     "text": "dos",
+     "start": 12.672,
+     "end": 12.849
+    },
+    {
+     "text": "años",
+     "start": 12.859,
+     "end": 13.18
+    },
+    {
+     "text": "y",
+     "start": 13.367,
+     "end": 13.429
+    },
+    {
+     "text": "lo",
+     "start": 13.439,
+     "end": 13.532
+    },
+    {
+     "text": "eliminaron",
+     "start": 13.543,
+     "end": 14.113
+    }
+   ]
+  },
+  {
+   "id": "fuga",
+   "text": "Y su impuesto a la fortuna ya empujaba a cientos de ricos cada año hacia Bélgica, Suiza o Londres.",
+   "keywords": [
+    "fortuna",
+    "cientos",
+    "Suiza"
+   ],
+   "start": 14.395,
+   "duration": 5.074,
+   "words": [
+    {
+     "text": "Y",
+     "start": 14.487,
+     "end": 14.58
+    },
+    {
+     "text": "su",
+     "start": 14.59,
+     "end": 14.683
+    },
+    {
+     "text": "impuesto",
+     "start": 14.694,
+     "end": 15.036
+    },
+    {
+     "text": "a",
+     "start": 15.046,
+     "end": 15.067
+    },
+    {
+     "text": "la",
+     "start": 15.077,
+     "end": 15.15
+    },
+    {
+     "text": "fortuna",
+     "start": 15.16,
+     "end": 15.533
+    },
+    {
+     "text": "ya",
+     "start": 15.543,
+     "end": 15.678
+    },
+    {
+     "text": "empujaba",
+     "start": 15.688,
+     "end": 16.134
+    },
+    {
+     "text": "a",
+     "start": 16.144,
+     "end": 16.175
+    },
+    {
+     "text": "cientos",
+     "start": 16.186,
+     "end": 16.538
+    },
+    {
+     "text": "de",
+     "start": 16.548,
+     "end": 16.61
+    },
+    {
+     "text": "ricos",
+     "start": 16.621,
+     "end": 16.963
+    },
+    {
+     "text": "cada",
+     "start": 16.973,
+     "end": 17.242
+    },
+    {
+     "text": "año",
+     "start": 17.253,
+     "end": 17.429
+    },
+    {
+     "text": "hacia",
+     "start": 17.439,
+     "end": 17.615
+    },
+    {
+     "text": "Bélgica",
+     "start": 17.626,
+     "end": 18.051
+    },
+    {
+     "text": "Suiza",
+     "start": 18.258,
+     "end": 18.62
+    },
+    {
+     "text": "o",
+     "start": 18.631,
+     "end": 18.683
+    },
+    {
+     "text": "Londres",
+     "start": 18.693,
+     "end": 19.169
+    }
+   ]
+  },
+  {
+   "id": "reemplazo",
+   "text": "En 2018, lo redujo a un impuesto solo a los inmuebles.",
+   "keywords": [
+    "2018",
+    "inmuebles"
+   ],
+   "start": 19.469,
+   "duration": 3.568,
+   "words": [
+    {
+     "text": "En",
+     "start": 19.561,
+     "end": 19.716
+    },
+    {
+     "text": "2018",
+     "start": 19.727,
+     "end": 20.493
+    },
+    {
+     "text": "lo",
+     "start": 20.783,
+     "end": 20.835
+    },
+    {
+     "text": "redujo",
+     "start": 20.846,
+     "end": 21.167
+    },
+    {
+     "text": "a",
+     "start": 21.177,
+     "end": 21.198
+    },
+    {
+     "text": "un",
+     "start": 21.208,
+     "end": 21.322
+    },
+    {
+     "text": "impuesto",
+     "start": 21.333,
+     "end": 21.737
+    },
+    {
+     "text": "solo",
+     "start": 21.747,
+     "end": 21.996
+    },
+    {
+     "text": "a",
+     "start": 22.006,
+     "end": 22.027
+    },
+    {
+     "text": "los",
+     "start": 22.037,
+     "end": 22.192
+    },
+    {
+     "text": "inmuebles",
+     "start": 22.203,
+     "end": 22.752
+    }
+   ]
+  },
+  {
+   "id": "noruega",
+   "text": "Noruega subió su impuesto al patrimonio en 2022. Ese año, más de 30 de sus mayores fortunas se fueron a Suiza: más que en los 13 años anteriores juntos.",
+   "keywords": [
+    "Noruega",
+    "subió",
+    "30",
+    "13"
+   ],
+   "start": 23.038,
+   "duration": 9.358,
+   "words": [
+    {
+     "text": "Noruega",
+     "start": 23.129,
+     "end": 23.492
+    },
+    {
+     "text": "subió",
+     "start": 23.502,
+     "end": 23.782
+    },
+    {
+     "text": "su",
+     "start": 23.792,
+     "end": 23.885
+    },
+    {
+     "text": "impuesto",
+     "start": 23.896,
+     "end": 24.238
+    },
+    {
+     "text": "al",
+     "start": 24.248,
+     "end": 24.321
+    },
+    {
+     "text": "patrimonio",
+     "start": 24.331,
+     "end": 24.828
+    },
+    {
+     "text": "en",
+     "start": 24.839,
+     "end": 24.932
+    },
+    {
+     "text": "2022",
+     "start": 24.942,
+     "end": 25.833
+    },
+    {
+     "text": "Ese",
+     "start": 26.54,
+     "end": 26.809
+    },
+    {
+     "text": "año",
+     "start": 26.819,
+     "end": 27.078
+    },
+    {
+     "text": "más",
+     "start": 27.358,
+     "end": 27.513
+    },
+    {
+     "text": "de",
+     "start": 27.524,
+     "end": 27.607
+    },
+    {
+     "text": "30",
+     "start": 27.617,
+     "end": 27.907
+    },
+    {
+     "text": "de",
+     "start": 27.917,
+     "end": 28.011
+    },
+    {
+     "text": "sus",
+     "start": 28.021,
+     "end": 28.208
+    },
+    {
+     "text": "mayores",
+     "start": 28.218,
+     "end": 28.539
+    },
+    {
+     "text": "fortunas",
+     "start": 28.549,
+     "end": 28.964
+    },
+    {
+     "text": "se",
+     "start": 28.974,
+     "end": 29.067
+    },
+    {
+     "text": "fueron",
+     "start": 29.078,
+     "end": 29.347
+    },
+    {
+     "text": "a",
+     "start": 29.358,
+     "end": 29.389
+    },
+    {
+     "text": "Suiza",
+     "start": 29.399,
+     "end": 29.741
+    },
+    {
+     "text": "más",
+     "start": 30.021,
+     "end": 30.207
+    },
+    {
+     "text": "que",
+     "start": 30.218,
+     "end": 30.321
+    },
+    {
+     "text": "en",
+     "start": 30.331,
+     "end": 30.404
+    },
+    {
+     "text": "los",
+     "start": 30.414,
+     "end": 30.549
+    },
+    {
+     "text": "13 años",
+     "start": 30.559,
+     "end": 31.119
+    },
+    {
+     "text": "anteriores",
+     "start": 31.129,
+     "end": 31.616
+    },
+    {
+     "text": "juntos",
+     "start": 31.627,
+     "end": 32.093
+    }
+   ]
+  },
+  {
+   "id": "ocde",
+   "text": "En 1990, 12 países de la OCDE gravaban la riqueza. Hoy quedan muy pocos.",
+   "keywords": [
+    "12",
+    "pocos"
+   ],
+   "start": 32.396,
+   "duration": 5.875,
+   "words": [
+    {
+     "text": "En",
+     "start": 32.487,
+     "end": 32.632
+    },
+    {
+     "text": "1990",
+     "start": 32.643,
+     "end": 33.668
+    },
+    {
+     "text": "12 países",
+     "start": 33.948,
+     "end": 34.549
+    },
+    {
+     "text": "de",
+     "start": 34.559,
+     "end": 34.642
+    },
+    {
+     "text": "la",
+     "start": 34.653,
+     "end": 34.767
+    },
+    {
+     "text": "OCDE",
+     "start": 34.777,
+     "end": 35.223
+    },
+    {
+     "text": "gravaban",
+     "start": 35.233,
+     "end": 35.637
+    },
+    {
+     "text": "la",
+     "start": 35.647,
+     "end": 35.72
+    },
+    {
+     "text": "riqueza",
+     "start": 35.73,
+     "end": 36.176
+    },
+    {
+     "text": "Hoy",
+     "start": 36.882,
+     "end": 37.058
+    },
+    {
+     "text": "quedan",
+     "start": 37.069,
+     "end": 37.338
+    },
+    {
+     "text": "muy",
+     "start": 37.348,
+     "end": 37.514
+    },
+    {
+     "text": "pocos",
+     "start": 37.524,
+     "end": 37.991
+    }
+   ]
+  },
+  {
+   "id": "giro",
+   "text": "Lo curioso: Suiza, a donde todos se mudan, también cobra impuesto a la riqueza.",
+   "keywords": [
+    "curioso",
+    "también"
+   ],
+   "start": 38.271,
+   "duration": 4.561,
+   "words": [
+    {
+     "text": "Lo",
+     "start": 38.362,
+     "end": 38.507
+    },
+    {
+     "text": "curioso",
+     "start": 38.518,
+     "end": 38.953
+    },
+    {
+     "text": "Suiza",
+     "start": 39.191,
+     "end": 39.543
+    },
+    {
+     "text": "a",
+     "start": 39.751,
+     "end": 39.823
+    },
+    {
+     "text": "donde",
+     "start": 39.834,
+     "end": 40.061
+    },
+    {
+     "text": "todos",
+     "start": 40.072,
+     "end": 40.331
+    },
+    {
+     "text": "se",
+     "start": 40.341,
+     "end": 40.414
+    },
+    {
+     "text": "mudan",
+     "start": 40.424,
+     "end": 40.745
+    },
+    {
+     "text": "también",
+     "start": 40.973,
+     "end": 41.305
+    },
+    {
+     "text": "cobra",
+     "start": 41.315,
+     "end": 41.553
+    },
+    {
+     "text": "impuesto",
+     "start": 41.564,
+     "end": 41.937
+    },
+    {
+     "text": "a",
+     "start": 41.947,
+     "end": 41.968
+    },
+    {
+     "text": "la",
+     "start": 41.978,
+     "end": 42.061
+    },
+    {
+     "text": "riqueza",
+     "start": 42.071,
+     "end": 42.527
+    }
+   ]
+  },
+  {
+   "id": "diferencia",
+   "text": "Pero con tasas bajas, base amplia y casi sin gravar las ganancias de capital.",
+   "keywords": [
+    "bajas",
+    "amplia",
+    "ganancias"
+   ],
+   "start": 42.832,
+   "duration": 4.266,
+   "words": [
+    {
+     "text": "Pero",
+     "start": 42.923,
+     "end": 43.099
+    },
+    {
+     "text": "con",
+     "start": 43.11,
+     "end": 43.275
+    },
+    {
+     "text": "tasas",
+     "start": 43.286,
+     "end": 43.586
+    },
+    {
+     "text": "bajas",
+     "start": 43.597,
+     "end": 43.959
+    },
+    {
+     "text": "base",
+     "start": 44.197,
+     "end": 44.467
+    },
+    {
+     "text": "amplia",
+     "start": 44.477,
+     "end": 44.757
+    },
+    {
+     "text": "y",
+     "start": 44.767,
+     "end": 44.84
+    },
+    {
+     "text": "casi",
+     "start": 44.85,
+     "end": 45.14
+    },
+    {
+     "text": "sin",
+     "start": 45.151,
+     "end": 45.316
+    },
+    {
+     "text": "gravar",
+     "start": 45.327,
+     "end": 45.627
+    },
+    {
+     "text": "las",
+     "start": 45.638,
+     "end": 45.783
+    },
+    {
+     "text": "ganancias",
+     "start": 45.793,
+     "end": 46.228
+    },
+    {
+     "text": "de",
+     "start": 46.239,
+     "end": 46.311
+    },
+    {
+     "text": "capital",
+     "start": 46.321,
+     "end": 46.798
+    }
+   ]
+  },
+  {
+   "id": "leccion",
+   "text": "La lección: a los ricos se les puede cobrar… pero el dinero tiene pies, y el talento, pasaporte.",
+   "keywords": [
+    "pies",
+    "pasaporte"
+   ],
+   "start": 47.097,
+   "duration": 5.284,
+   "words": [
+    {
+     "text": "La",
+     "start": 47.189,
+     "end": 47.323
+    },
+    {
+     "text": "lección",
+     "start": 47.334,
+     "end": 47.727
+    },
+    {
+     "text": "a",
+     "start": 47.935,
+     "end": 47.976
+    },
+    {
+     "text": "los",
+     "start": 47.986,
+     "end": 48.163
+    },
+    {
+     "text": "ricos",
+     "start": 48.173,
+     "end": 48.411
+    },
+    {
+     "text": "se",
+     "start": 48.422,
+     "end": 48.504
+    },
+    {
+     "text": "les",
+     "start": 48.515,
+     "end": 48.66
+    },
+    {
+     "text": "puede",
+     "start": 48.67,
+     "end": 48.857
+    },
+    {
+     "text": "cobrar",
+     "start": 48.867,
+     "end": 49.209
+    },
+    {
+     "text": "pero",
+     "start": 49.447,
+     "end": 49.603
+    },
+    {
+     "text": "el",
+     "start": 49.613,
+     "end": 49.665
+    },
+    {
+     "text": "dinero",
+     "start": 49.675,
+     "end": 49.945
+    },
+    {
+     "text": "tiene",
+     "start": 49.955,
+     "end": 50.183
+    },
+    {
+     "text": "pies",
+     "start": 50.193,
+     "end": 50.504
+    },
+    {
+     "text": "y",
+     "start": 50.69,
+     "end": 50.773
+    },
+    {
+     "text": "el",
+     "start": 50.784,
+     "end": 50.877
+    },
+    {
+     "text": "talento",
+     "start": 50.887,
+     "end": 51.322
+    },
+    {
+     "text": "pasaporte",
+     "start": 51.509,
+     "end": 52.1
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "text": "¿Tú cómo lo diseñarías?",
+   "keywords": [
+    "diseñarías"
+   ],
+   "start": 52.381,
+   "duration": 2.755,
+   "words": [
+    {
+     "text": "Tú",
+     "start": 52.472,
+     "end": 52.576
+    },
+    {
+     "text": "cómo",
+     "start": 52.586,
+     "end": 52.773
+    },
+    {
+     "text": "lo",
+     "start": 52.783,
+     "end": 52.845
+    },
+    {
+     "text": "diseñarías",
+     "start": 52.856,
+     "end": 53.591
+    }
+   ]
+  }
+ ]
+}
