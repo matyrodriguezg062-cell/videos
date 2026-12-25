@@ -52,3 +52,15 @@ Found an issue with Remotion? [File an issue here](https://github.com/remotion-d
 ## License
 
 Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
+
+## Video: "YPF 2012: quién pagó la cuenta"
+
+- `tools/voz.py`: guion, narración (requiere `pip install edge-tts numpy scipy` y ffmpeg) y tiempos por palabra
+- `tools/beats.py`: mapa de tiempos que comparten animación y efectos
+- `tools/audio.py`: música y efectos sintetizados, mezcla final
+- `src/ypf/`: motor, personajes (`chars`), escenarios (`sets`) y tomas (`shots`)
+
+```console
+python3 tools/voz.py && python3 tools/beats.py && python3 tools/audio.py
+npx remotion render YPF out/ypf-2012.mp4
+```
