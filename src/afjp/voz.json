@@ -1,0 +1,1129 @@
+{
+ "dur": 44.927,
+ "escenas": [
+  {
+   "id": "hook",
+   "ini": 0.04,
+   "fin": 4.764,
+   "texto": "En 2008, el Estado argentino se quedó con los ahorros jubilatorios de millones de trabajadores."
+  },
+  {
+   "id": "legal",
+   "ini": 4.764,
+   "fin": 5.732,
+   "texto": "Y fue legal."
+  },
+  {
+   "id": "raul",
+   "ini": 5.732,
+   "fin": 10.613,
+   "texto": "Raúl aportaba cada mes a una cuenta a su nombre, en una AFJP: una administradora privada."
+  },
+  {
+   "id": "comision",
+   "ini": 10.613,
+   "fin": 13.309,
+   "texto": "Pero casi uno de cada tres pesos se iba en comisiones."
+  },
+  {
+   "id": "crisis",
+   "ini": 13.309,
+   "fin": 15.345,
+   "texto": "Y la crisis mundial hundió sus ahorros."
+  },
+  {
+   "id": "congreso",
+   "ini": 15.345,
+   "fin": 18.756,
+   "texto": "Entonces, el Congreso votó: las AFJP se terminan."
+  },
+  {
+   "id": "traspaso",
+   "ini": 18.756,
+   "fin": 22.898,
+   "texto": "Su cuenta desapareció, y más de 23 mil millones de dólares pasaron al Estado."
+  },
+  {
+   "id": "promesa",
+   "ini": 22.898,
+   "fin": 27.592,
+   "texto": "¿Perdió la jubilación? No. Le garantizaron una igual o mejor. Pero la plata ya no era suya."
+  },
+  {
+   "id": "usos",
+   "ini": 27.592,
+   "fin": 34.253,
+   "texto": "Ese fondo le prestó al Tesoro para cubrir gastos, financió rutas y hasta una central nuclear, y sus ganancias, la Asignación por Hijo."
+  },
+  {
+   "id": "giro",
+   "ini": 34.253,
+   "fin": 39.48,
+   "texto": "¿Lo más loco? Más de la mitad ya estaba prestada al Estado. Hoy, son casi ocho de cada diez pesos."
+  },
+  {
+   "id": "espejo",
+   "ini": 39.48,
+   "fin": 42.248,
+   "texto": "O sea: el Estado le debe... al propio Estado."
+  },
+  {
+   "id": "cta",
+   "ini": 42.248,
+   "fin": 44.927,
+   "texto": "¿Rescate o manotazo? Comenta. Y no olvides que..."
+  }
+ ],
+ "palabras": [
+  {
+   "t": "En",
+   "d": "En",
+   "i": 0.04,
+   "f": 0.136,
+   "e": "hook"
+  },
+  {
+   "t": "2008",
+   "d": "2008,",
+   "i": 0.146,
+   "f": 0.735,
+   "e": "hook"
+  },
+  {
+   "t": "el",
+   "d": "el",
+   "i": 0.919,
+   "f": 1.041,
+   "e": "hook"
+  },
+  {
+   "t": "Estado",
+   "d": "Estado",
+   "i": 1.051,
+   "f": 1.315,
+   "e": "hook"
+  },
+  {
+   "t": "argentino",
+   "d": "argentino",
+   "i": 1.326,
+   "f": 1.783,
+   "e": "hook"
+  },
+  {
+   "t": "se",
+   "d": "se",
+   "i": 1.793,
+   "f": 1.915,
+   "e": "hook"
+  },
+  {
+   "t": "quedó",
+   "d": "quedó",
+   "i": 1.925,
+   "f": 2.149,
+   "e": "hook"
+  },
+  {
+   "t": "con",
+   "d": "con",
+   "i": 2.159,
+   "f": 2.271,
+   "e": "hook"
+  },
+  {
+   "t": "los",
+   "d": "los",
+   "i": 2.281,
+   "f": 2.403,
+   "e": "hook"
+  },
+  {
+   "t": "ahorros",
+   "d": "ahorros",
+   "i": 2.413,
+   "f": 2.728,
+   "e": "hook"
+  },
+  {
+   "t": "jubilatorios",
+   "d": "jubilatorios",
+   "i": 2.738,
+   "f": 3.348,
+   "e": "hook"
+  },
+  {
+   "t": "de",
+   "d": "de",
+   "i": 3.358,
+   "f": 3.419,
+   "e": "hook"
+  },
+  {
+   "t": "millones",
+   "d": "millones",
+   "i": 3.429,
+   "f": 3.815,
+   "e": "hook"
+  },
+  {
+   "t": "de",
+   "d": "de",
+   "i": 3.825,
+   "f": 3.897,
+   "e": "hook"
+  },
+  {
+   "t": "trabajadores",
+   "d": "trabajadores.",
+   "i": 3.907,
+   "f": 4.618,
+   "e": "hook"
+  },
+  {
+   "t": "Y",
+   "d": "Y",
+   "i": 4.764,
+   "f": 4.823,
+   "e": "legal"
+  },
+  {
+   "t": "fue",
+   "d": "fue",
+   "i": 4.835,
+   "f": 5.035,
+   "e": "legal"
+  },
+  {
+   "t": "legal",
+   "d": "legal.",
+   "i": 5.048,
+   "f": 5.485,
+   "e": "legal"
+  },
+  {
+   "t": "Raúl",
+   "d": "Raúl",
+   "i": 5.732,
+   "f": 5.948,
+   "e": "raul"
+  },
+  {
+   "t": "aportaba",
+   "d": "aportaba",
+   "i": 5.958,
+   "f": 6.368,
+   "e": "raul"
+  },
+  {
+   "t": "cada",
+   "d": "cada",
+   "i": 6.378,
+   "f": 6.588,
+   "e": "raul"
+  },
+  {
+   "t": "mes",
+   "d": "mes",
+   "i": 6.598,
+   "f": 6.798,
+   "e": "raul"
+  },
+  {
+   "t": "a",
+   "d": "a",
+   "i": 6.808,
+   "f": 6.848,
+   "e": "raul"
+  },
+  {
+   "t": "una",
+   "d": "una",
+   "i": 6.858,
+   "f": 7.008,
+   "e": "raul"
+  },
+  {
+   "t": "cuenta",
+   "d": "cuenta",
+   "i": 7.018,
+   "f": 7.278,
+   "e": "raul"
+  },
+  {
+   "t": "a",
+   "d": "a",
+   "i": 7.288,
+   "f": 7.318,
+   "e": "raul"
+  },
+  {
+   "t": "su",
+   "d": "su",
+   "i": 7.328,
+   "f": 7.438,
+   "e": "raul"
+  },
+  {
+   "t": "nombre",
+   "d": "nombre,",
+   "i": 7.448,
+   "f": 7.738,
+   "e": "raul"
+  },
+  {
+   "t": "en",
+   "d": "en",
+   "i": 7.958,
+   "f": 8.078,
+   "e": "raul"
+  },
+  {
+   "t": "una",
+   "d": "una",
+   "i": 8.088,
+   "f": 8.278,
+   "e": "raul"
+  },
+  {
+   "t": "AFJP",
+   "d": "AFJP:",
+   "i": 8.288,
+   "f": 9.048,
+   "e": "raul"
+  },
+  {
+   "t": "una",
+   "d": "una",
+   "i": 9.248,
+   "f": 9.368,
+   "e": "raul"
+  },
+  {
+   "t": "administradora",
+   "d": "administradora",
+   "i": 9.378,
+   "f": 10.008,
+   "e": "raul"
+  },
+  {
+   "t": "privada",
+   "d": "privada.",
+   "i": 10.018,
+   "f": 10.438,
+   "e": "raul"
+  },
+  {
+   "t": "Pero",
+   "d": "Pero",
+   "i": 10.613,
+   "f": 10.738,
+   "e": "comision"
+  },
+  {
+   "t": "casi",
+   "d": "casi",
+   "i": 10.748,
+   "f": 10.996,
+   "e": "comision"
+  },
+  {
+   "t": "uno",
+   "d": "uno",
+   "i": 11.006,
+   "f": 11.171,
+   "e": "comision"
+  },
+  {
+   "t": "de",
+   "d": "de",
+   "i": 11.182,
+   "f": 11.275,
+   "e": "comision"
+  },
+  {
+   "t": "cada",
+   "d": "cada",
+   "i": 11.285,
+   "f": 11.523,
+   "e": "comision"
+  },
+  {
+   "t": "tres",
+   "d": "tres",
+   "i": 11.533,
+   "f": 11.771,
+   "e": "comision"
+  },
+  {
+   "t": "pesos",
+   "d": "pesos",
+   "i": 11.781,
+   "f": 12.07,
+   "e": "comision"
+  },
+  {
+   "t": "se",
+   "d": "se",
+   "i": 12.081,
+   "f": 12.184,
+   "e": "comision"
+  },
+  {
+   "t": "iba",
+   "d": "iba",
+   "i": 12.194,
+   "f": 12.39,
+   "e": "comision"
+  },
+  {
+   "t": "en",
+   "d": "en",
+   "i": 12.401,
+   "f": 12.473,
+   "e": "comision"
+  },
+  {
+   "t": "comisiones",
+   "d": "comisiones.",
+   "i": 12.483,
+   "f": 13.134,
+   "e": "comision"
+  },
+  {
+   "t": "Y",
+   "d": "Y",
+   "i": 13.309,
+   "f": 13.362,
+   "e": "crisis"
+  },
+  {
+   "t": "la",
+   "d": "la",
+   "i": 13.372,
+   "f": 13.477,
+   "e": "crisis"
+  },
+  {
+   "t": "crisis",
+   "d": "crisis",
+   "i": 13.488,
+   "f": 13.845,
+   "e": "crisis"
+  },
+  {
+   "t": "mundial",
+   "d": "mundial",
+   "i": 13.855,
+   "f": 14.202,
+   "e": "crisis"
+  },
+  {
+   "t": "hundió",
+   "d": "hundió",
+   "i": 14.213,
+   "f": 14.465,
+   "e": "crisis"
+  },
+  {
+   "t": "sus",
+   "d": "sus",
+   "i": 14.475,
+   "f": 14.664,
+   "e": "crisis"
+  },
+  {
+   "t": "ahorros",
+   "d": "ahorros.",
+   "i": 14.675,
+   "f": 15.168,
+   "e": "crisis"
+  },
+  {
+   "t": "Entonces",
+   "d": "Entonces,",
+   "i": 15.345,
+   "f": 15.855,
+   "e": "congreso"
+  },
+  {
+   "t": "el",
+   "d": "el",
+   "i": 16.062,
+   "f": 16.186,
+   "e": "congreso"
+  },
+  {
+   "t": "Congreso",
+   "d": "Congreso",
+   "i": 16.196,
+   "f": 16.599,
+   "e": "congreso"
+  },
+  {
+   "t": "votó",
+   "d": "votó:",
+   "i": 16.609,
+   "f": 16.929,
+   "e": "congreso"
+  },
+  {
+   "t": "las",
+   "d": "las",
+   "i": 17.108,
+   "f": 17.273,
+   "e": "congreso"
+  },
+  {
+   "t": "AFJP",
+   "d": "AFJP",
+   "i": 17.283,
+   "f": 17.996,
+   "e": "congreso"
+  },
+  {
+   "t": "se",
+   "d": "se",
+   "i": 18.006,
+   "f": 18.141,
+   "e": "congreso"
+  },
+  {
+   "t": "terminan",
+   "d": "terminan.",
+   "i": 18.151,
+   "f": 18.637,
+   "e": "congreso"
+  },
+  {
+   "t": "Su",
+   "d": "Su",
+   "i": 18.756,
+   "f": 18.878,
+   "e": "traspaso"
+  },
+  {
+   "t": "cuenta",
+   "d": "cuenta",
+   "i": 18.888,
+   "f": 19.132,
+   "e": "traspaso"
+  },
+  {
+   "t": "desapareció",
+   "d": "desapareció,",
+   "i": 19.142,
+   "f": 19.772,
+   "e": "traspaso"
+  },
+  {
+   "t": "y",
+   "d": "y",
+   "i": 20.006,
+   "f": 20.077,
+   "e": "traspaso"
+  },
+  {
+   "t": "más",
+   "d": "más",
+   "i": 20.087,
+   "f": 20.29,
+   "e": "traspaso"
+  },
+  {
+   "t": "de",
+   "d": "de",
+   "i": 20.3,
+   "f": 20.351,
+   "e": "traspaso"
+  },
+  {
+   "t": "23 mil",
+   "d": "23 mil",
+   "i": 20.361,
+   "f": 20.961,
+   "e": "traspaso"
+  },
+  {
+   "t": "millones",
+   "d": "millones",
+   "i": 20.971,
+   "f": 21.347,
+   "e": "traspaso"
+  },
+  {
+   "t": "de",
+   "d": "de",
+   "i": 21.357,
+   "f": 21.429,
+   "e": "traspaso"
+  },
+  {
+   "t": "dólares",
+   "d": "dólares",
+   "i": 21.439,
+   "f": 21.815,
+   "e": "traspaso"
+  },
+  {
+   "t": "pasaron",
+   "d": "pasaron",
+   "i": 21.825,
+   "f": 22.211,
+   "e": "traspaso"
+  },
+  {
+   "t": "al",
+   "d": "al",
+   "i": 22.221,
+   "f": 22.313,
+   "e": "traspaso"
+  },
+  {
+   "t": "Estado",
+   "d": "Estado.",
+   "i": 22.323,
+   "f": 22.709,
+   "e": "traspaso"
+  },
+  {
+   "t": "Perdió",
+   "d": "¿Perdió",
+   "i": 22.898,
+   "f": 23.165,
+   "e": "promesa"
+  },
+  {
+   "t": "la",
+   "d": "la",
+   "i": 23.175,
+   "f": 23.256,
+   "e": "promesa"
+  },
+  {
+   "t": "jubilación",
+   "d": "jubilación?",
+   "i": 23.266,
+   "f": 23.876,
+   "e": "promesa"
+  },
+  {
+   "t": "No.",
+   "d": "No.",
+   "i": 23.988,
+   "f": 24.303,
+   "e": "promesa"
+  },
+  {
+   "t": "Le",
+   "d": "Le",
+   "i": 24.404,
+   "f": 24.536,
+   "e": "promesa"
+  },
+  {
+   "t": "garantizaron",
+   "d": "garantizaron",
+   "i": 24.546,
+   "f": 25.146,
+   "e": "promesa"
+  },
+  {
+   "t": "una",
+   "d": "una",
+   "i": 25.156,
+   "f": 25.288,
+   "e": "promesa"
+  },
+  {
+   "t": "igual",
+   "d": "igual",
+   "i": 25.298,
+   "f": 25.563,
+   "e": "promesa"
+  },
+  {
+   "t": "o",
+   "d": "o",
+   "i": 25.573,
+   "f": 25.613,
+   "e": "promesa"
+  },
+  {
+   "t": "mejor",
+   "d": "mejor.",
+   "i": 25.624,
+   "f": 25.989,
+   "e": "promesa"
+  },
+  {
+   "t": "Pero",
+   "d": "Pero",
+   "i": 26.071,
+   "f": 26.233,
+   "e": "promesa"
+  },
+  {
+   "t": "la",
+   "d": "la",
+   "i": 26.243,
+   "f": 26.335,
+   "e": "promesa"
+  },
+  {
+   "t": "plata",
+   "d": "plata",
+   "i": 26.345,
+   "f": 26.609,
+   "e": "promesa"
+  },
+  {
+   "t": "ya",
+   "d": "ya",
+   "i": 26.619,
+   "f": 26.741,
+   "e": "promesa"
+  },
+  {
+   "t": "no",
+   "d": "no",
+   "i": 26.752,
+   "f": 26.884,
+   "e": "promesa"
+  },
+  {
+   "t": "era",
+   "d": "era",
+   "i": 26.894,
+   "f": 27.026,
+   "e": "promesa"
+  },
+  {
+   "t": "suya",
+   "d": "suya.",
+   "i": 27.036,
+   "f": 27.392,
+   "e": "promesa"
+  },
+  {
+   "t": "Ese",
+   "d": "Ese",
+   "i": 27.592,
+   "f": 27.745,
+   "e": "usos"
+  },
+  {
+   "t": "fondo",
+   "d": "fondo",
+   "i": 27.755,
+   "f": 28.005,
+   "e": "usos"
+  },
+  {
+   "t": "le",
+   "d": "le",
+   "i": 28.015,
+   "f": 28.095,
+   "e": "usos"
+  },
+  {
+   "t": "prestó",
+   "d": "prestó",
+   "i": 28.105,
+   "f": 28.375,
+   "e": "usos"
+  },
+  {
+   "t": "al",
+   "d": "al",
+   "i": 28.385,
+   "f": 28.465,
+   "e": "usos"
+  },
+  {
+   "t": "Tesoro",
+   "d": "Tesoro",
+   "i": 28.475,
+   "f": 28.815,
+   "e": "usos"
+  },
+  {
+   "t": "para",
+   "d": "para",
+   "i": 28.825,
+   "f": 28.995,
+   "e": "usos"
+  },
+  {
+   "t": "cubrir",
+   "d": "cubrir",
+   "i": 29.005,
+   "f": 29.285,
+   "e": "usos"
+  },
+  {
+   "t": "gastos",
+   "d": "gastos,",
+   "i": 29.295,
+   "f": 29.675,
+   "e": "usos"
+  },
+  {
+   "t": "financió",
+   "d": "financió",
+   "i": 29.885,
+   "f": 30.285,
+   "e": "usos"
+  },
+  {
+   "t": "rutas",
+   "d": "rutas",
+   "i": 30.295,
+   "f": 30.675,
+   "e": "usos"
+  },
+  {
+   "t": "y",
+   "d": "y",
+   "i": 30.685,
+   "f": 30.785,
+   "e": "usos"
+  },
+  {
+   "t": "hasta",
+   "d": "hasta",
+   "i": 30.795,
+   "f": 30.985,
+   "e": "usos"
+  },
+  {
+   "t": "una",
+   "d": "una",
+   "i": 30.995,
+   "f": 31.155,
+   "e": "usos"
+  },
+  {
+   "t": "central",
+   "d": "central",
+   "i": 31.165,
+   "f": 31.525,
+   "e": "usos"
+  },
+  {
+   "t": "nuclear",
+   "d": "nuclear,",
+   "i": 31.535,
+   "f": 31.865,
+   "e": "usos"
+  },
+  {
+   "t": "y",
+   "d": "y",
+   "i": 32.075,
+   "f": 32.105,
+   "e": "usos"
+  },
+  {
+   "t": "sus",
+   "d": "sus",
+   "i": 32.115,
+   "f": 32.294,
+   "e": "usos"
+  },
+  {
+   "t": "ganancias",
+   "d": "ganancias,",
+   "i": 32.305,
+   "f": 32.785,
+   "e": "usos"
+  },
+  {
+   "t": "la",
+   "d": "la",
+   "i": 32.975,
+   "f": 33.055,
+   "e": "usos"
+  },
+  {
+   "t": "Asignación",
+   "d": "Asignación",
+   "i": 33.065,
+   "f": 33.605,
+   "e": "usos"
+  },
+  {
+   "t": "por",
+   "d": "por",
+   "i": 33.615,
+   "f": 33.745,
+   "e": "usos"
+  },
+  {
+   "t": "Hijo",
+   "d": "Hijo.",
+   "i": 33.755,
+   "f": 34.035,
+   "e": "usos"
+  },
+  {
+   "t": "Lo",
+   "d": "¿Lo",
+   "i": 34.253,
+   "f": 34.34,
+   "e": "giro"
+  },
+  {
+   "t": "más",
+   "d": "más",
+   "i": 34.35,
+   "f": 34.563,
+   "e": "giro"
+  },
+  {
+   "t": "loco",
+   "d": "loco?",
+   "i": 34.573,
+   "f": 34.899,
+   "e": "giro"
+  },
+  {
+   "t": "Más",
+   "d": "Más",
+   "i": 34.99,
+   "f": 35.224,
+   "e": "giro"
+  },
+  {
+   "t": "de",
+   "d": "de",
+   "i": 35.234,
+   "f": 35.295,
+   "e": "giro"
+  },
+  {
+   "t": "la",
+   "d": "la",
+   "i": 35.306,
+   "f": 35.366,
+   "e": "giro"
+  },
+  {
+   "t": "mitad",
+   "d": "mitad",
+   "i": 35.377,
+   "f": 35.651,
+   "e": "giro"
+  },
+  {
+   "t": "ya",
+   "d": "ya",
+   "i": 35.661,
+   "f": 35.793,
+   "e": "giro"
+  },
+  {
+   "t": "estaba",
+   "d": "estaba",
+   "i": 35.803,
+   "f": 36.108,
+   "e": "giro"
+  },
+  {
+   "t": "prestada",
+   "d": "prestada",
+   "i": 36.119,
+   "f": 36.505,
+   "e": "giro"
+  },
+  {
+   "t": "al",
+   "d": "al",
+   "i": 36.515,
+   "f": 36.586,
+   "e": "giro"
+  },
+  {
+   "t": "Estado",
+   "d": "Estado.",
+   "i": 36.596,
+   "f": 36.982,
+   "e": "giro"
+  },
+  {
+   "t": "Hoy",
+   "d": "Hoy,",
+   "i": 37.094,
+   "f": 37.337,
+   "e": "giro"
+  },
+  {
+   "t": "son",
+   "d": "son",
+   "i": 37.541,
+   "f": 37.745,
+   "e": "giro"
+  },
+  {
+   "t": "casi",
+   "d": "casi",
+   "i": 37.755,
+   "f": 38.06,
+   "e": "giro"
+  },
+  {
+   "t": "ocho",
+   "d": "ocho",
+   "i": 38.07,
+   "f": 38.283,
+   "e": "giro"
+  },
+  {
+   "t": "de",
+   "d": "de",
+   "i": 38.293,
+   "f": 38.385,
+   "e": "giro"
+  },
+  {
+   "t": "cada",
+   "d": "cada",
+   "i": 38.395,
+   "f": 38.598,
+   "e": "giro"
+  },
+  {
+   "t": "diez",
+   "d": "diez",
+   "i": 38.608,
+   "f": 38.852,
+   "e": "giro"
+  },
+  {
+   "t": "pesos",
+   "d": "pesos.",
+   "i": 38.863,
+   "f": 39.3,
+   "e": "giro"
+  },
+  {
+   "t": "O",
+   "d": "O",
+   "i": 39.48,
+   "f": 39.527,
+   "e": "espejo"
+  },
+  {
+   "t": "sea",
+   "d": "sea:",
+   "i": 39.538,
+   "f": 39.895,
+   "e": "espejo"
+  },
+  {
+   "t": "el",
+   "d": "el",
+   "i": 40.05,
+   "f": 40.195,
+   "e": "espejo"
+  },
+  {
+   "t": "Estado",
+   "d": "Estado",
+   "i": 40.207,
+   "f": 40.53,
+   "e": "espejo"
+  },
+  {
+   "t": "le",
+   "d": "le",
+   "i": 40.541,
+   "f": 40.631,
+   "e": "espejo"
+  },
+  {
+   "t": "debe",
+   "d": "debe...",
+   "i": 40.642,
+   "f": 40.954,
+   "e": "espejo"
+  },
+  {
+   "t": "al",
+   "d": "al",
+   "i": 41.128,
+   "f": 41.295,
+   "e": "espejo"
+  },
+  {
+   "t": "propio",
+   "d": "propio",
+   "i": 41.306,
+   "f": 41.596,
+   "e": "espejo"
+  },
+  {
+   "t": "Estado",
+   "d": "Estado.",
+   "i": 41.608,
+   "f": 42.043,
+   "e": "espejo"
+  },
+  {
+   "t": "Rescate",
+   "d": "¿Rescate",
+   "i": 42.248,
+   "f": 42.648,
+   "e": "cta"
+  },
+  {
+   "t": "o",
+   "d": "o",
+   "i": 42.659,
+   "f": 42.71,
+   "e": "cta"
+  },
+  {
+   "t": "manotazo",
+   "d": "manotazo?",
+   "i": 42.721,
+   "f": 43.268,
+   "e": "cta"
+  },
+  {
+   "t": "Comenta",
+   "d": "Comenta.",
+   "i": 43.353,
+   "f": 43.838,
+   "e": "cta"
+  },
+  {
+   "t": "Y",
+   "d": "Y",
+   "i": 43.951,
+   "f": 44.054,
+   "e": "cta"
+  },
+  {
+   "t": "no",
+   "d": "no",
+   "i": 44.065,
+   "f": 44.22,
+   "e": "cta"
+  },
+  {
+   "t": "olvides",
+   "d": "olvides",
+   "i": 44.23,
+   "f": 44.623,
+   "e": "cta"
+  },
+  {
+   "t": "que",
+   "d": "que...",
+   "i": 44.633,
+   "f": 44.85,
+   "e": "cta"
+  }
+ ]
+}
