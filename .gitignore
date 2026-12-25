@@ -5,3 +5,9 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# Audio: biblioteca con licencia (no redistribuir) e intermedios regenerables
+assets/sfx
+assets/musica.wav
+public/audio/voz.wav
+__pycache__
