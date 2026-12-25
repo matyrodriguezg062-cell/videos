@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Img, continueRender, delayRender, staticFile, useCurrentFrame } from "remotion";
 import voz from "./voz.json";
-import { C, DUR, FONT, FPS, Moneda, clamp, ini, inn, kf, out, pop, seg, w } from "./base";
+import { C, DUR, FONT, FPS, Moneda, clamp, ini, inn, out, pop, seg, w } from "./base";
 import { Aporta, Comision, Congreso, Crisis, Cta, Dormitorio, Espejo, Giro, Promesa, Sello, Traspaso, Usos } from "./escenas";
 
 if (typeof document !== "undefined") {
@@ -110,7 +110,7 @@ export const AfjpVideo: React.FC = () => {
         <rect width={1080} height={1920} fill="url(#vin)" /><rect y={1250} width={1080} height={670} fill="url(#pie)" />
         <Overlay T={T} />
       </svg>
-      <div style={{ position: "absolute", inset: 0, overflow: "hidden", opacity: 0.13, mixBlendMode: "overlay" }}><Img src={staticFile("afjp/grano.png")} style={{ display: "none" }} /><div style={{ position: "absolute", inset: -400, backgroundImage: `url(${staticFile("afjp/grano.png")})`, transform: `translate(${(g * 137) % 380}px, ${(g * 91) % 380}px)` }} /></div>
+      <div style={{ position: "absolute", inset: 0, overflow: "hidden", opacity: 0.13, mixBlendMode: "overlay" }}><div style={{ position: "absolute", left: -400, top: -400, width: 384 * 6, display: "flex", flexWrap: "wrap", transform: `translate(${(g * 137) % 380}px, ${(g * 91) % 380}px)` }}>{Array.from({ length: 42 }, (_, i) => <Img key={i} src={staticFile("afjp/grano.png")} style={{ width: 384, height: 384 }} />)}</div></div>
       <Subs T={T} />
       <Audio src={staticFile("afjp/mezcla.wav")} />
     </AbsoluteFill>
