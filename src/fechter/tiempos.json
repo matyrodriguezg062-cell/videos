@@ -1,0 +1,585 @@
+{
+ "dur": 37.55,
+ "segs": [
+  {
+   "id": "hook",
+   "ini": 0.0,
+   "fin": 4.012,
+   "texto": "Tenía dieciocho años... y lo dejaron desangrarse a la vista de todos.",
+   "orig": [
+    "Tenía",
+    "dieciocho",
+    "años...",
+    "y",
+    "lo",
+    "dejaron",
+    "desangrarse",
+    "a",
+    "la",
+    "vista",
+    "de",
+    "todos."
+   ],
+   "palabras": [
+    {
+     "t": "Tenía",
+     "ini": 0.05,
+     "fin": 0.374
+    },
+    {
+     "t": "dieciocho",
+     "ini": 0.387,
+     "fin": 0.927
+    },
+    {
+     "t": "años",
+     "ini": 0.939,
+     "fin": 1.312
+    },
+    {
+     "t": "y",
+     "ini": 1.528,
+     "fin": 1.612
+    },
+    {
+     "t": "lo",
+     "ini": 1.624,
+     "fin": 1.733
+    },
+    {
+     "t": "dejaron",
+     "ini": 1.745,
+     "fin": 2.141
+    },
+    {
+     "t": "desangrarse",
+     "ini": 2.153,
+     "fin": 2.778
+    },
+    {
+     "t": "a",
+     "ini": 2.79,
+     "fin": 2.814
+    },
+    {
+     "t": "la",
+     "ini": 2.826,
+     "fin": 2.911
+    },
+    {
+     "t": "vista",
+     "ini": 2.923,
+     "fin": 3.235
+    },
+    {
+     "t": "de",
+     "ini": 3.247,
+     "fin": 3.367
+    },
+    {
+     "t": "todos",
+     "ini": 3.379,
+     "fin": 3.872
+    }
+   ]
+  },
+  {
+   "id": "berlin",
+   "ini": 4.312,
+   "fin": 10.986,
+   "texto": "Berlín, 1962. Peter Fechter, albañil, vive encerrado detrás de un muro.",
+   "orig": [
+    "Berlín,",
+    "1962.",
+    "Peter",
+    "Fechter,",
+    "albañil,",
+    "vive",
+    "encerrado",
+    "detrás",
+    "de",
+    "un",
+    "muro."
+   ],
+   "palabras": [
+    {
+     "t": "Berlín",
+     "ini": 4.362,
+     "fin": 4.828
+    },
+    {
+     "t": "1962",
+     "ini": 5.112,
+     "fin": 6.658
+    },
+    {
+     "t": "Peter",
+     "ini": 7.437,
+     "fin": 7.755
+    },
+    {
+     "t": "Fechter",
+     "ini": 7.767,
+     "fin": 8.142
+    },
+    {
+     "t": "albañil",
+     "ini": 8.392,
+     "fin": 8.892
+    },
+    {
+     "t": "vive",
+     "ini": 9.187,
+     "fin": 9.392
+    },
+    {
+     "t": "encerrado",
+     "ini": 9.403,
+     "fin": 9.869
+    },
+    {
+     "t": "detrás",
+     "ini": 9.88,
+     "fin": 10.255
+    },
+    {
+     "t": "de",
+     "ini": 10.267,
+     "fin": 10.346
+    },
+    {
+     "t": "un",
+     "ini": 10.358,
+     "fin": 10.483
+    },
+    {
+     "t": "muro",
+     "ini": 10.494,
+     "fin": 10.846
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "ini": 11.206,
+   "fin": 15.08,
+   "texto": "El 17 de agosto, él y su amigo Helmut corren hacia la libertad.",
+   "orig": [
+    "El",
+    "17",
+    "de",
+    "agosto,",
+    "él",
+    "y",
+    "su",
+    "amigo",
+    "Helmut",
+    "corren",
+    "hacia",
+    "la",
+    "libertad."
+   ],
+   "palabras": [
+    {
+     "t": "El",
+     "ini": 11.256,
+     "fin": 11.41
+    },
+    {
+     "t": "17 de agosto",
+     "ini": 11.421,
+     "fin": 12.451
+    },
+    {
+     "t": "él",
+     "ini": 12.726,
+     "fin": 12.868
+    },
+    {
+     "t": "y",
+     "ini": 12.879,
+     "fin": 12.923
+    },
+    {
+     "t": "su",
+     "ini": 12.934,
+     "fin": 13.055
+    },
+    {
+     "t": "amigo",
+     "ini": 13.065,
+     "fin": 13.361
+    },
+    {
+     "t": "Helmut",
+     "ini": 13.372,
+     "fin": 13.734
+    },
+    {
+     "t": "corren",
+     "ini": 13.745,
+     "fin": 14.074
+    },
+    {
+     "t": "hacia",
+     "ini": 14.085,
+     "fin": 14.293
+    },
+    {
+     "t": "la",
+     "ini": 14.305,
+     "fin": 14.381
+    },
+    {
+     "t": "libertad",
+     "ini": 14.392,
+     "fin": 14.94
+    }
+   ]
+  },
+  {
+   "id": "salto",
+   "ini": 15.33,
+   "fin": 16.748,
+   "texto": "¡Helmut logra saltar!",
+   "orig": [
+    "¡Helmut",
+    "logra",
+    "saltar!"
+   ],
+   "palabras": [
+    {
+     "t": "Helmut",
+     "ini": 15.38,
+     "fin": 15.79
+    },
+    {
+     "t": "logra",
+     "ini": 15.801,
+     "fin": 16.096
+    },
+    {
+     "t": "saltar",
+     "ini": 16.108,
+     "fin": 16.608
+    }
+   ]
+  },
+  {
+   "id": "paso",
+   "ini": 17.048,
+   "fin": 18.527,
+   "texto": "Peter está a un paso...",
+   "orig": [
+    "Peter",
+    "está",
+    "a",
+    "un",
+    "paso..."
+   ],
+   "palabras": [
+    {
+     "t": "Peter",
+     "ini": 17.098,
+     "fin": 17.449
+    },
+    {
+     "t": "está",
+     "ini": 17.462,
+     "fin": 17.736
+    },
+    {
+     "t": "a",
+     "ini": 17.749,
+     "fin": 17.801
+    },
+    {
+     "t": "un",
+     "ini": 17.814,
+     "fin": 17.944
+    },
+    {
+     "t": "paso",
+     "ini": 17.957,
+     "fin": 18.387
+    }
+   ]
+  },
+  {
+   "id": "disparo",
+   "ini": 18.777,
+   "fin": 21.419,
+   "texto": "y los guardias del régimen comunista disparan.",
+   "orig": [
+    "y",
+    "los",
+    "guardias",
+    "del",
+    "régimen",
+    "comunista",
+    "disparan."
+   ],
+   "palabras": [
+    {
+     "t": "y",
+     "ini": 18.827,
+     "fin": 18.947
+    },
+    {
+     "t": "los",
+     "ini": 18.959,
+     "fin": 19.139
+    },
+    {
+     "t": "guardias",
+     "ini": 19.151,
+     "fin": 19.524
+    },
+    {
+     "t": "del",
+     "ini": 19.536,
+     "fin": 19.68
+    },
+    {
+     "t": "régimen",
+     "ini": 19.692,
+     "fin": 20.137
+    },
+    {
+     "t": "comunista",
+     "ini": 20.149,
+     "fin": 20.678
+    },
+    {
+     "t": "disparan",
+     "ini": 20.69,
+     "fin": 21.279
+    }
+   ]
+  },
+  {
+   "id": "cae",
+   "ini": 22.469,
+   "fin": 26.784,
+   "texto": "Cae del lado oriental. Pide ayuda durante casi una hora.",
+   "orig": [
+    "Cae",
+    "del",
+    "lado",
+    "oriental.",
+    "Pide",
+    "ayuda",
+    "durante",
+    "casi",
+    "una",
+    "hora."
+   ],
+   "palabras": [
+    {
+     "t": "Cae",
+     "ini": 22.519,
+     "fin": 22.806
+    },
+    {
+     "t": "del",
+     "ini": 22.819,
+     "fin": 23.006
+    },
+    {
+     "t": "lado",
+     "ini": 23.019,
+     "fin": 23.269
+    },
+    {
+     "t": "oriental",
+     "ini": 23.281,
+     "fin": 23.881
+    },
+    {
+     "t": "Pide",
+     "ini": 24.756,
+     "fin": 24.981
+    },
+    {
+     "t": "ayuda",
+     "ini": 24.994,
+     "fin": 25.319
+    },
+    {
+     "t": "durante",
+     "ini": 25.331,
+     "fin": 25.719
+    },
+    {
+     "t": "casi",
+     "ini": 25.731,
+     "fin": 26.081
+    },
+    {
+     "t": "una",
+     "ini": 26.094,
+     "fin": 26.319
+    },
+    {
+     "t": "hora",
+     "ini": 26.331,
+     "fin": 26.644
+    }
+   ]
+  },
+  {
+   "id": "nadie",
+   "ini": 27.084,
+   "fin": 28.204,
+   "texto": "Nadie cruza.",
+   "orig": [
+    "Nadie",
+    "cruza."
+   ],
+   "palabras": [
+    {
+     "t": "Nadie",
+     "ini": 27.134,
+     "fin": 27.564
+    },
+    {
+     "t": "cruza",
+     "ini": 27.578,
+     "fin": 28.064
+    }
+   ]
+  },
+  {
+   "id": "crimen",
+   "ini": 28.954,
+   "fin": 31.449,
+   "texto": "Su único crimen fue querer ser libre.",
+   "orig": [
+    "Su",
+    "único",
+    "crimen",
+    "fue",
+    "querer",
+    "ser",
+    "libre."
+   ],
+   "palabras": [
+    {
+     "t": "Su",
+     "ini": 29.004,
+     "fin": 29.239
+    },
+    {
+     "t": "único",
+     "ini": 29.252,
+     "fin": 29.642
+    },
+    {
+     "t": "crimen",
+     "ini": 29.655,
+     "fin": 30.059
+    },
+    {
+     "t": "fue",
+     "ini": 30.072,
+     "fin": 30.267
+    },
+    {
+     "t": "querer",
+     "ini": 30.28,
+     "fin": 30.619
+    },
+    {
+     "t": "ser",
+     "ini": 30.632,
+     "fin": 30.905
+    },
+    {
+     "t": "libre",
+     "ini": 30.918,
+     "fin": 31.309
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "ini": 33.149,
+   "fin": 35.815,
+   "texto": "Compártelo, para que nadie olvide su nombre.",
+   "orig": [
+    "Compártelo,",
+    "para",
+    "que",
+    "nadie",
+    "olvide",
+    "su",
+    "nombre."
+   ],
+   "palabras": [
+    {
+     "t": "Compártelo",
+     "ini": 33.199,
+     "fin": 33.871
+    },
+    {
+     "t": "para",
+     "ini": 34.119,
+     "fin": 34.319
+    },
+    {
+     "t": "que",
+     "ini": 34.331,
+     "fin": 34.461
+    },
+    {
+     "t": "nadie",
+     "ini": 34.473,
+     "fin": 34.767
+    },
+    {
+     "t": "olvide",
+     "ini": 34.779,
+     "fin": 35.121
+    },
+    {
+     "t": "su",
+     "ini": 35.133,
+     "fin": 35.263
+    },
+    {
+     "t": "nombre",
+     "ini": 35.274,
+     "fin": 35.675
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "ini": 36.065,
+   "fin": 37.43,
+   "texto": "Porque Peter Fechter...",
+   "orig": [
+    "Porque",
+    "Peter",
+    "Fechter..."
+   ],
+   "palabras": [
+    {
+     "t": "Porque",
+     "ini": 36.115,
+     "fin": 36.44
+    },
+    {
+     "t": "Peter",
+     "ini": 36.453,
+     "fin": 36.803
+    },
+    {
+     "t": "Fechter",
+     "ini": 36.815,
+     "fin": 37.29
+    }
+   ]
+  }
+ ]
+}
