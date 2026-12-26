@@ -55,15 +55,15 @@ Note that for some entities a company license is needed. [Read the terms here](h
 
 ## Short: Peter Fechter
 
-Composición `PeterFechter` (1080×1920, 30 fps, 37,5 s), en `src/fechter/`.
+Composición `PeterFechter` (1080×1920, 30 fps, 45 s), en `src/fechter/`.
 
 ```console
-pip install edge-tts numpy mido          # además: ffmpeg, fluidsynth, fluid-soundfont-gm
-python3 tools/narracion.py               # voz + tiempos por palabra (subtítulos)
-python3 tools/audio.py                   # efectos + música original provisoria
-python3 tools/audio.py --musica libre.mp3 --inicio 42.5   # o con tu copia de la canción
-tools/exportar.sh                        # render + versiones con y sin música en out/
+pip install edge-tts numpy      # además: ffmpeg
+python3 tools/narracion.py      # voz + tiempos por palabra (subtítulos)
+python3 tools/audio.py          # efectos + canción + mezcla
+tools/exportar.sh               # render + versiones con y sin música en out/
 ```
 
-Si cambia la duración de la narración, hay que ajustar `CORTES` en `src/fechter/Video.tsx`,
-`DUR` en `escenas.tsx` y los tiempos de `tools/audio.py`.
+La canción no se versiona porque tiene derechos: poné una copia del estribillo en
+`privado/libre.mp3`. Los cortes están en `Video.tsx`; `mapa.json` ajusta la velocidad de
+cada escena y ubica los efectos de sonido.

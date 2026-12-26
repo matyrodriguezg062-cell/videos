@@ -1,10 +1,11 @@
 import React from 'react';
 import {Alambre, Calle, Cam, Cielo, ESTE, Grad, Guardia, Haz, Muro, Paloma, Polvo, Rayos, Suelo, Torre, Vecinos} from './escenarios';
 import {Cabeza, HELMUT, PETER, Personaje, correr, VECINOS, type Cara, type Look, type Pose} from './rig';
-import {H, O, W, back, drift, inn, k, lin, mix, osc, out, rnd, shake} from './util';
+import {H, O, W, back, inn, k, lin, mix, osc, out, rnd, shake} from './util';
 
-export type P = {t: number};
-export const DUR = 37.55;
+/** t = tiempo interno de la escena (ver mapa.json); r = segundo real del video. */
+export type P = {t: number; r: number};
+export const DUR = 45;
 const FUENTE = 'Baloo';
 
 const Rotulo: React.FC<{x: number; y: number; s: number; children: React.ReactNode; fill?: string; op?: number; rot?: number; esc?: number}> = ({x, y, s, children, fill = '#fff', op = 1, rot = 0, esc = 1}) => (
@@ -463,7 +464,7 @@ export const Nadie: React.FC<P> = ({t}) => (
 );
 
 /* ───────── 9 · Libre: la paloma y el muro que cae ───────── */
-export const Libre: React.FC<P> = ({t}) => {
+export const Libre: React.FC<P> = ({t, r}) => {
 	const p = k(t, 28.95, 31.0, 0, 1, (n) => n * n * 0.6 + n * 0.4);
 	const px = 540 + Math.sin(p * 5) * 170 * (1 - p * 0.4);
 	const py = mix(1560, 520, p);
@@ -499,7 +500,7 @@ export const Libre: React.FC<P> = ({t}) => {
 				})}
 				{t < cae ? <g>
 					<rect x={-300} y={0} width={1700} height={1420} fill="#14303f" opacity={0.3} />
-					<path d={`M540,800 l${-60 * luzGrieta(t)},-90 l${40 * luzGrieta(t)},-80 M540,800 l${90 * luzGrieta(t)},70 l${-20 * luzGrieta(t)},110 M540,800 l${-110 * luzGrieta(t)},60 l${-60 * luzGrieta(t)},100 M540,800 l${80 * luzGrieta(t)},-60 l${90 * luzGrieta(t)},-20`} stroke="#fff3b8" strokeWidth={18} fill="none" strokeLinejoin="round" opacity={luzGrieta(t)} />
+					<path d={`M540,800 l${-60 * luzGrieta(t)},-90 l${40 * luzGrieta(t)},-80 M540,800 l${90 * luzGrieta(t)},70 l${-20 * luzGrieta(t)},110 M540,800 l${-110 * luzGrieta(t)},60 l${-60 * luzGrieta(t)},100 M540,800 l${80 * luzGrieta(t)},-60 l${90 * luzGrieta(t)},-20`} stroke="#fff3b8" strokeWidth={18} fill="none" strokeLinejoin="round" opacity={r > 36.5 ? luzGrieta(t) : 0} />
 				</g> : null}
 				{t < 31.2 ? <g opacity={k(t, 30.5, 31.0, 1, 0)}><rect x={-900} y={1424} width={2900} height={900} fill="#2b4048" opacity={0.6} />
 					{/* mano abierta de Peter */}
@@ -507,11 +508,15 @@ export const Libre: React.FC<P> = ({t}) => {
 						{[-34, -12, 10, 32].map((a, i) => <g key={i} transform={`rotate(${a + osc(t, 0.6, 2, i)} 0 80)`}><path d="M0,82 V126" stroke={O} strokeWidth={27} strokeLinecap="round" /><path d="M0,82 V126" stroke={PETER.piel} strokeWidth={16} strokeLinecap="round" /></g>)}
 						<path d="M26,66 L56,84" stroke={O} strokeWidth={27} strokeLinecap="round" /><circle cy={70} r={34} fill={PETER.piel} stroke={O} strokeWidth={5.5} /><path d="M26,66 L56,84" stroke={PETER.piel} strokeWidth={16} strokeLinecap="round" />
 					</g></g> : null}
-				<g transform={`translate(${px + k(t, 31, 33.1, 0, 60)},${py + k(t, 31, 31.8, 0, 190) + k(t, 31.8, 33.1, 0, -60) + osc(t, 0.6, 14)}) rotate(${-14 + osc(t, 0.5, 5)})`}><circle r={190} fill="#fff6d0" opacity={0.28} /><Paloma t={t} s={mix(0.75, 1.7, p)} /></g>
+				<g transform={`translate(${px + k(t, 31, 33.1, 0, 60)},${py + k(t, 31, 31.8, 0, 190) + k(t, 31.8, 33.1, 0, -60) + osc(t, 0.6, 14)}) rotate(${-14 + osc(t, 0.5, 5)})`}><circle r={190} fill="#fff6d0" opacity={0.28} /><Paloma t={r} s={mix(0.75, 1.7, p)} /></g>
 			</Cam>
 			<rect width={W} height={H} fill="#fff6d8" opacity={k(t, cae, cae + 0.12) * k(t, cae + 0.12, cae + 0.8, 1, 0) * 0.85} />
 			<Polvo t={t} seed="li" n={40} c="#fff" vy={-50} />
 			<Rotulo x={540} y={330} s={210} fill="#ffd23f" esc={k(t, 31.75, 32.05, 0, 1, back)} rot={-3}>1989</Rotulo>
+			{r > 34.1 && r < 36.1 ? <g>
+				<rect width={W} height={H} fill="#fff1c0" opacity={k(r, 34.18, 34.75, 0.8, 0) * (r > 34.18 ? 1 : 0)} />
+				<Rotulo x={540} y={420} s={250} fill="#ffd23f" rot={-4} esc={k(r, 34.18, 34.42, 0, 1, back) * (1 + osc(r, 1.2, 0.025))} op={k(r, 35.6, 35.9, 1, 0)}>¡LIBRE!</Rotulo>
+			</g> : null}
 			<Vineta id="lv" c="#1a0f1c" op={0.7 - luz * 0.45} />
 		</g>
 	);
@@ -552,4 +557,60 @@ export const Memorial: React.FC<P> = ({t}) => {
 		</g>
 	);
 };
-export const vaiven = drift;
+
+/* ───────── 4b · Helmut aterriza y llama a Peter ───────── */
+export const Aterriza: React.FC<P> = ({t}) => {
+	const cae = k(t, 19.2, 19.42, 1, 0, inn);
+	const ag = k(t, 19.4, 19.52) * k(t, 19.62, 19.9, 1, 0);
+	const gira = t > 19.85;
+	const d = t - 19.42;
+	const sube = k(t, 19.5, 20.75);
+	return (
+		<g>
+			<Cam t={t} z={k(t, 19.2, 20.75, 1.3, 1.12)} fx={k(t, 19.2, 20.75, 800, 610)} fy={k(t, 19.2, 20.75, 1130, 1160)} sy={shake(t, 19.42, 20, 0.3)} mano={5}>
+				<Corte t={t}
+					este={<g transform={`translate(400,${1290 - sube * 190 + Math.abs(osc(t, 1.6, 12))})`}><Personaje l={PETER} t={t} giro={0.9} manoAbierta cara={{boca: 'dientes', ceja: 0.6, miraX: 0.8, miraY: -0.8, ojo: 1.15}} pose={{lean: 8, cabeza: -14, brD: [150 + osc(t, 1.6, 14), 14], brI: [150 - osc(t, 1.6, 14), 10], piD: [48 + osc(t, 1.6, 22), -70], piI: [20 - osc(t, 1.6, 22), -50]}} /></g>}
+					oeste={<g><Rayos x={960} y={560} t={t} id="atr" op={0.45} />{[[1010, 1225], [1140, 1255]].map(([x, y], i) => <g key={i} transform={`translate(${x},${y}) scale(-.92,.92)`}><Personaje l={VECINOS[i + 3]} t={t} seed={i + 8} giro={0.7} cara={{boca: 'abierta', ceja: 0.6, miraX: 0.7}} pose={{brD: [120 + osc(t, 1.8, 16, i), 20], brI: [100 + osc(t, 1.6, 16, i), 30]}} /></g>)}</g>}
+					frente={<g>
+						<ellipse cx={790} cy={1452} rx={130 - cae * 60} ry={18} fill="#000" opacity={0.35} />
+						<g transform={`translate(790,${1262 - cae * 150 + ag * 60}) scale(${gira ? -1 : 1},1)`}><Personaje l={HELMUT} t={t} giro={0.85} manoAbierta cara={gira ? {boca: 'abierta', ceja: 0.7, miraX: 0.9, miraY: -0.3, ojo: 1.15} : {boca: 'sonrisa', ceja: 0.2, ojo: 1.1}} pose={gira ? {lean: 8, cabeza: -6, brD: [112 + osc(t, 2.4, 10), 34 + osc(t, 2.4, 38)], brI: [-26, 24], piD: [16, -8], piI: [-14, 0]} : {lean: 8 + ag * 22, brD: [70 + cae * 50, 20], brI: [-60 - cae * 40, 20], piD: [22 + ag * 50, -20 - ag * 84], piI: [-16 + ag * 62, -18 - ag * 84]}} /></g>
+						{d > 0 && d < 0.8 ? [-2, -1, 1, 2].map((i) => <circle key={i} cx={790 + i * (70 + d * 130)} cy={1450 - d * 60} r={26 + d * 56} fill="#f0dcb0" stroke={O} strokeWidth={6} opacity={(1 - d / 0.8) * 0.85} />) : null}
+					</g>} />
+			</Cam>
+			<Polvo t={t} seed="at" c="#fff3c0" />
+			<Rotulo x={700} y={600} s={120} rot={-6} esc={k(t, 19.95, 20.15, 0, 1, back)}>¡PETER!</Rotulo>
+			<Vineta id="atv" op={0.45} />
+		</g>
+	);
+};
+
+/* ───────── 9b · La paloma sobrevuela el muro ───────── */
+export const Vuelo: React.FC<P> = ({t}) => {
+	const l = t - 36;
+	const s = k(t, 36, 38.3, 0, 1, (n) => n * (0.55 + n * 0.45));
+	return (
+		<g>
+			<Cam t={t} z={k(t, 36, 38.2, 1.22, 1.0)} fx={540} fy={960} mano={9} rot={k(t, 36, 38.2, -5, 3)}>
+				<Cielo a="#ea7f3c" b="#ffe2a0" id="vc" t={t * 6} sol={[830, 480, '#fff2c0']} />
+				<Rayos x={830} y={480} t={t} id="vr" op={0.5} n={11} />
+				<g transform={`translate(${-l * 60},${s * 260})`}><Calle y={1330} seed={33} esc={0.7} niebla={0.45} x1={1900} /></g>
+				<g transform={`translate(${-l * 150},${s * 520})`}>
+					<Calle y={1500} seed={35} este esc={1.0} niebla={0.15} x1={2200} />
+					<Torre x={1080} y={1560} s={1.1} t={t} />
+				</g>
+				<g transform={`translate(${-l * 280},${s * 900})`}>
+					<rect x={-900} y={1560} width={3600} height={1600} fill="#5f6d69" />
+					{[330, 640].map((x, i) => <g key={i} transform={`translate(${x},${1500 + i * 30}) scale(1.05)`}><Personaje l={{...PETER, piel: '#cfa588', pielS: '#8d6a58', pelo: '#3b352e', peloL: '#5b5346', peinado: 'casco', top: '#6d7562', topS: '#4b5245', prenda: 'uniforme', pant: '#5a614f', bota: '#1f1d1c'}} t={t} seed={i} giro={0.6} cara={{boca: 'o'}} pose={{cabeza: -26, lean: -4, brD: [i ? 128 : 14, i ? 74 : 16]}} /></g>)}
+					<Muro x0={-900} x1={2700} y={2350} h={620} id="vm" b={100} t={t} c="#8d9794" s="#5d6a6b" />
+				</g>
+				<g transform={`translate(${mix(400, 600, s) + osc(t, 0.5, 30)},${mix(1020, 720, s) + osc(t, 0.8, 22)}) rotate(${-16 + osc(t, 0.6, 6)})`}>
+					<circle r={270} fill="#fff6d0" opacity={0.3} /><Paloma t={t} s={2.5} />
+				</g>
+				{[0, 1, 2, 3].map((i) => { const q = (l * 0.55 + i * 0.27) % 1; return <path key={i} transform={`translate(${320 - q * 260 + i * 30},${1000 + q * 700}) rotate(${q * 260 + i * 60}) scale(1.3)`} d="M0,-34 C22,-16 20,18 0,36 C-20,18 -22,-16 0,-34Z M0,-24 V44" fill="#fff" stroke={O} strokeWidth={5} opacity={1 - q * q} />; })}
+			</Cam>
+			<g stroke="#fff" strokeLinecap="round" opacity={0.4}>{Array.from({length: 9}, (_, i) => { const y = ((l * 1500 + i * 290) % 2500) - 300; return <path key={i} d={`M${60 + rnd(`q${i}`) * 960},${y} l-50,${170 + rnd(i) * 160}`} strokeWidth={5 + rnd(i) * 5} />; })}</g>
+			<Polvo t={t} seed="vu" c="#fff" vy={50} />
+			<Vineta id="vv" op={0.45} />
+		</g>
+	);
+};

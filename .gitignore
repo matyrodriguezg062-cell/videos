@@ -6,3 +6,6 @@ dist
 # Ignore the output video from Git but not videos you import into src/.
 out
 public/audio/mezcla_sin_musica.wav
+# música con derechos: no se sube
+privado
+public/audio/mezcla.wav
