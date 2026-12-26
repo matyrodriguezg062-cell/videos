@@ -52,3 +52,15 @@ Found an issue with Remotion? [File an issue here](https://github.com/remotion-d
 ## License
 
 Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
+
+## Lepanto, Poitiers y Viena (short 9:16)
+
+Composición `Lepanto`: animación 2D vectorial con cortes, subtítulos y efectos ligados a los tiempos por palabra de la narración (`src/lepanto/words.json`).
+
+| Paso | Comando |
+| --- | --- |
+| Voz + tiempos | `python tools/voz.py` (requiere `edge-tts numpy scipy`) |
+| Música + mezcla | `python tools/musica.py <carpeta_sfx>` (requiere `mido`, `fluidsynth`, `fluid-soundfont-gm`) |
+| Render | `npx remotion render Lepanto out/lepanto.mp4 --crf 19` |
+
+Los efectos sueltos no se versionan por licencia; sí la mezcla final (`public/audio/mezcla.m4a`).
