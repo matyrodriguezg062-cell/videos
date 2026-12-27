@@ -80,7 +80,8 @@ const OfficeReveal: React.FC = () => {
 const ShotView: React.FC<{ shot: Shot }> = ({ shot }) => {
   const frame = useCurrentFrame();
   const n = f(shot.dur);
-  const fadeIn = shot.id === "s5" ? interpolate(frame, [0, 10], [0, 1], clamp) : 1;
+  const fadeIn =
+    shot.id === "s5" ? interpolate(frame, [0, 10], [0, 1], clamp) : 1;
   if (shot.kind === "still") return <OfficeReveal />;
   return (
     <AbsoluteFill style={{ opacity: fadeIn }}>
@@ -107,22 +108,19 @@ const Subtitle: React.FC<{ line: Line }> = ({ line }) => {
         position: "absolute",
         left: 90,
         right: 90,
-        bottom: 400,
+        bottom: 330,
         textAlign: "center",
         fontFamily: FONT,
         fontWeight: 700,
         fontSize: 58,
         lineHeight: 1.2,
-        color: "#fff",
+        color: line.who === "PADRE" ? "#ffb14a" : "#fff",
         opacity,
         textWrap: "balance",
         WebkitTextStroke: "10px #000",
         paintOrder: "stroke fill",
       }}
     >
-      <span style={{ color: line.who === "PADRE" ? "#ffb14a" : "#6fe06a" }}>
-        {line.who}:{" "}
-      </span>
       {line.text}
     </div>
   );
@@ -169,7 +167,9 @@ const Placa: React.FC = () => {
         >
           Hay trabajos que se explican abriendo la puerta.
         </div>
-        <div style={{ ...a(22), color: "#ffb14a", fontWeight: 600, fontSize: 60 }}>
+        <div
+          style={{ ...a(22), color: "#ffb14a", fontWeight: 600, fontSize: 60 }}
+        >
           @matyux._
         </div>
         <div style={a(36)}>
@@ -205,12 +205,12 @@ const Crt: React.FC = () => (
   </AbsoluteFill>
 );
 
-const Sfx: React.FC<{ file: string; at: number; dur: number; volume: number }> = ({
-  file,
-  at,
-  dur,
-  volume,
-}) => (
+const Sfx: React.FC<{
+  file: string;
+  at: number;
+  dur: number;
+  volume: number;
+}> = ({ file, at, dur, volume }) => (
   <Sequence from={f(at)} durationInFrames={f(dur)} layout="none">
     <Audio src={asset(`${file}.wav`)} volume={volume} />
   </Sequence>
@@ -218,7 +218,9 @@ const Sfx: React.FC<{ file: string; at: number; dur: number; volume: number }> =
 
 const musicVolume = (frame: number) => {
   const t = frame / FPS;
-  const talking = LINES.some((l) => t > l.from - 0.15 && t < l.from + l.dur + 0.1);
+  const talking = LINES.some(
+    (l) => t > l.from - 0.15 && t < l.from + l.dur + 0.1,
+  );
   const base = talking ? 0.16 : 0.34;
   return (
     base * interpolate(t, [0, 0.6, TOTAL - 1.4, TOTAL], [0, 1, 1, 0], clamp)
@@ -228,7 +230,12 @@ const musicVolume = (frame: number) => {
 export const Matyux: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: "#000" }}>
     {SHOTS.map((s) => (
-      <Sequence key={s.id} name={s.id} from={f(s.from)} durationInFrames={f(s.dur)}>
+      <Sequence
+        key={s.id}
+        name={s.id}
+        from={f(s.from)}
+        durationInFrames={f(s.dur)}
+      >
         <ShotView shot={s} />
       </Sequence>
     ))}
