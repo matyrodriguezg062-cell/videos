@@ -39,29 +39,40 @@ const OfficeReveal: React.FC = () => {
     ...clamp,
     easing: Easing.out(Easing.quad),
   });
-  const light = interpolate(frame, [6, 34], [0.25, 1], clamp);
+  const light = interpolate(frame, [6, 34], [0.55, 1], clamp);
   return (
-    <AbsoluteFill style={{ backgroundColor: "#0d0a08", perspective: 1900 }}>
-      <Img
-        src={asset("s4a.jpg")}
-        style={{
-          ...cover,
-          transform: `scale(${zoom})`,
-          transformOrigin: "50% 42%",
-          filter: `brightness(${light})`,
-        }}
-      />
-      <Img
-        src={asset("puerta.jpg")}
-        style={{
-          position: "absolute",
-          inset: 0,
-          ...cover,
-          transformOrigin: "0% 50%",
-          transform: `rotateY(${open}deg)`,
-          backfaceVisibility: "hidden",
-        }}
-      />
+    <AbsoluteFill style={{ backgroundColor: "#0d0a08" }}>
+      <AbsoluteFill
+        style={{ transform: `scale(${zoom})`, transformOrigin: "50% 42%" }}
+      >
+        <Img
+          src={asset("s4a.jpg")}
+          style={{ ...cover, filter: `brightness(${light})` }}
+        />
+        {/* Hueco de la puerta dentro del fotograma */}
+        <div
+          style={{
+            position: "absolute",
+            left: "8%",
+            top: "6.6%",
+            width: "83%",
+            height: "87%",
+            perspective: 2200,
+          }}
+        >
+          <Img
+            src={asset("puerta.jpg")}
+            style={{
+              ...cover,
+              objectFit: "fill",
+              transformOrigin: "0% 50%",
+              transform: `rotateY(${open}deg)`,
+              backfaceVisibility: "hidden",
+              opacity: interpolate(open, [-90, -80], [0, 1], clamp),
+            }}
+          />
+        </div>
+      </AbsoluteFill>
     </AbsoluteFill>
   );
 };
