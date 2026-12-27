@@ -1,0 +1,218 @@
+{
+ "fps": 30,
+ "frames": 1280,
+ "shots": [
+  {
+   "id": "s01",
+   "img": "A",
+   "start": 0,
+   "frames": 48,
+   "lines": []
+  },
+  {
+   "id": "s02",
+   "img": "C",
+   "start": 48,
+   "frames": 48,
+   "lines": [
+    {
+     "id": "01_mozo",
+     "at": 0.25,
+     "dur": 0.92,
+     "text": "¿Espera a alguien?"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "img": "B",
+   "start": 96,
+   "frames": 124,
+   "lines": [
+    {
+     "id": "02_vos_a",
+     "at": 0.4,
+     "dur": 0.348,
+     "text": "Sí."
+    },
+    {
+     "id": "02_vos_b",
+     "at": 1.048,
+     "dur": 0.764,
+     "text": "Viene tarde."
+    },
+    {
+     "id": "02_vos_c",
+     "at": 2.262,
+     "dur": 1.346,
+     "text": "Siempre llegaba tarde."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "img": "A2",
+   "start": 220,
+   "frames": 42,
+   "lines": []
+  },
+  {
+   "id": "s05",
+   "img": "F",
+   "start": 262,
+   "frames": 72,
+   "lines": []
+  },
+  {
+   "id": "s06",
+   "img": "D",
+   "start": 334,
+   "frames": 92,
+   "lines": [
+    {
+     "id": "03_jov",
+     "at": 1.55,
+     "dur": 1.071,
+     "text": "Yo con un agua estoy."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "img": "B",
+   "start": 426,
+   "frames": 54,
+   "lines": [
+    {
+     "id": "04_vos",
+     "at": 0.25,
+     "dur": 1.126,
+     "text": "Pedí lo que quieras."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "img": "E",
+   "start": 480,
+   "frames": 54,
+   "lines": [
+    {
+     "id": "05_jov",
+     "at": 0.35,
+     "dur": 1.029,
+     "text": "¿Nos hicimos ricos?"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "img": "L",
+   "start": 534,
+   "frames": 108,
+   "lines": [
+    {
+     "id": "06_vos_a",
+     "at": 0.55,
+     "dur": 0.284,
+     "text": "No."
+    },
+    {
+     "id": "06_vos_b",
+     "at": 1.384,
+     "dur": 1.6,
+     "text": "Dejamos de pedir permiso."
+    }
+   ]
+  },
+  {
+   "id": "s09b",
+   "img": "E",
+   "start": 642,
+   "frames": 30,
+   "lines": []
+  },
+  {
+   "id": "s10",
+   "img": "G",
+   "start": 672,
+   "frames": 48,
+   "lines": []
+  },
+  {
+   "id": "s11",
+   "img": "H",
+   "start": 720,
+   "frames": 52,
+   "lines": []
+  },
+  {
+   "id": "s12",
+   "img": "I",
+   "start": 772,
+   "frames": 50,
+   "lines": [
+    {
+     "id": "07_jov",
+     "at": 0.3,
+     "dur": 1.04,
+     "text": "¿Y esto quién lo armó?"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "img": "L",
+   "start": 822,
+   "frames": 92,
+   "lines": [
+    {
+     "id": "08_vos_a",
+     "at": 0.5,
+     "dur": 0.439,
+     "text": "Vos."
+    },
+    {
+     "id": "08_vos_b",
+     "at": 1.389,
+     "dur": 1.086,
+     "text": "Mañana empezás."
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "img": "I",
+   "start": 914,
+   "frames": 48,
+   "lines": []
+  },
+  {
+   "id": "s15",
+   "img": "J",
+   "start": 962,
+   "frames": 186,
+   "lines": [
+    {
+     "id": "09_off_a",
+     "at": 0.6,
+     "dur": 3.335,
+     "text": "Si vos también estás por empezar, arrancá con una web que venda."
+    },
+    {
+     "id": "09_off_b",
+     "at": 4.335,
+     "dur": 1.349,
+     "text": "Escribime: demo."
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "img": "P",
+   "start": 1148,
+   "frames": 132,
+   "lines": []
+  }
+ ]
+}
