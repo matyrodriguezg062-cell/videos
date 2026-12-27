@@ -1,6 +1,6 @@
 # 20 guiones para el personaje
 
-Cada guion: 4 escenas, 20 a 30 segundos, vertical 9:16. **VOS** es tu personaje.
+Cada guion: 4 escenas + cierre, 25 a 35 segundos, vertical 9:16. **VOS** es tu personaje.
 La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 
 ## Reglas de la serie
@@ -8,7 +8,7 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 1. La primera línea ya es el conflicto. Sin saludo ni presentación.
 2. La agencia aparece solo en los últimos 5 segundos, como parte de la historia.
 3. Una sola idea por video. Una frase por plano.
-4. La placa final es siempre igual: logo + una frase + un solo pedido.
+4. El cierre se dice mientras se ve la placa (4 a 6 segundos). Un solo pedido por video.
 5. Son historias de ficción. No pongas resultados, montos o clientes como reales si no lo son.
 
 ---
@@ -22,7 +22,9 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. VOS: Pedí lo que quieras. JOVEN: ¿Nos hicimos ricos? VOS: No. Dejamos de pedir permiso.
 4. *Le pasás una tarjeta. Primer plano: matyux.* JOVEN: ¿Y esto quién lo armó? VOS: Vos. Mañana empezás.
 
-**Placa:** Empezá antes de sentirte listo. @matyux._ Escribime DEMO por DM.
+**Cierre (VOS, voz en off):** Si vos también estás por empezar, arrancá con una web que venda. Escribime DEMO.  
+**Placa:** Empezá antes de sentirte listo.  
+@matyux._ | Botón: "Escribime DEMO por DM"  
 **Caption:** ¿Qué le pedirías a tu versión de hace 3 años?
 
 ### 2. Las llaves
@@ -32,7 +34,9 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. *Le das unas llaves.* PADRE: ¿Qué abre esto? VOS: Vení.
 4. *Abre una oficina chica: dos escritorios y un cartel de matyux.* PADRE: Falta una silla. VOS: Esa es la tuya.
 
-**Placa:** Hay trabajos que se explican abriendo la puerta. @matyux._ Escribime DEMO por DM.
+**Cierre (VOS, voz en off):** Yo hago webs e inteligencia artificial para negocios. Si querés ver cómo funciona, escribime DEMO.  
+**Placa:** Hay trabajos que se explican abriendo la puerta.  
+@matyux._ | Botón: "Escribime DEMO por DM"  
 **Caption:** ¿En tu casa entienden de qué trabajás?
 
 ### 3. Domingo, 23:47
@@ -42,7 +46,9 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. *Mirás el espejo.* VOS: Con uno que me viene cancelando hace años.
 4. *Abrís la notebook. En pantalla, el primer boceto del logo de matyux.* VOS: Bueno. ¿Por dónde empezamos?
 
-**Placa:** Todo esto empezó un domingo a la noche. @matyux._ Escribime DEMO por DM.
+**Cierre (VOS, voz en off):** Si tu negocio también viene esperando, esta semana le damos una web. Escribime DEMO.  
+**Placa:** Todo esto empezó un domingo a la noche.  
+@matyux._ | Botón: "Escribime DEMO por DM"  
 **Caption:** ¿Hace cuánto te venís cancelando?
 
 ### 4. El traje prestado
@@ -52,7 +58,9 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. *Silencio. Se te cae la manga sobre la mano.* VOS: Hoy, uno. Pero leí las últimas doscientas reseñas de ustedes. ¿Ustedes las leyeron?
 4. *Se miran entre ellos. Girás la notebook: propuesta con logo de matyux.* EJECUTIVA: Sentate.
 
-**Placa:** Llegamos con la tarea hecha. @matyux._ Escribime DEMO por DM.
+**Cierre (VOS, voz en off):** Antes de venderte nada, miro tu negocio. Escribime DEMO y te muestro qué haría.  
+**Placa:** Llegamos con la tarea hecha.  
+@matyux._ | Botón: "Escribime DEMO por DM"  
 **Caption:** ¿Qué hiciste por primera vez sin sentirte a la altura?
 
 ### 5. El último colectivo
@@ -62,7 +70,9 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. *Lo mirás por el espejo.* VOS: ¿Y qué pasó? CHOFER: Esperé a tener tiempo.
 4. *Bajás. En la parada hay un afiche luminoso de matyux.* VOS (off): Esa noche no dormí.
 
-**Placa:** El tiempo no aparece. Se hace. @matyux._ Escribime DEMO por DM.
+**Cierre (VOS, voz en off):** Si no tenés tiempo para contestar mensajes, que conteste la IA. Escribime DEMO.  
+**Placa:** El tiempo no aparece. Se hace.  
+@matyux._ | Botón: "Escribime DEMO por DM"  
 **Caption:** Mandáselo al que dice "cuando tenga tiempo".
 
 ### 6. Subasta
@@ -72,7 +82,9 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. REMATADOR: A la una, a las dos... *Levantás la mano desde el fondo.* VOS: Los compro yo.
 4. REMATADOR: ¿Con qué los paga? *Ponés la notebook en el estrado: matyux.* VOS: Con los próximos cinco años.
 
-**Placa:** Apostá por lo tuyo. @matyux._ Escribime DEMO por DM.
+**Cierre (VOS, voz en off):** Si apostaste por tu negocio, hacé que venda también cuando no estás. Escribime DEMO.  
+**Placa:** Apostá por lo tuyo.  
+@matyux._ | Botón: "Escribime DEMO por DM"  
 **Caption:** ¿Vendés tu tiempo o lo invertís? Las dos valen, pero elegí vos.
 
 ---
@@ -86,7 +98,9 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. *Vibra un celular en el mostrador: 14 mensajes sin leer, "¿Precio?".* VOS: Señora, no es un fantasma. Son clientes.
 4. *Se prende la luz. El celular empieza a contestar solo.* DUEÑA: ¿Y ahora quién contesta? VOS: Lo que instalamos recién.
 
-**Placa:** Que tu negocio conteste aunque esté cerrado. @matyux._ Escribime DEMO por DM.
+**Cierre (VOS, voz en off):** Si a tu negocio también le escriben de noche, no es un fantasma. Escribime DEMO.  
+**Placa:** Que tu negocio conteste aunque esté cerrado.  
+@matyux._ | Botón: "Escribime DEMO por DM"  
 **Caption:** ¿Cuántos mensajes te entran fuera de horario?
 
 ### 8. El velorio del posteo
@@ -96,7 +110,9 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. *Te acercás.* VOS: ¿Qué vendía? DUEÑO: Colchones.
 4. VOS: ¿Y dónde estaban los colchones? *Silencio. Dejás una tarjeta de matyux sobre el cajón.*
 
-**Placa:** Publicar no es vender. @matyux._ Escribime DEMO por DM.
+**Cierre (VOS, voz en off):** Que tu próximo posteo lleve a una web que venda. Escribime DEMO y te la muestro.  
+**Placa:** Publicar no es vender.  
+@matyux._ | Botón: "Escribime DEMO por DM"  
 **Caption:** Un minuto de silencio por tu último flyer 🕯️
 
 ### 9. El doctor de anuncios
@@ -106,7 +122,9 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. *Todos se congelan.* VOS: ¿Cuántas veces? DUEÑO: ...Todas.
 4. *Te ponés los guantes. En el guardapolvo dice matyux.* VOS: Llegó a tiempo. Traigan los datos.
 
-**Placa:** Antes de poner más plata, mirá a dónde se va. @matyux._ Escribime DEMO por DM.
+**Cierre (VOS, voz en off):** Si pagás anuncios y nadie contesta los mensajes, la plata se va ahí. Escribime DEMO.  
+**Placa:** Antes de poner más plata, mirá a dónde se va.  
+@matyux._ | Botón: "Escribime DEMO por DM"  
 **Caption:** Confesá: ¿cuántas veces tocaste el botón azul?
 
 ### 10. El cliente que dice "yo te aviso"
@@ -116,7 +134,9 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. VOS: ¿Le volviste a escribir? VENDEDOR: No quería molestar.
 4. *Le mostrás un seguimiento automático en la notebook de matyux. Suena la puerta.* CLIENTE: Hola, me llegó tu mensaje.
 
-**Placa:** El seguimiento no molesta. El olvido, sí. @matyux._ Escribime DEMO por DM.
+**Cierre (VOS, voz en off):** La IA le vuelve a escribir a tu cliente cuando vos te olvidás. Escribime DEMO.  
+**Placa:** El seguimiento no molesta. El olvido, sí.  
+@matyux._ | Botón: "Escribime DEMO por DM"  
 **Caption:** Etiquetá al que sigue esperando el "yo te aviso".
 
 ### 11. Interrogatorio por el precio
@@ -126,7 +146,9 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. DUEÑO: ¿Cuatro minutos? DETECTIVE: Tenía familia, señor. Necesitaba una freidora.
 4. *Se abre la puerta. Entrás con un maletín de matyux.* VOS: Soy su abogado. Y a partir de hoy, el precio se publica.
 
-**Placa:** Menos vueltas. Más ventas. @matyux._ Escribime DEMO por DM.
+**Cierre (VOS, voz en off):** Una web con precios claros contesta por vos antes de que se vayan a otro lado. Escribime DEMO.  
+**Placa:** Menos vueltas. Más ventas.  
+@matyux._ | Botón: "Escribime DEMO por DM"  
 **Caption:** ¿Precio visible o por privado? Los leo 👇
 
 ### 12. El equipo de uno
@@ -136,7 +158,9 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. VOS: ¿Y quién descansa? DUEÑA: Ese puesto está vacante.
 4. *Dejás la notebook de matyux. Se va una peluca, después otra. Ella se sienta.* DUEÑA: Creo que lo conseguí.
 
-**Placa:** No necesitás diez manos. Necesitás un sistema. @matyux._ Escribime DEMO por DM.
+**Cierre (VOS, voz en off):** ¿Qué peluca te sacarías primero? Escribime DEMO y vemos si la puede usar la IA.  
+**Placa:** No necesitás diez manos. Necesitás un sistema.  
+@matyux._ | Botón: "Escribime DEMO por DM"  
 **Caption:** ¿Cuántos puestos ocupás en tu negocio?
 
 ### 13. La competencia de enfrente
@@ -146,7 +170,9 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. VOS: Dice que vio cómo amasan a las cinco de la mañana. PANADERO: ¡Yo amaso a las cuatro! VOS: ¿Y quién se enteró?
 4. *4 AM. El panadero amasa y vos filmás con una remera de matyux. Afuera se prende una luz.*
 
-**Placa:** Lo bueno que nadie ve, nadie lo compra. @matyux._ Escribime DEMO por DM.
+**Cierre (VOS, voz en off):** Si lo tuyo es bueno, que se vea. Te muestro cómo quedaría tu web. Escribime DEMO.  
+**Placa:** Lo bueno que nadie ve, nadie lo compra.  
+@matyux._ | Botón: "Escribime DEMO por DM"  
 **Caption:** ¿Qué parte de tu trabajo no estás mostrando?
 
 ---
@@ -160,7 +186,9 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. *Suena su celular. Suspira.* SUEGRO: Perdón, otro que me pregunta el horario de la ferretería. Cuarenta por día.
 4. *Corte. Los dos en el mismo sillón, mirando tu notebook de matyux.* SUEGRO: ¿Y para cuándo el casamiento?
 
-**Placa:** Convencimos a mi suegro. Tu negocio es más fácil. @matyux._ Escribime DEMO por DM.
+**Cierre (VOS, voz en off):** Si te preguntan el horario cuarenta veces por día, eso lo contesta la IA. Escribime DEMO.  
+**Placa:** Convencimos a mi suegro. Tu negocio es más fácil.  
+@matyux._ | Botón: "Escribime DEMO por DM"  
 **Caption:** ¿Qué cree tu suegro que hacés?
 
 ### 15. El sobrino
@@ -170,7 +198,9 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. VOS: ¿Cuál es la estrategia? SOBRINO: Dinosaurios. VOS: ¿Y vendió? SOBRINO: Más que mi tío.
 4. *Pausa. Le extendés una tarjeta de matyux al nene.* VOS: ¿Buscás trabajo?
 
-**Placa:** Tu sobrino pone las ideas. La IA, el horario completo. @matyux._ Escribime DEMO por DM.
+**Cierre (VOS, voz en off):** Dejá los dinosaurios. De contestar los mensajes se encarga la IA. Escribime DEMO.  
+**Placa:** Tu sobrino pone las ideas. La IA, el horario completo.  
+@matyux._ | Botón: "Escribime DEMO por DM"  
 **Caption:** Mandáselo al sobrino que maneja las redes.
 
 ### 16. El asado del grupo
@@ -180,7 +210,9 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. *Silencio. Solo se oye la parrilla.* AMIGO 1: ...¿Haciendo eso?
 4. *Seguís comiendo. Se te ve la remera de matyux. Los tres, a la vez:* ¿Y no necesitás a alguien?
 
-**Placa:** Se rieron hasta el postre. @matyux._ Escribime DEMO por DM.
+**Cierre (VOS, voz en off):** Para opinar ya están tus amigos. Para vender, escribime DEMO.  
+**Placa:** Se rieron hasta el postre.  
+@matyux._ | Botón: "Escribime DEMO por DM"  
 **Caption:** ¿Cuál de los tres amigos es el tuyo?
 
 ### 17. Ruptura con la excusa
@@ -190,7 +222,9 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. FIGURA: ¿Hay otra? VOS: Hay un horario. A las seis de la mañana.
 4. *Te vas. La figura queda con un cartel: "La excusa". Afuera, tu oficina con el cartel de matyux.* FIGURA: Va a volver. Siempre vuelve.
 
-**Placa:** Hoy también es buen día para empezar. @matyux._ Escribime DEMO por DM.
+**Cierre (VOS, voz en off):** Si tu excusa era no saber por dónde empezar, empezá por acá. Escribime DEMO.  
+**Placa:** Hoy también es buen día para empezar.  
+@matyux._ | Botón: "Escribime DEMO por DM"  
 **Caption:** ¿Con qué excusa cortarías hoy?
 
 ---
@@ -204,7 +238,9 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. VOS: ¿Tiene fotos de cuando abrió? DON RAÚL: Tengo una caja.
 4. *Le devolvés el sobre.* VOS: Guárdelo. Necesito la caja.
 
-**Placa:** Quedan 7 días. @matyux._ Seguime: mañana, parte 2.
+**Cierre (VOS, voz en off):** ¿Llegamos al viernes? Seguime y mañana te muestro qué había en la caja.  
+**Placa:** Quedan 7 días.  
+@matyux._ | Botón: "Seguime: mañana, parte 2"  
 **Caption:** ¿Qué harías con esa caja? El mejor comentario puede cambiar la parte 2.
 
 ### 19. Parte 2: La caja
@@ -214,7 +250,9 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. *Arrancan la lona. Aparecen las letras pintadas a mano.* VOS: Repita lo que me dijo. Pero mirando para acá.
 4. *Levantás el celular y grabás. Don Raúl respira.* DON RAÚL: Hola. Este cartel lo pintó Marta.
 
-**Placa:** Mañana es viernes. @matyux._ Seguime: mañana, el final.
+**Cierre (VOS, voz en off):** Mañana es viernes, y don Raúl todavía tiene la persiana en la mano. Seguime para ver el final.  
+**Placa:** Mañana es viernes.  
+@matyux._ | Botón: "Seguime: mañana, el final"  
 **Caption:** ¿Qué historia está tapada en tu negocio?
 
 ### 20. Parte 3: Viernes
@@ -224,7 +262,9 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. *Detrás hay otra persona. Y otra.* DON RAÚL: No sé si me alcanza el stock. VOS: Ese problema es más lindo.
 4. *La persiana sube. Pega un papel en la vidriera: "Abierto también el lunes". Te vas y se ve matyux en tu espalda.*
 
-**Placa:** Tu negocio ya tiene una historia. Hacé que la encuentren. @matyux._ Escribime DEMO por DM.
+**Cierre (VOS, voz en off):** Contame la historia de tu negocio y te muestro cómo la pondría en una web. Escribime DEMO.  
+**Placa:** Tu negocio ya tiene una historia. Hacé que la encuentren.  
+@matyux._ | Botón: "Escribime DEMO por DM"  
 **Caption:** ¿Qué historia tiene tu negocio que casi nadie conoce?
 
 ---
