@@ -46,7 +46,7 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 3. *Mirás el espejo.* VOS: Con uno que me viene cancelando hace años.
 4. *Abrís la notebook. En pantalla, el primer boceto del logo de matyux.* VOS: Bueno. ¿Por dónde empezamos?
 
-**Cierre (VOS, voz en off):** Si tu negocio también viene esperando, esta semana le damos una web. Escribime DEMO.  
+**Cierre (VOS, voz en off):** Si tu negocio también viene esperando, dejá de cancelarlo. Escribime DEMO y te muestro cómo sería tu web.  
 **Placa:** Todo esto empezó un domingo a la noche.  
 @matyux._ | Botón: "Escribime DEMO por DM"  
 **Caption:** ¿Hace cuánto te venís cancelando?
@@ -182,7 +182,7 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 ### 14. Mi suegro me entrevistó
 **Texto en pantalla:** Mi suegro me preguntó qué intenciones tengo
 1. *Living.* SUEGRO: ¿A qué te dedicás? VOS: Tengo una agencia. SUEGRO: ¿De viajes?
-2. VOS: De marketing. SUEGRO: Ah. No trabajás.
+2. VOS: De webs e inteligencia artificial. SUEGRO: Ah. No trabajás.
 3. *Suena su celular. Suspira.* SUEGRO: Perdón, otro que me pregunta el horario de la ferretería. Cuarenta por día.
 4. *Corte. Los dos en el mismo sillón, mirando tu notebook de matyux.* SUEGRO: ¿Y para cuándo el casamiento?
 
@@ -241,7 +241,7 @@ La agencia es matyux (@matyux._): webs e IA que venden y atienden 24/7.
 **Cierre (VOS, voz en off):** ¿Llegamos al viernes? Seguime y mañana te muestro qué había en la caja.  
 **Placa:** Quedan 7 días.  
 @matyux._ | Botón: "Seguime: mañana, parte 2"  
-**Caption:** ¿Qué harías con esa caja? El mejor comentario puede cambiar la parte 2.
+**Caption:** ¿Qué harías con esa caja?
 
 ### 19. Parte 2: La caja
 **Texto en pantalla:** Había 40 años adentro de esa caja
