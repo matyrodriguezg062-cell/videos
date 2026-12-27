@@ -9,3 +9,5 @@
 7. `npx remotion render Cena out/la-cena.mp4`
 
 `img/` contiene los fotogramas base de cada toma.
+
+En este entorno: `--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`

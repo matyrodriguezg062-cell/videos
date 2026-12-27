@@ -72,7 +72,7 @@ const ShotView: React.FC<{ shot: Shot }> = ({ shot }) => {
   const [s, x, y] = c.from.map((a, i) => a + (c.to[i] - a) * p);
   const style: React.CSSProperties = { width: "100%", height: "100%", objectFit: "cover" };
   return (
-    <AbsoluteFill style={{ backgroundColor: "black", overflow: "hidden" }}>
+    <AbsoluteFill style={{ backgroundColor: "black", overflow: "hidden", filter: "brightness(1.16)" }}>
       <AbsoluteFill style={{ transform: `translate(${x}%, ${y}%) scale(${s}) scaleX(${c.flip ? -1 : 1})` }}>
         {c.still ? (
           <Img src={staticFile(`shots/${c.still}.jpg`)} style={style} />
@@ -109,13 +109,13 @@ const Subtitles: React.FC = () => {
         <div
           style={{
             position: "absolute",
-            left: 90,
-            right: 90,
-            top: 1370,
+            left: 50,
+            right: 50,
+            top: s.id === "s12" ? 1165 : 1370, // keep the card visible
             textAlign: "center",
             fontFamily: FONT,
             fontWeight: 600,
-            fontSize: 74,
+            fontSize: 72,
             lineHeight: 1.08,
             color,
             WebkitTextStroke: "10px #0b0605",

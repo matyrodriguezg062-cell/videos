@@ -29,16 +29,18 @@ def walk():
     a=np.clip((d-26)/34,0,1)*reg; b=(a>.5).astype(np.uint8); b=cv2.morphologyEx(b,cv2.MORPH_CLOSE,np.ones((13,13),np.uint8))
     body=np.zeros_like(reg); cv2.rectangle(body,(310,770),(590,1540),1,-1); c,_=cv2.findContours((b*body).astype(np.uint8),cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)
     f=np.zeros_like(reg); cv2.drawContours(f,c,-1,1,-1); a=np.maximum(a,cv2.GaussianBlur(cv2.erode(f,np.ones((3,3))),(0,0),1))
+    sh=a.copy(); sh[:1330]=0; sh=cv2.morphologyEx(sh,cv2.MORPH_CLOSE,np.ones((61,5),np.uint8),borderType=cv2.BORDER_REPLICATE); a=np.maximum(a,sh)
     cx=462.0; n=TL['s15']['frames']//2+TL['s16']['frames']//2
     F=np.float32([[-1,0,2*cx],[0,1,0]]); J2,a2=cv2.warpAffine(J,F,(W,h)),cv2.warpAffine(a,F,(W,h))
+    on=lambda I,al:np.clip(P*(1-al[...,None])+I*al[...,None],0,255).astype(np.uint8)
+    A3=lambda al:np.repeat((al*255).astype(np.uint8)[...,None],3,2)
+    pose={0:(J,a),4:(J2,a2)}
+    for q in(1,2,3): pose[q]=(mid(on(J,a),on(J2,a2),q/4).astype(np.float32),mid(A3(a),A3(a2),q/4)[...,0]/255.)
     vx,vy=526.,742.
     for i in range(n):
-        ph=(i%16)/16; z=1.0*math.exp(.055*i/15); bg=cv2.warpAffine(P,np.float32([[z,0,vx*(1-z)],[0,z,vy*(1-z)]]),(W,h),flags=cv2.INTER_LINEAR)
-        bob=-7*abs(math.sin(ph*2*math.pi)); k=1-.10*min(1,i/(n*.8)) # drifts slightly away from camera
-        S=np.float32([[k,0,cx*(1-k)+3*math.sin(ph*2*math.pi)],[0,k,1000*(1-k)+bob]])
-        def comp(I,al): aa=cv2.warpAffine(al,S,(W,h))[...,None]; return np.clip(bg*(1-aa)+cv2.warpAffine(I,S,(W,h))*aa,0,255).astype(np.uint8)
-        # 16-frame cycle: contact, pass, opposite contact, pass
-        u=.5-.5*math.cos(ph*2*math.pi); u=round(u*4)/4
-        x=comp(J,a) if u<.05 else comp(J2,a2) if u>.95 else mid(comp(J,a),comp(J2,a2),u)
-        w(i,x)
+        ph=(i%16)/16; z=math.exp(.055*i/15); bg=cv2.warpAffine(P,np.float32([[z,0,vx*(1-z)],[0,z,vy*(1-z)]]),(W,h))
+        I,al=pose[round((.5-.5*math.cos(ph*2*math.pi))*4)]
+        S=np.float32([[1,0,3*math.sin(ph*2*math.pi)],[0,1,7*(1-abs(math.sin(ph*2*math.pi)))]])
+        aa=cv2.warpAffine(al.astype(np.float32),S,(W,h))[...,None]
+        w(i,np.clip(bg*(1-aa)+cv2.warpAffine(I,S,(W,h))*aa,0,255).astype(np.uint8))
 for s in sys.argv[1:]: globals()[s]()
