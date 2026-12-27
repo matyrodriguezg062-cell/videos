@@ -53,10 +53,10 @@ const OfficeReveal: React.FC = () => {
         <div
           style={{
             position: "absolute",
-            left: "8%",
-            top: "6.6%",
-            width: "83%",
-            height: "87%",
+            left: "11.4%",
+            top: "6.8%",
+            width: "76.2%",
+            height: "91.8%",
             perspective: 2200,
           }}
         >
