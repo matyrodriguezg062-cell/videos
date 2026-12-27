@@ -1,0 +1,120 @@
+{
+  "total": 790,
+  "screen": {
+    "x": 177,
+    "y": 712,
+    "w": 584,
+    "h": 359,
+    "imgW": 941,
+    "imgH": 1672
+  },
+  "shots": [
+    {
+      "name": "wide",
+      "from": 0,
+      "dur": 50
+    },
+    {
+      "name": "phone",
+      "from": 50,
+      "dur": 31
+    },
+    {
+      "name": "friend",
+      "from": 81,
+      "dur": 43
+    },
+    {
+      "name": "call",
+      "from": 124,
+      "dur": 79
+    },
+    {
+      "name": "friend2",
+      "from": 203,
+      "dur": 56
+    },
+    {
+      "name": "mirror",
+      "from": 259,
+      "dur": 119
+    },
+    {
+      "name": "pov",
+      "from": 378,
+      "dur": 82
+    },
+    {
+      "name": "laptop",
+      "from": 460,
+      "dur": 85
+    },
+    {
+      "name": "dawn",
+      "from": 545,
+      "dur": 130
+    },
+    {
+      "name": "placa",
+      "from": 675,
+      "dur": 115
+    }
+  ],
+  "subs": [
+    {
+      "text": "Bajá, estamos todos.",
+      "from": 84,
+      "to": 124
+    },
+    {
+      "text": "No puedo,",
+      "from": 131,
+      "to": 156
+    },
+    {
+      "text": "tengo una reunión.",
+      "from": 156,
+      "to": 198
+    },
+    {
+      "text": "¿Un domingo a la noche?",
+      "from": 205,
+      "to": 235
+    },
+    {
+      "text": "¿Con quién?",
+      "from": 237,
+      "to": 256
+    },
+    {
+      "text": "Con uno",
+      "from": 283,
+      "to": 294
+    },
+    {
+      "text": "que me viene cancelando\nhace años.",
+      "from": 294,
+      "to": 371
+    },
+    {
+      "text": "Bueno.",
+      "from": 470,
+      "to": 491
+    },
+    {
+      "text": "¿Por dónde empezamos?",
+      "from": 491,
+      "to": 529
+    },
+    {
+      "text": "Si tu negocio\ntambién viene esperando,",
+      "from": 553,
+      "to": 616
+    },
+    {
+      "text": "esta semana\nle damos una web.",
+      "from": 616,
+      "to": 672
+    }
+  ]
+}
