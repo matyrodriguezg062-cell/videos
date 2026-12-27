@@ -4,7 +4,7 @@ import numpy as np,cv2,torch
 from src.config.inference_config import InferenceConfig
 from src.live_portrait_wrapper import LivePortraitWrapper
 from src.utils.camera import get_rotation_matrix
-CROP={'B':(517,470,600),'C':(498,350,560),'D':(433,555,640),'E':(433,555,640),'I':(433,555,640),'L':(402,455,580)}
+CROP={'B':(463,472,600),'C':(457,300,560),'D':(441,470,600),'E':(441,470,600),'I':(441,470,600),'L':(367,441,560),'X':(545,730,1150)}
 def wrap(threads=4):
     torch.set_num_threads(threads)
     w=R+'/w/liveportrait/'
@@ -24,12 +24,13 @@ class Rig:
         s.xs=W.transform_keypoint(s.i); s.R0=get_rotation_matrix(s.i['pitch'],s.i['yaw'],s.i['roll'])
         m=np.zeros((512,512),np.float32); cv2.rectangle(m,(50,50),(462,462),1,-1); m=cv2.GaussianBlur(m,(0,0),18)
         s.m=cv2.warpAffine(m,s.Mi,(im.shape[1],im.shape[0]))[...,None]
+        s.dis=cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM)
         s.base=s._gen(s.xs) # neutral reconstruction, to keep source detail through a residual
         s.res=im.astype(np.float32)-s.paste(s.base)
     def _gen(s,xd):
         return s.W.parse_output(s.W.warp_decode(s.f,s.xs,xd)['out'])[0][:,:,::-1]
     def paste(s,o): return cv2.warpAffine(o,s.Mi,(s.im.shape[1],s.im.shape[0]),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
-    def frame(s,p):
+    def frame(s,p,body=None):
         g=lambda k:float(p.get(k,0))
         d=s.i['exp'].clone(); 
         ex,ey=g('ex'),g('ey')
@@ -53,11 +54,17 @@ class Rig:
         x=x+de
         x=s.W.stitching(s.xs,x)
         o=s._gen(x)
-        out=s.im*(1-s.m)+s.paste(o)*s.m
+        # carry the source's fine detail along with the motion
+        G=lambda a:cv2.cvtColor(a.astype(np.uint8),cv2.COLOR_BGR2GRAY)
+        fl=cv2.GaussianBlur(s.dis.calc(G(o),G(s.base),None),(0,0),4)*(s.sz/512)
+        H,W=s.im.shape[:2]; fl=cv2.warpAffine(fl,s.Mi,(W,H)); gy,gx=np.mgrid[0:H,0:W].astype(np.float32)
+        res=cv2.remap(s.res.astype(np.float32),gx+fl[...,0],gy+fl[...,1],cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
+        body=s.im if body is None else body
+        out=body*(1-s.m)+(s.paste(o)+res)*s.m
         return np.clip(out,0,255).astype(np.uint8),o
 if __name__=='__main__':
-    W=wrap(); rows=[]
-    T=[{},{'open':60},{'open':110},{'pout':.07,'open':30},{'grin':10,'open':20},{'blink':1},{'smile':1},{'yaw':10,'pitch':-5},{'brow':25}]
+    W=wrap(); W.inference_cfg.flag_use_half_precision=True; W.inference_ctx=lambda:torch.autocast('cpu',dtype=torch.bfloat16); rows=[]
+    T=[{},{'open':72},{'purse':12,'open':20},{'blink':1},{'smile':1},{'yaw':10,'pitch':-5},{'brow':25}]
     for n in sys.argv[1:]:
-        r=Rig(W,n); t=time.time(); rows.append(np.hstack([cv2.resize(r.frame(p)[1],(256,256)) for p in T])); print(n,(time.time()-t)/len(T),r.i['yaw'],r.i['pitch'],flush=True)
+        r=Rig(W,n); t=time.time(); rows.append(np.hstack([cv2.resize(cv2.warpAffine(r.frame(p)[0],r.M,(512,512)),(300,300)) for p in T])); print(n,(time.time()-t)/len(T),r.i['yaw'],r.i['pitch'],flush=True)
     cv2.imwrite(R+'/t.jpg',np.vstack(rows))

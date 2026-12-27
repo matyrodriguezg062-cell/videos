@@ -29,7 +29,7 @@ def ep(m,d,v=1):
     x=np.sin(2*np.pi*f*t+mod)*np.exp(-t/1.7)*np.minimum(1,t/.004); x*=np.minimum(1,(n-np.arange(n))/(.08*sr)); return x*v*(1+.12*np.sin(2*np.pi*4.6*t))
 def pad(m,d):
     n=int(d*sr); t=np.arange(n)/sr; x=sum(((hz(m)*k*t)%1)*2-1 for k in(1,1.004,.996)); return flt(x,None,900)*np.minimum(1,t/.8)*np.minimum(1,(d-t)/.8)/3
-bt=60/76; bar=4*bt
+bt=60/100; bar=4*bt
 C=[(45,[60,64,67,71]),(41,[57,60,64,67]),(48,[59,64,67,74]),(43,[59,62,65,69])]
 walk=st['s15']; t=0; i=0
 # restaurant part ends on the bar line that lands on the walk
@@ -61,7 +61,7 @@ for k in range(9):
     f=rng.uniform(180,900); x=sosfilt(butter(2,[f*.8,f*1.25],'bp',fs=sr,output='sos'),rng.standard_normal(n))
     m=np.interp(np.arange(n)/sr,np.arange(0,walk+1,.17),rng.random(len(np.arange(0,walk+1,.17)))**2.2); mur+=x*m
 mur=mur/np.std(mur)*.012; f=np.ones(n); f[-int(.25*sr):]=np.linspace(1,0,int(.25*sr)); f[:sr//3]=np.linspace(.2,1,sr//3); put('amb',mur*f,0)
-for t0 in(.5,3.1,7.5,10.2,14.1,17.3,21.6,25.6,29.9):
+for t0 in(.4,3.3,6.3,9.7,12.9,16.0,19.7,22.5):
     q=np.arange(int(.35*sr))/sr; F=rng.uniform(2600,4300); put('amb',sum(np.sin(2*np.pi*F*r*q)*np.exp(-q/(.05/r)) for r in(1,1.51,2.27)),t0,.007,rng.uniform(-.8,.8))
 w=flt(nz(N/sr-walk),150,700); put('amb',w/np.std(w)*.010*np.minimum(1,np.arange(len(w))/(.4*sr)),walk)
 for t0,F in((walk+.7,3100),(walk+2.9,3500),(walk+4.6,3000)):
@@ -71,13 +71,11 @@ def step(t,g=.2,pan=0,hard=0):
     x=flt(nz(.12),60,900 if not hard else 2200)*env(int(.12*sr),.002,.03); put('sfx',x,t,g,pan); q=np.arange(int(.1*sr))/sr; put('sfx',np.sin(2*np.pi*75*q)*np.exp(-q/.025),t,g*.8,pan)
 def cloth(t,d,g): n=int(d*sr); put('sfx',flt(nz(d),900,5000)*np.sin(np.pi*np.arange(n)/n)**2,t,g,.4)
 def thud(t,g,f=95): q=np.arange(int(.25*sr))/sr; put('sfx',np.sin(2*np.pi*f*q)*np.exp(-q/.05)+flt(rng.standard_normal(len(q)),200,2500)*np.exp(-q/.018)*.7,t,g,.2)
-step(.9,.12,-.3);step(1.35,.16,-.1)
-a=st['s04']
-for k in range(4): step(a+.05+k*.42,.10+.045*k,.7-.1*k)
-q=np.arange(int(.3*sr))/sr; put('sfx',flt((((210*q+30*q*q)%1)*2-1)+rng.standard_normal(len(q))*.6,150,1600)*np.sin(np.pi*q/.3)**.6,st['s05']+.55,.05,.5)
-cloth(st['s05']+.75,.7,.05); thud(st['s05']+1.3,.16)
-thud(st['s06']+1.38,.22,130); cloth(st['s06']+1.0,.35,.05)
-cloth(st['s10']+.3,.75,.10); thud(st['s10']+1.05,.08,180)
+a=st['s04']; step(a+.02,.16,.6,1); step(a+.28,.2,.5,1); step(a+.53,.17,.4,1)
+q=np.arange(int(.25*sr))/sr; put('sfx',flt((((210*q+30*q*q)%1)*2-1)+rng.standard_normal(len(q))*.6,150,1600)*np.sin(np.pi*q/.25)**.6,st['s05']+.25,.05,.5)
+cloth(st['s05']+.25,.5,.06); thud(st['s05']+.68,.17)
+cloth(st['s06']+.05,.25,.05); cloth(st['s06']+1.05,.3,.05); thud(st['s06']+1.42,.22,130)
+cloth(st['s10']+.05,.55,.11); thud(st['s10']+.62,.08,180)
 def whoosh(t,d,g): 
     n=int(d*sr); u=np.arange(n)/n; x=nz(d); put('sfx',flt(x,300,3500)*u**2*np.minimum(1,(1-u)*12),t,g)
 whoosh(st['s11']-.25,.3,.10); q=np.arange(int(1.2*sr))/sr
@@ -86,11 +84,11 @@ whoosh(walk-.5,.55,.12)
 t=walk+.1; k=0
 while t<st['s16']: step(t,.13,(-1)**k*.15,1); t+=8/15; k+=1
 def blip(t,F,g=.05): q=np.arange(int(.09*sr))/sr; put('sfx',np.sign(np.sin(2*np.pi*F*q))*np.exp(-q/.03),t,g)
-whoosh(st['s16']-.2,.25,.12); thud(st['s16']+.02,.28,60); blip(st['s16']+1.0,660,.03); blip(st['s16']+1.7,880,.035); blip(st['s16']+1.79,1320,.035)
+whoosh(st['s16']-.2,.25,.12); thud(st['s16']+.02,.28,60); blip(st['s16']+1.2,880,.02)
 bus['sfx']=flt(bus['sfx'],None,11000)
 # ---- duck music under voice, fade, soft limit
 e=np.abs(bus['vo']).max(1); e=sosfilt(butter(1,4,'lp',fs=sr,output='sos'),e); duck=1/(1+9*np.clip(e,0,1)); 
-mix=bus['vo']*1.25+bus['mus']*duck[:,None]*.62+bus['sfx']+bus['amb']
+mix=bus['vo']*1.25+bus['mus']*duck[:,None]*.36+bus['sfx']+bus['amb']
 T=int(TL['frames']/30*sr); mix=mix[:T]; mix[-int(.8*sr):]*=np.linspace(1,0,int(.8*sr))[:,None]
 sf.write(R+'/mix_raw.wav',mix/np.abs(mix).max()*.9,sr)
 for k,b in bus.items(): print(k,20*np.log10(np.sqrt(np.mean(b[:T]**2))+1e-9))

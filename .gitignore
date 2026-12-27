@@ -5,3 +5,7 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# Voces y mezcla: no se publican
+public/mix.wav
+tools/vo/

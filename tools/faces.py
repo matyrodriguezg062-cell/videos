@@ -24,32 +24,45 @@ def acting(sid,t,e):
     s=math.sin; p=dict(yaw=1.2*s(t*1.1),pitch=.9*s(t*1.7+1)-1.8*e,roll=.8*s(t*.9+2)); b=[]
     def q(**k):
         for a,v in k.items(): p[a]=p.get(a,0)+v
-    if sid=='s02': b=[.1]; q(brow=14*ease(t,.2,.6),roll=3*ease(t,.2,.7),smile=.25)
-    if sid=='s03': b=[.9,2.55]; d=ease(t,1.75,2.2); q(pitch=-3*(1-ease(t,.35,.55))+4*d,smile=.45*ease(t,2.4,3.6),yaw=4*d)
-    if sid=='s06': r=1-ease(t,.75,1.0); q(ey=-9*r,pitch=5*r,ex=2.5*s(t*7)*r,brow=16*ease(t,.45,.7)-6*ease(t,1.1,1.4),smile=.3*ease(t,2.4,2.8)); b=[.8,2.55]
-    if sid=='s07': b=[.12]; q(smile=.45,pitch=-2,roll=-2*ease(t,.2,.8))
-    if sid=='s08': b=[.15]; q(brow=20*ease(t,.1,.5),yaw=-3*ease(t,.2,.8),smile=.35*ease(t,.9,1.6))
-    if sid=='s09': b=[.95,2.9]; q(yaw=5*s(max(0,min(1,(t-.35)/.7))*2*math.pi),smile=.35*ease(t,1.2,2.6),pitch=2*ease(t,1.2,1.7))
-    if sid=='s09b': b=[.45]; q(brow=18*ease(t,.4,.8),pitch=-2*ease(t,.4,.9))
-    if sid=='s12': b=[.1]; q(brow=8,roll=-3*ease(t,.2,.9),pitch=-1)
-    if sid=='s13': b=[.2,1.35]; q(pitch=4*(ease(t,.45,.6)-ease(t,.7,.95)),smile=.3*ease(t,1.1,2.3))
-    if sid=='s14': d=ease(t,.55,.95); q(ey=-9*d,pitch=5*d,smile=.75*ease(t,.75,1.3)); b=[.5]
+    if sid=='s02': b=[.05]; q(brow=16*ease(t,.1,.4),roll=4*ease(t,.1,.5),smile=.25,pitch=2)
+    if sid=='s03': b=[.75]; q(pitch=5*(ease(t,.15,.3)-ease(t,.35,.55)),yaw=4*ease(t,.6,1.0),smile=.3*ease(t,.8,1.3))
+    if sid=='s06': r=1-ease(t,1.0,1.25); q(ey=-10*r,pitch=5*r,ex=3*s(t*8)*r,brow=18*ease(t,.55,.85)-6*ease(t,1.35,1.6),yaw=-3*ease(t,1.2,1.5),smile=.35*ease(t,2.2,2.6)); b=[1.15]
+    if sid=='s07': b=[.08]; q(smile=.5,pitch=-2,roll=-4*ease(t,.1,.5),brow=8*ease(t,.1,.4))
+    if sid=='s08': b=[.06]; q(brow=22*ease(t,.05,.35),yaw=-4*ease(t,.1,.5),pitch=-3*ease(t,.1,.5),smile=.45*ease(t,.7,1.2))
+    if sid=='s09': b=[.12]; q(yaw=6*s(max(0,min(1,(t-.2)/.6))*2*math.pi))
+    if sid=='s09c': b=[.35]; q(smile=.35*ease(t,.7,1.5),pitch=3*ease(t,.1,.5)-2*ease(t,.9,1.3),yaw=2)
+    if sid=='s09b': b=[.3]; q(brow=20*ease(t,.2,.5),pitch=-3*ease(t,.2,.6))
+    if sid=='s12': b=[.06]; q(roll=-5*ease(t,.1,.5),pitch=-2,brow=6)
+    if sid=='s13': b=[.1]; q(pitch=5*(ease(t,.15,.3)-ease(t,.4,.6)),smile=.3)
+    if sid=='s13b': b=[.2]; q(smile=.55*ease(t,.4,1.2),roll=-2*ease(t,.2,.8))
+    if sid=='s14': d=ease(t,.15,.45); q(ey=-9*d,pitch=5*d,smile=.9*ease(t,.35,.8)); b=[.15]
     p['blink']=bl(t,b); return p
+_c={}
+def key(a,b,u):
+    from rife import mid
+    im=lambda n:cv2.imread(f'{R}/img/{n}.png')
+    if (a,b,u) not in _c: _c[(a,b,u)]=im(a) if u<=0 else im(b) if u>=1 else mid(im(a),im(b),u)
+    return _c[(a,b,u)]
+def body(sid,i): # hand poses: list of (first frame, a, b) moves, each 4 frames long
+    P={'s02':('C',[(1,'C2')]),'s07':('B',[(1,'B2')]),'s13':('L',[(2,'L2')]),'s06':('M',[(1,'D'),(16,'M'),(20,'E')])}
+    if sid not in P: return None
+    cur,mv=P[sid]
+    for f,n in mv:
+        if i<f: break
+        if i<f+3: return key(cur,n,(.2,.5,.8)[i-f])
+        cur=n
+    return key(cur,cur,0)
 def run(sid,W):
-    S=TL[sid]; img='E' if sid in('s08','s09b') else S['img']; r=Rig(W,img); os.makedirs(f'{R}/fr/{sid}',exist_ok=True)
+    S=TL[sid]; img=S['img']; r=Rig(W,img); os.makedirs(f'{R}/fr/{sid}',exist_ok=True)
     prev=np.zeros(3)
     for i in range(S['frames']//2):
         t=i/15; rr=r
         m,e=mouth(S,t+.03); m=.7*m+.3*prev; prev=m
-        if sid=='s06':
-            c=t-1.0  # menu closes at 1.0s: D -> M -> E
-            if 0<=c<.47: continue  # filled in by motion.py
-            if c>=.47 and not hasattr(r,'E'): r=Rig(W,'E'); r.E=1
         fn=f'{R}/fr/{sid}/{i:04d}.png'
         if os.path.exists(fn) and os.path.getsize(fn)>5e5 and cv2.imread(fn) is not None: continue
         p=acting(sid,t,e); p['open'],p['purse'],p['grin']=map(float,m)
-        cv2.imwrite(f'{R}/fr/{sid}/{i:04d}.png',r.frame(p)[0]); 
-    print('done',sid,flush=True)
+        cv2.imwrite(f'{R}/fr/{sid}/{i:04d}.png',r.frame(p,body(sid,i))[0]); 
+    open(f'{R}/fr/{sid}.ok','w'); print('done',sid,flush=True)
 if __name__=='__main__':
     W=wrap(4); import torch; W.inference_cfg.flag_use_half_precision=True; W.inference_ctx=lambda:torch.autocast('cpu',dtype=torch.bfloat16)
     for s in sys.argv[1:]: run(s,W)
