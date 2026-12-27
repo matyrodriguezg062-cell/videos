@@ -29,10 +29,10 @@ export const SHOTS: Shot[] = [
   { id: "d1", from: 10.6, dur: 2.1, kind: "still" },
   { id: "d2", from: 12.7, dur: 1.3, kind: "video" },
   { id: "d3", from: 14.0, dur: 1.5, kind: "video" },
-  { id: "d4", from: 15.5, dur: 1.0, kind: "video" },
+  { id: "d4", from: 15.5, dur: 1.0, kind: "video", rate: 0.5 },
   // Cierre
   { id: "e1", from: 16.5, dur: 4.1, kind: "video" },
-  { id: "e2", from: 20.6, dur: 3.3, kind: "video" },
+  { id: "e2", from: 20.6, dur: 3.3, kind: "video", rate: 0.8 },
 ];
 
 export const PLACA = { from: 23.9, dur: 3.2 };
