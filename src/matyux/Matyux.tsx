@@ -1,5 +1,5 @@
-import "@fontsource/chakra-petch/600.css";
-import "@fontsource/chakra-petch/700.css";
+import "@fontsource/poppins/600.css";
+import "@fontsource/poppins/700.css";
 import React from "react";
 import {
   AbsoluteFill,
@@ -16,7 +16,7 @@ import { FPS, Line, LINES, PLACA, Shot, SHOTS, TOTAL } from "./timeline";
 
 const f = (s: number) => Math.round(s * FPS);
 const asset = (name: string) => staticFile(`matyux/${name}`);
-const FONT = "'Chakra Petch', sans-serif";
+const FONT = "'Poppins', sans-serif";
 const clamp = {
   extrapolateLeft: "clamp",
   extrapolateRight: "clamp",
@@ -31,22 +31,22 @@ const cover: React.CSSProperties = {
 /** Oficina: la puerta se abre y la cámara entra. */
 const OfficeReveal: React.FC = () => {
   const frame = useCurrentFrame();
-  const open = interpolate(frame, [6, 40], [0, -104], {
+  const open = interpolate(frame, [3, 24], [0, -104], {
     ...clamp,
     easing: Easing.inOut(Easing.cubic),
   });
-  const zoom = interpolate(frame, [20, f(3.8)], [1, 1.16], {
+  const zoom = interpolate(frame, [10, f(2.1)], [1, 1.16], {
     ...clamp,
     easing: Easing.out(Easing.quad),
   });
-  const light = interpolate(frame, [6, 34], [0.55, 1], clamp);
+  const light = interpolate(frame, [3, 20], [0.55, 1], clamp);
   return (
     <AbsoluteFill style={{ backgroundColor: "#0d0a08" }}>
       <AbsoluteFill
         style={{ transform: `scale(${zoom})`, transformOrigin: "50% 42%" }}
       >
         <Img
-          src={asset("s4a.jpg")}
+          src={asset("d1.jpg")}
           style={{ ...cover, filter: `brightness(${light})` }}
         />
         {/* Hueco de la puerta dentro del fotograma */}
@@ -80,11 +80,9 @@ const OfficeReveal: React.FC = () => {
 const ShotView: React.FC<{ shot: Shot }> = ({ shot }) => {
   const frame = useCurrentFrame();
   const n = f(shot.dur);
-  const fadeIn =
-    shot.id === "s5" ? interpolate(frame, [0, 10], [0, 1], clamp) : 1;
   if (shot.kind === "still") return <OfficeReveal />;
   return (
-    <AbsoluteFill style={{ opacity: fadeIn }}>
+    <AbsoluteFill>
       <OffthreadVideo
         muted
         src={asset(`${shot.id}.mp4`)}
@@ -92,7 +90,7 @@ const ShotView: React.FC<{ shot: Shot }> = ({ shot }) => {
         playbackRate={shot.rate ?? 1}
         style={{
           ...cover,
-          transform: `scale(${interpolate(frame, [0, n], [1.02, 1.06])})`,
+          transform: `scale(${interpolate(frame, [0, n], [1, 1.025])})`,
         }}
       />
     </AbsoluteFill>
@@ -108,17 +106,16 @@ const Subtitle: React.FC<{ line: Line }> = ({ line }) => {
         position: "absolute",
         left: 90,
         right: 90,
-        bottom: 330,
+        bottom: 440,
         textAlign: "center",
         fontFamily: FONT,
-        fontWeight: 700,
-        fontSize: 58,
+        fontWeight: 600,
+        fontSize: 56,
         lineHeight: 1.2,
-        color: line.who === "PADRE" ? "#ffb14a" : "#fff",
+        color: "#fff",
         opacity,
         textWrap: "balance",
-        WebkitTextStroke: "10px #000",
-        paintOrder: "stroke fill",
+        textShadow: "0 3px 6px rgba(0,0,0,.85), 0 0 22px rgba(0,0,0,.55)",
       }}
     >
       {line.text}
@@ -135,11 +132,11 @@ const Placa: React.FC = () => {
       easing: Easing.out(Easing.cubic),
     })}px)`,
   });
-  const blink = frame > 60 && Math.floor(frame / 12) % 2 === 0;
+  const blink = frame > 36 && Math.floor(frame / 12) % 2 === 0;
   return (
     <AbsoluteFill style={{ backgroundColor: "#0b0908", fontFamily: FONT }}>
       <Img
-        src={asset("s4a.jpg")}
+        src={asset("d1.jpg")}
         style={{
           ...cover,
           filter: "brightness(.26) blur(9px)",
@@ -157,7 +154,7 @@ const Placa: React.FC = () => {
       >
         <div
           style={{
-            ...a(4),
+            ...a(2),
             color: "#fff",
             fontWeight: 700,
             fontSize: 92,
@@ -168,16 +165,15 @@ const Placa: React.FC = () => {
           Hay trabajos que se explican abriendo la puerta.
         </div>
         <div
-          style={{ ...a(22), color: "#ffb14a", fontWeight: 600, fontSize: 60 }}
+          style={{ ...a(12), color: "#ffb14a", fontWeight: 600, fontSize: 60 }}
         >
           @matyux._
         </div>
-        <div style={a(36)}>
+        <div style={a(19)}>
           <div
             style={{
               background: blink ? "#6fe06a" : "#46c13f",
-              border: "8px solid #000",
-              outline: "3px solid #6fe06a",
+              borderRadius: 24,
               color: "#071006",
               fontWeight: 700,
               fontSize: 54,
@@ -191,19 +187,6 @@ const Placa: React.FC = () => {
     </AbsoluteFill>
   );
 };
-
-/** Textura de tele de tubo, igual que la imagen de referencia. */
-const Crt: React.FC = () => (
-  <AbsoluteFill style={{ pointerEvents: "none" }}>
-    <AbsoluteFill
-      style={{
-        background:
-          "repeating-linear-gradient(0deg, rgba(0,0,0,.13) 0 2px, transparent 2px 6px)",
-      }}
-    />
-    <AbsoluteFill style={{ boxShadow: "inset 0 0 190px rgba(0,0,0,.55)" }} />
-  </AbsoluteFill>
-);
 
 const Sfx: React.FC<{
   file: string;
@@ -242,7 +225,6 @@ export const Matyux: React.FC = () => (
     <Sequence name="placa" from={f(PLACA.from)} durationInFrames={f(PLACA.dur)}>
       <Placa />
     </Sequence>
-    <Crt />
     {LINES.map((l) => (
       <Sequence
         key={l.file}
@@ -255,9 +237,9 @@ export const Matyux: React.FC = () => (
       </Sequence>
     ))}
     <Audio src={asset("musica.wav")} volume={musicVolume} />
-    <Sfx file="teclado" at={4.5} dur={3.3} volume={0.3} />
-    <Sfx file="llaves" at={11} dur={1.3} volume={0.4} />
-    <Sfx file="puerta" at={15.4} dur={2.2} volume={0.5} />
-    <Sfx file="menu" at={PLACA.from + 1.5} dur={1.2} volume={0.35} />
+    <Sfx file="teclado" at={4.1} dur={2.4} volume={0.3} />
+    <Sfx file="llaves" at={7.4} dur={1.3} volume={0.4} />
+    <Sfx file="puerta" at={10.6} dur={1.8} volume={0.5} />
+    <Sfx file="menu" at={PLACA.from + 0.8} dur={1.2} volume={0.35} />
   </AbsoluteFill>
 );
