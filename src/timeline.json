@@ -1,19 +1,17 @@
 {
- "fps": 30,
- "frames": 964,
+ "fps": 48,
+ "frames": 1532,
  "shots": [
   {
    "id": "s01",
-   "img": "A",
    "start": 0,
-   "frames": 28,
+   "frames": 42,
    "lines": []
   },
   {
    "id": "s02",
-   "img": "C",
-   "start": 28,
-   "frames": 38,
+   "start": 42,
+   "frames": 56,
    "lines": [
     {
      "id": "01_mozo",
@@ -25,173 +23,159 @@
   },
   {
    "id": "s03",
-   "img": "B",
-   "start": 66,
-   "frames": 50,
+   "start": 98,
+   "frames": 84,
    "lines": [
     {
-     "id": "02_vos_a",
-     "at": 0.2,
-     "dur": 0.449,
-     "text": "Sí."
-    },
-    {
-     "id": "02_vos_b",
-     "at": 0.769,
-     "dur": 0.759,
-     "text": "Viene tarde."
+     "id": "02_vos",
+     "at": 0.12,
+     "dur": 1.325,
+     "text": "Sí. Viene tarde."
     }
    ]
   },
   {
    "id": "s04",
-   "img": "N",
-   "start": 116,
-   "frames": 52,
+   "start": 182,
+   "frames": 82,
    "lines": [
     {
      "id": "02_vos_c",
-     "at": 0.2,
-     "dur": 1.229,
+     "at": 0.35,
+     "dur": 1.251,
      "text": "Siempre llegaba tarde."
     }
    ]
   },
   {
    "id": "s05",
-   "img": "F",
-   "start": 168,
-   "frames": 44,
+   "start": 264,
+   "frames": 84,
    "lines": []
   },
   {
-   "id": "s06",
-   "img": "D",
-   "start": 212,
-   "frames": 96,
+   "id": "s06a",
+   "start": 348,
+   "frames": 70,
+   "lines": []
+  },
+  {
+   "id": "s06b",
+   "start": 418,
+   "frames": 70,
    "lines": [
     {
      "id": "03_jov",
-     "at": 1.6,
-     "dur": 1.43,
+     "at": 0.1,
+     "dur": 1.124,
      "text": "Yo con un agua estoy."
     }
    ]
   },
   {
    "id": "s07",
-   "img": "B",
-   "start": 308,
-   "frames": 40,
+   "start": 488,
+   "frames": 70,
    "lines": [
     {
      "id": "04_vos",
-     "at": 0.12,
-     "dur": 1.079,
+     "at": 0.15,
+     "dur": 1.114,
      "text": "Pedí lo que quieras."
     }
    ]
   },
   {
    "id": "s08",
-   "img": "E",
-   "start": 348,
-   "frames": 40,
+   "start": 558,
+   "frames": 68,
    "lines": [
     {
      "id": "05_jov",
      "at": 0.15,
-     "dur": 0.989,
+     "dur": 1.024,
      "text": "¿Nos hicimos ricos?"
     }
    ]
   },
   {
    "id": "s09",
-   "img": "L",
-   "start": 388,
-   "frames": 28,
+   "start": 626,
+   "frames": 42,
    "lines": [
     {
      "id": "06_vos_a",
-     "at": 0.3,
-     "dur": 0.409,
+     "at": 0.2,
+     "dur": 0.41,
      "text": "No."
     }
    ]
   },
   {
    "id": "s09c",
-   "img": "X",
-   "start": 416,
-   "frames": 56,
+   "start": 668,
+   "frames": 84,
    "lines": [
     {
      "id": "06_vos_b",
-     "at": 0.12,
-     "dur": 1.459,
+     "at": 0.08,
+     "dur": 1.485,
      "text": "Dejamos de pedir permiso."
     }
    ]
   },
   {
    "id": "s09b",
-   "img": "E",
-   "start": 472,
-   "frames": 24,
+   "start": 752,
+   "frames": 42,
    "lines": []
   },
   {
    "id": "s10",
-   "img": "G",
-   "start": 496,
-   "frames": 36,
+   "start": 794,
+   "frames": 56,
    "lines": []
   },
   {
    "id": "s11",
-   "img": "H",
-   "start": 532,
-   "frames": 32,
+   "start": 850,
+   "frames": 56,
    "lines": []
   },
   {
    "id": "s12",
-   "img": "I",
-   "start": 564,
-   "frames": 38,
+   "start": 906,
+   "frames": 70,
    "lines": [
     {
      "id": "07_jov",
      "at": 0.12,
-     "dur": 1.009,
+     "dur": 1.024,
      "text": "¿Y esto quién lo armó?"
     }
    ]
   },
   {
    "id": "s13",
-   "img": "L",
-   "start": 602,
-   "frames": 26,
+   "start": 976,
+   "frames": 42,
    "lines": [
     {
      "id": "08_vos_a",
      "at": 0.2,
-     "dur": 0.489,
+     "dur": 0.495,
      "text": "Vos."
     }
    ]
   },
   {
    "id": "s13b",
-   "img": "X",
-   "start": 628,
-   "frames": 46,
+   "start": 1018,
+   "frames": 68,
    "lines": [
     {
      "id": "08_vos_b",
-     "at": 0.1,
+     "at": 0.08,
      "dur": 1.059,
      "text": "Mañana empezás."
     }
@@ -199,36 +183,33 @@
   },
   {
    "id": "s14",
-   "img": "I",
-   "start": 674,
-   "frames": 32,
+   "start": 1086,
+   "frames": 56,
    "lines": []
   },
   {
    "id": "s15",
-   "img": "J",
-   "start": 706,
-   "frames": 158,
+   "start": 1142,
+   "frames": 224,
    "lines": [
     {
      "id": "09_off_a",
      "at": 0.3,
-     "dur": 3.179,
+     "dur": 3.065,
      "text": "Si vos también estás por empezar, arrancá con una web que venda."
     },
     {
      "id": "09_off_b",
-     "at": 3.629,
-     "dur": 1.309,
-     "text": "Escribime: demo."
+     "at": 3.465,
+     "dur": 1.017,
+     "text": "Escribime DEMO."
     }
    ]
   },
   {
    "id": "s16",
-   "img": "P",
-   "start": 864,
-   "frames": 100,
+   "start": 1366,
+   "frames": 166,
    "lines": []
   }
  ]

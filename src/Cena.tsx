@@ -4,7 +4,6 @@ import {
   AbsoluteFill,
   Audio,
   Easing,
-  Img,
   interpolate,
   OffthreadVideo,
   Sequence,
@@ -26,24 +25,25 @@ const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
 // Camera per shot: [scale, x%, y%] from -> to. Origin is the frame centre.
 type Cam = [number, number, number];
-const CAM: Record<string, { from: Cam; to: Cam; flip?: boolean; still?: string }> = {
-  s01: { from: [1.02, 0, 0], to: [1.1, -1, -1], still: "A" },
-  s02: { from: [1.06, 0, 3], to: [1.1, 0, 4], flip: true },
-  s03: { from: [1.02, 0, 0], to: [1.08, 0, 2] },
-  s04: { from: [1.02, 0, 0], to: [1.08, -1, -1] },
-  s05: { from: [1.04, 0, 0], to: [1.1, -1, 0] },
-  s06: { from: [1.01, 0, 0], to: [1.07, 0, 0] },
-  s07: { from: [1.03, 0, 0], to: [1.08, 0, 0] },
-  s08: { from: [1.25, 3, 8], to: [1.32, 3, 10] },
-  s09: { from: [1.02, 0, 0], to: [1.05, 1, 1] },
-  s09c: { from: [1.01, 0, 0], to: [1.08, -1, 0] },
-  s09b: { from: [1.32, 3, 10], to: [1.36, 3, 11] },
+const CAM: Record<string, { from: Cam; to: Cam; flip?: boolean }> = {
+  s01: { from: [1.02, 0, 0], to: [1.07, 0, -1] },
+  s02: { from: [1.03, 0, 1], to: [1.06, 0, 2], flip: true },
+  s03: { from: [1.02, 0, 0], to: [1.06, 0, 1] },
+  s04: { from: [1.02, 0, 0], to: [1.05, -1, -1] },
+  s05: { from: [1.02, 0, 0], to: [1.06, -1, 0] },
+  s06a: { from: [1.01, 0, 0], to: [1.04, 0, 0] },
+  s06b: { from: [1.14, 1, 5], to: [1.18, 1, 6] },
+  s07: { from: [1.02, 0, 0], to: [1.06, 0, 0] },
+  s08: { from: [1.25, 3, 8], to: [1.3, 3, 9] },
+  s09: { from: [1.02, 0, 0], to: [1.04, 0, 0] },
+  s09c: { from: [1.01, 0, 0], to: [1.05, 0, 0] },
+  s09b: { from: [1.02, 0, 0], to: [1.04, 0, 0] },
   s10: { from: [1.02, 0, 0], to: [1.09, 1, -1] },
-  s11: { from: [1.02, 0, 0], to: [1.14, 0, -1], still: "H" },
-  s12: { from: [1.02, 0, 0], to: [1.06, 0, 0] },
-  s13: { from: [1.05, 1, 1], to: [1.09, 2, 2] },
-  s13b: { from: [1.06, -1, 0], to: [1.12, -1, 0] },
-  s14: { from: [1.12, 1, 0], to: [1.18, 1, 0] },
+  s11: { from: [1.02, 0, 0], to: [1.12, 0, -1] },
+  s12: { from: [1.02, 0, 0], to: [1.05, 0, 0] },
+  s13: { from: [1.05, 1, 1], to: [1.08, 2, 2] },
+  s13b: { from: [1.04, 0, 0], to: [1.09, 0, 0] },
+  s14: { from: [1.12, 1, 0], to: [1.17, 1, 0] },
 };
 
 const ShotView: React.FC<{ shot: Shot }> = ({ shot }) => {
@@ -55,11 +55,7 @@ const ShotView: React.FC<{ shot: Shot }> = ({ shot }) => {
   return (
     <AbsoluteFill style={{ backgroundColor: "black", overflow: "hidden" }}>
       <AbsoluteFill style={{ transform: `translate(${x}%, ${y}%) scale(${s}) scaleX(${c.flip ? -1 : 1})` }}>
-        {c.still ? (
-          <Img src={staticFile(`shots/${c.still}.jpg`)} style={style} />
-        ) : (
-          <OffthreadVideo muted src={staticFile(`shots/${shot.id}.mp4`)} style={style} />
-        )}
+        <OffthreadVideo muted src={staticFile(`shots/${shot.id}.mp4`)} style={style} />
       </AbsoluteFill>
     </AbsoluteFill>
   );
@@ -112,7 +108,7 @@ const Subtitles: React.FC = () => {
 };
 
 const Placa: React.FC = () => {
-  const f = useCurrentFrame();
+  const f = (useCurrentFrame() / timeline.fps) * 30; // animated in 30ths of a second
   const dim = interpolate(f, [0, 10], [0, 1], clamp);
   const line = (i: number) => {
     const d = 3 + i * 6;

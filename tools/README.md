@@ -1,14 +1,14 @@
-# Pipeline de "La cena" (3D estilo cinemática, luz de día)
+# Pipeline de "La cena" (estética PS2, movimiento generado)
 
-1. `tts.py`: voces rioplatenses (edge-tts) en `vo/`. Recortar silencios y pasar a WAV 48 kHz mono.
-   `voz.py` las convierte al timbre de una muestra propia (Chatterbox VC, `ref/me_clean.wav`). Ni la muestra, ni `vo/`, ni `public/mix.wav` están en el repo.
-2. `timeline.py`: duración de tomas y líneas. Genera `timeline.json` (copiar a `src/`).
-3. `faces.py <tomas>`: boca, ojos y cabeza con LivePortrait (`lp.py`). Necesita el repo en `LP/` y los pesos en `w/liveportrait/`.
-4. `motion.py sit legs card walk`: poses intermedias con RIFE (`w/rife.onnx`), tarjeta y caminata.
-5. `audio.py`: música y efectos sintetizados, y mezcla con las voces.
-6. `x2.py <tomas>`: interpola de 15 a 30 fps y codifica en `public/shots/<toma>.mp4`.
-7. `npx remotion render Cena out/la-cena.mp4`
+No están en el repo: la muestra de voz, las voces, la canción ni la mezcla (`ref/`, `v4/`, `vo4/`, `vo5/`, `public/mix.wav`).
 
-`img/` contiene los fotogramas base de cada toma.
+1. `lines4.py`: frases enteras en voz rioplatense (edge-tts) a `v4/`.
+2. `vc7.py`: las pasa al timbre de la muestra propia (`ref/me_clean.wav`) y elige la toma que mejor conserva la entonación. `ent.py` le devuelve la melodía original a la frase. Resultado en `vo5/`, WAV 48 kHz mono.
+3. `tl5.py`: duración de tomas a 24 fps, con cortes sobre medio beat de la canción (103,36 bpm). `exp5.py` la exporta a `src/timeline.json` a 48 fps.
+4. `enc_t5.py prompts.json w/ltx/prompts.pt` y `shots.py <seed> <tomas>`: movimiento con LTX-Video a partir de los fotogramas de `img/` (se usan como PNG en `img3/`).
+5. `lips.py <toma>:<seed>`: labios con LivePortrait (`lp.py`) sobre el clip ya animado.
+6. `x5.py <toma>=<carpeta>`: 24 a 48 fps con RIFE. `x15.py` es la caminata (se frena en la placa) y `card.py` la tarjeta.
+7. `audio5.py <segundo del drop>`: efectos, voces y canción (`ref/song.wav`), que baja en los diálogos.
+8. `npx remotion render Cena out/la-cena.mp4`
 
 En este entorno: `--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`
