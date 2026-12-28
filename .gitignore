@@ -5,3 +5,6 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# Voces, imagenes y clips del video (repo publico: no subir)
+public/matyux/
