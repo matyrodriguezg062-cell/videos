@@ -15,6 +15,8 @@ import {
 import { FPS, Line, LINES, PLACA, Shot, SHOTS, TOTAL } from "./timeline";
 
 const f = (s: number) => Math.round(s * FPS);
+/** Tiempos de animación escritos en veinticuatroavos de segundo. */
+const useTick = () => (useCurrentFrame() * 24) / FPS;
 const asset = (name: string) => staticFile(`matyux/${name}`);
 const FONT = "'Poppins', sans-serif";
 const clamp = {
@@ -30,12 +32,12 @@ const cover: React.CSSProperties = {
 
 /** Oficina: la puerta se abre y la cámara entra. */
 const OfficeReveal: React.FC = () => {
-  const frame = useCurrentFrame();
+  const frame = useTick();
   const open = interpolate(frame, [3, 24], [0, -104], {
     ...clamp,
     easing: Easing.inOut(Easing.cubic),
   });
-  const zoom = interpolate(frame, [10, f(2.1)], [1, 1.16], {
+  const zoom = interpolate(frame, [10, 50], [1, 1.16], {
     ...clamp,
     easing: Easing.out(Easing.quad),
   });
@@ -78,8 +80,6 @@ const OfficeReveal: React.FC = () => {
 };
 
 const ShotView: React.FC<{ shot: Shot }> = ({ shot }) => {
-  const frame = useCurrentFrame();
-  const n = f(shot.dur);
   if (shot.kind === "still") return <OfficeReveal />;
   return (
     <AbsoluteFill>
@@ -90,7 +90,6 @@ const ShotView: React.FC<{ shot: Shot }> = ({ shot }) => {
         playbackRate={shot.rate ?? 1}
         style={{
           ...cover,
-          transform: `scale(${interpolate(frame, [0, n], [1, 1.025])})`,
         }}
       />
     </AbsoluteFill>
@@ -99,7 +98,7 @@ const ShotView: React.FC<{ shot: Shot }> = ({ shot }) => {
 
 const Subtitle: React.FC<{ line: Line }> = ({ line }) => {
   const frame = useCurrentFrame();
-  const opacity = interpolate(frame, [0, 3], [0, 1], clamp);
+  const opacity = interpolate(frame, [0, f(0.08)], [0, 1], clamp);
   return (
     <div
       style={{
@@ -124,7 +123,7 @@ const Subtitle: React.FC<{ line: Line }> = ({ line }) => {
 };
 
 const Placa: React.FC = () => {
-  const frame = useCurrentFrame();
+  const frame = useTick();
   const a = (from: number) => ({
     opacity: interpolate(frame, [from, from + 9], [0, 1], clamp),
     transform: `translateY(${interpolate(frame, [from, from + 12], [26, 0], {
@@ -140,7 +139,7 @@ const Placa: React.FC = () => {
         style={{
           ...cover,
           filter: "brightness(.26) blur(9px)",
-          transform: `scale(${interpolate(frame, [0, f(PLACA.dur)], [1.1, 1.18])})`,
+          transform: `scale(${interpolate(frame, [0, PLACA.dur * 24], [1.1, 1.18])})`,
         }}
       />
       <AbsoluteFill
