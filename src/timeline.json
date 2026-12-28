@@ -1,10 +1,10 @@
 {
-  "total": 790,
+  "total": 645,
   "screen": {
-    "x": 177,
-    "y": 712,
-    "w": 584,
-    "h": 359,
+    "x": 173,
+    "y": 711,
+    "w": 594,
+    "h": 367,
     "imgW": 941,
     "imgH": 1672
   },
@@ -12,109 +12,104 @@
     {
       "name": "wide",
       "from": 0,
-      "dur": 50
+      "dur": 51
     },
     {
       "name": "phone",
-      "from": 50,
-      "dur": 31
+      "from": 51,
+      "dur": 42
     },
     {
       "name": "friend",
-      "from": 81,
-      "dur": 43
+      "from": 93,
+      "dur": 42
     },
     {
       "name": "call",
-      "from": 124,
-      "dur": 79
+      "from": 135,
+      "dur": 42
     },
     {
       "name": "friend2",
-      "from": 203,
-      "dur": 56
+      "from": 177,
+      "dur": 55
     },
     {
       "name": "mirror",
-      "from": 259,
-      "dur": 119
+      "from": 232,
+      "dur": 71
     },
     {
       "name": "pov",
-      "from": 378,
-      "dur": 82
+      "from": 303,
+      "dur": 69
     },
     {
       "name": "laptop",
-      "from": 460,
-      "dur": 85
+      "from": 372,
+      "dur": 56
     },
     {
       "name": "dawn",
-      "from": 545,
-      "dur": 130
+      "from": 428,
+      "dur": 105
     },
     {
       "name": "placa",
-      "from": 675,
-      "dur": 115
+      "from": 533,
+      "dur": 112
     }
   ],
   "subs": [
     {
       "text": "Bajá, estamos todos.",
-      "from": 84,
-      "to": 124
+      "from": 96,
+      "to": 127
     },
     {
       "text": "No puedo,",
-      "from": 131,
-      "to": 156
+      "from": 136,
+      "to": 153
     },
     {
       "text": "tengo una reunión.",
-      "from": 156,
-      "to": 198
+      "from": 153,
+      "to": 177
     },
     {
       "text": "¿Un domingo a la noche?",
-      "from": 205,
-      "to": 235
+      "from": 179,
+      "to": 207
     },
     {
       "text": "¿Con quién?",
-      "from": 237,
-      "to": 256
+      "from": 207,
+      "to": 225
     },
     {
-      "text": "Con uno",
-      "from": 283,
-      "to": 294
-    },
-    {
-      "text": "que me viene cancelando\nhace años.",
-      "from": 294,
-      "to": 371
+      "text": "Con uno que me viene\ncancelando hace años.",
+      "from": 249,
+      "to": 303
     },
     {
       "text": "Bueno.",
-      "from": 470,
-      "to": 491
+      "from": 381,
+      "to": 393
     },
     {
       "text": "¿Por dónde empezamos?",
-      "from": 491,
-      "to": 529
+      "from": 393,
+      "to": 423
     },
     {
       "text": "Si tu negocio\ntambién viene esperando,",
-      "from": 553,
-      "to": 616
+      "from": 438,
+      "to": 482
     },
     {
       "text": "esta semana\nle damos una web.",
-      "from": 616,
-      "to": 672
+      "from": 482,
+      "to": 524
     }
   ]
 }

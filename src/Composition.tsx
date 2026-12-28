@@ -92,7 +92,7 @@ const LogoSketch: React.FC<{ progress: number }> = ({ progress }) => {
   );
 };
 
-// La foto del plano tiene la pantalla recortada: el boceto va por detrás.
+// El plano tiene la pantalla recortada (webm con alfa): el boceto va por detrás.
 const SCREEN = timeline.screen;
 
 const LaptopScreen: React.FC<{ duration: number }> = ({ duration }) => {
@@ -120,12 +120,14 @@ const LaptopScreen: React.FC<{ duration: number }> = ({ duration }) => {
         >
           <LogoSketch progress={interpolate(frame, [12, duration * 0.72], [0, 1], clamp)} />
         </div>
-        <Img
-          src={asset("pov.png")}
+        <OffthreadVideo
+          src={asset("pov.webm")}
+          transparent
+          muted
           style={{
             width: "100%",
             height: "100%",
-            filter: `brightness(${interpolate(on, [0, 1], [0.6, 1.12])})`,
+            filter: `brightness(${interpolate(on, [0, 1], [0.7, 1.08])})`,
           }}
         />
         <div
@@ -172,8 +174,8 @@ const EndCard: React.FC = () => {
           un domingo
           <br />a la noche.
         </div>
-        <div style={{ ...rise(14), marginTop: 76, fontSize: 46, fontWeight: 500, color: "#ffc48f" }}>@matyux._</div>
-        <div style={{ ...rise(22), marginTop: 48 }}>
+        <div style={{ ...rise(10), marginTop: 76, fontSize: 46, fontWeight: 500, color: "#ffc48f" }}>@matyux._</div>
+        <div style={{ ...rise(13), marginTop: 48 }}>
           <div
             style={{
               transform: `scale(${pulse})`,
@@ -182,8 +184,7 @@ const EndCard: React.FC = () => {
               fontSize: 46,
               fontWeight: 700,
               padding: "30px 58px",
-              // Botón facetado, como el pelo y la ropa low-poly.
-              clipPath: "polygon(22px 0, calc(100% - 22px) 0, 100% 22px, 100% calc(100% - 22px), calc(100% - 22px) 100%, 22px 100%, 0 calc(100% - 22px), 0 22px)",
+              borderRadius: 28,
             }}
           >
             Escribime DEMO por DM
